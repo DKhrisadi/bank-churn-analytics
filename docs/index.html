@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bank Customer Churn Analytics — Portfolio Project</title>
+<meta name="description" content="End-to-end analisis churn nasabah bank: SQL profiling, pandas wrangling, EDA Plotly, dan model prediktif.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#0d1b2a;
+    --ink-soft:#33465a;
+    --paper:#f5f1e8;
+    --paper-line:#d8d0bd;
+    --card:#fffdf8;
+    --green:#1f6f5c;
+    --red:#b23a2f;
+    --gold:#a9832e;
+    --radius:2px;
+    --max:1040px;
+  }
+  @media (prefers-reduced-motion: reduce){
+    *{animation-duration:.001ms !important; transition-duration:.001ms !important;}
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0; background:var(--paper); color:var(--ink);
+    font-family:'Inter',sans-serif; line-height:1.55; -webkit-font-smoothing:antialiased;
+    background-image:
+      linear-gradient(var(--paper-line) 1px, transparent 1px);
+    background-size: 100% 44px;
+    background-attachment:local;
+  }
+  a{color:inherit;}
+  a:focus-visible, button:focus-visible{outline:3px solid var(--gold); outline-offset:2px;}
+  .wrap{max-width:var(--max); margin:0 auto; padding:0 28px;}
+  .mono{font-family:'IBM Plex Mono', monospace; font-variant-numeric: tabular-nums;}
+
+  /* ===== Header / statement head ===== */
+  header{padding:56px 0 28px; border-bottom:2px solid var(--ink);}
+  .brand-row{display:flex; justify-content:space-between; align-items:baseline; flex-wrap:wrap; gap:10px;}
+  .brand{font-family:'IBM Plex Mono'; font-size:13px; letter-spacing:.14em; text-transform:uppercase; color:var(--ink-soft);}
+  .stmt-no{font-family:'IBM Plex Mono'; font-size:13px; color:var(--ink-soft);}
+  h1{
+    font-family:'Fraunces', serif; font-weight:600; font-optical-sizing:auto;
+    font-size:clamp(2.2rem, 5.4vw, 4.1rem); line-height:1.03; margin:22px 0 14px; letter-spacing:-.01em;
+  }
+  h1 em{font-style:italic; color:var(--red); font-weight:500;}
+  .lede{max-width:640px; font-size:17px; color:var(--ink-soft); margin:0 0 8px;}
+  .lede strong{color:var(--ink); font-weight:600;}
+
+  /* ===== KPI ledger strip ===== */
+  .kpis{
+    display:grid; grid-template-columns:repeat(4,1fr); border:1px solid var(--ink); margin-top:34px;
+    background:var(--card);
+  }
+  .kpi{padding:20px 18px; border-right:1px solid var(--paper-line);}
+  .kpi:last-child{border-right:none;}
+  .kpi .num{font-family:'IBM Plex Mono'; font-size:clamp(1.35rem,3vw,1.9rem); font-weight:600;}
+  .kpi .num.red{color:var(--red);} .kpi .num.green{color:var(--green);}
+  .kpi .label{font-size:11.5px; text-transform:uppercase; letter-spacing:.09em; color:var(--ink-soft); margin-top:6px;}
+  @media (max-width:680px){ .kpis{grid-template-columns:repeat(2,1fr);} .kpi:nth-child(2){border-right:none;} }
+
+  /* ===== Section labels ===== */
+  .section{padding:56px 0;}
+  .eyebrow{
+    font-family:'IBM Plex Mono'; font-size:12px; letter-spacing:.14em; text-transform:uppercase;
+    color:var(--gold); margin:0 0 10px; display:flex; align-items:center; gap:10px;
+  }
+  .eyebrow::before{content:""; width:22px; height:1px; background:var(--gold);}
+  h2{font-family:'Fraunces', serif; font-size:clamp(1.5rem,3vw,2.1rem); font-weight:600; margin:0 0 8px;}
+  .section-intro{color:var(--ink-soft); max-width:620px; margin-bottom:34px;}
+
+  /* ===== Ledger of notebooks (signature element) ===== */
+  .ledger{border-top:1px solid var(--ink);}
+  .entry{
+    display:grid; grid-template-columns:64px 1fr auto auto; align-items:center; gap:20px;
+    padding:22px 4px; border-bottom:1px solid var(--paper-line);
+    text-decoration:none; color:inherit; position:relative; transition:background-color .18s ease, padding-left .18s ease;
+  }
+  .entry:hover, .entry:focus-visible{background:var(--card); padding-left:14px;}
+  .entry-idx{font-family:'IBM Plex Mono'; font-size:13px; color:var(--ink-soft);}
+  .entry-idx .n{display:block; font-size:22px; color:var(--ink); font-weight:600;}
+  .entry-body h3{font-family:'Fraunces',serif; font-size:1.15rem; font-weight:600; margin:0 0 5px;}
+  .entry-body p{margin:0; color:var(--ink-soft); font-size:14.5px; max-width:480px;}
+  .tags{display:flex; gap:6px; flex-wrap:wrap; margin-top:9px;}
+  .tag{font-family:'IBM Plex Mono'; font-size:10.5px; text-transform:uppercase; letter-spacing:.06em; padding:3px 7px; border:1px solid var(--paper-line); color:var(--ink-soft); border-radius:var(--radius);}
+  .status{display:flex; align-items:center; gap:7px; font-family:'IBM Plex Mono'; font-size:11.5px; color:var(--ink-soft); white-space:nowrap;}
+  .dot{width:8px; height:8px; border-radius:50%; background:var(--green); flex:none;}
+  .open-btn{
+    font-family:'IBM Plex Mono'; font-size:12px; letter-spacing:.04em; text-transform:uppercase;
+    border:1px solid var(--ink); padding:9px 14px; white-space:nowrap; background:transparent;
+  }
+  .entry:hover .open-btn{background:var(--ink); color:var(--paper);}
+  @media (max-width:680px){
+    .entry{grid-template-columns:40px 1fr; row-gap:12px;}
+    .status, .open-btn{grid-column:1/-1;}
+  }
+
+  /* ===== Stack section ===== */
+  .stack-grid{display:grid; grid-template-columns:repeat(4,1fr); gap:1px; background:var(--paper-line); border:1px solid var(--paper-line);}
+  .stack-card{background:var(--card); padding:22px 20px;}
+  .stack-card .icon{font-family:'IBM Plex Mono'; font-size:11px; color:var(--gold); text-transform:uppercase; letter-spacing:.08em;}
+  .stack-card h4{font-family:'Fraunces',serif; margin:8px 0 6px; font-size:1.05rem;}
+  .stack-card p{margin:0; font-size:13.5px; color:var(--ink-soft);}
+  @media (max-width:780px){ .stack-grid{grid-template-columns:repeat(2,1fr);} }
+
+  /* ===== Findings ===== */
+  .findings{list-style:none; margin:0; padding:0; border-left:2px solid var(--ink);}
+  .findings li{padding:14px 0 14px 22px; border-bottom:1px dashed var(--paper-line); font-size:15px;}
+  .findings li:last-child{border-bottom:none;}
+  .findings b{color:var(--red);}
+
+  footer{border-top:2px solid var(--ink); padding:32px 0 56px; margin-top:20px;}
+  footer .foot-row{display:flex; justify-content:space-between; flex-wrap:wrap; gap:14px; font-family:'IBM Plex Mono'; font-size:12.5px; color:var(--ink-soft);}
+  footer a{text-decoration:underline; text-underline-offset:3px;}
+</style>
+</head>
+<body>
+
+<div class="wrap">
+  <header>
+    <div class="brand-row">
+      <span class="brand">Statement · Portfolio Analytics</span>
+      <span class="stmt-no mono">No. 2026-EDA-0147</span>
+    </div>
+    <h1>Bank Customer <em>Churn</em><br>Analytics</h1>
+    <p class="lede">Proyek portofolio <strong>end-to-end data analyst</strong> — dari data kotor sampai model prediktif — disiapkan untuk lamaran magang di industri perbankan. Setiap baris di bawah adalah satu notebook, dijalankan berurutan seperti alur kerja analis data sesungguhnya.</p>
+
+    <div class="kpis mono">
+      <div class="kpi"><div class="num">9.961</div><div class="label">Baris nasabah (bersih)</div></div>
+      <div class="kpi"><div class="num red">16,0%</div><div class="label">Churn rate keseluruhan</div></div>
+      <div class="kpi"><div class="num">3</div><div class="label">Kota dianalisis</div></div>
+      <div class="kpi"><div class="num green">2</div><div class="label">Model dibandingkan</div></div>
+    </div>
+  </header>
+
+  <section class="section" id="notebooks">
+    <p class="eyebrow">Alur Kerja</p>
+    <h2>Empat notebook, satu pipeline</h2>
+    <p class="section-intro">Klik untuk membuka versi HTML (hasil eksekusi lengkap dengan output & grafik) — atau buka langsung di Google Colab lewat tombol di dalam masing-masing notebook.</p>
+
+    <div class="ledger">
+      <a class="entry" href="00_data_dirtying.html">
+        <span class="entry-idx"><span class="n">00</span>gen</span>
+        <span class="entry-body">
+          <h3>Data Generation &amp; Dirtying</h3>
+          <p>Sintesis 10.000 data nasabah realistis, lalu sengaja dikotori: missing value, duplikat, format tidak konsisten, outlier.</p>
+          <span class="tags"><span class="tag">Python</span><span class="tag">NumPy</span><span class="tag">Pandas</span></span>
+        </span>
+        <span class="status"><span class="dot"></span>10k baris</span>
+        <span class="open-btn">Buka →</span>
+      </a>
+
+      <a class="entry" href="01_data_wrangling_sql.html">
+        <span class="entry-idx"><span class="n">01</span>sql</span>
+        <span class="entry-body">
+          <h3>SQL Profiling &amp; Data Wrangling</h3>
+          <p>Profiling data kotor pakai query SQL, lalu dibersihkan dan divalidasi dengan pandas hingga nol missing value.</p>
+          <span class="tags"><span class="tag">SQL</span><span class="tag">SQLite</span><span class="tag">Pandas</span></span>
+        </span>
+        <span class="status"><span class="dot"></span>0 missing</span>
+        <span class="open-btn">Buka →</span>
+      </a>
+
+      <a class="entry" href="02_eda_plotly.html">
+        <span class="entry-idx"><span class="n">02</span>eda</span>
+        <span class="entry-body">
+          <h3>Exploratory Data Analysis</h3>
+          <p>Agregasi SQL + 5 visualisasi interaktif Plotly: churn per kota, umur, saldo, jumlah produk, dan korelasi fitur.</p>
+          <span class="tags"><span class="tag">SQL</span><span class="tag">Plotly</span></span>
+        </span>
+        <span class="status"><span class="dot"></span>5 chart</span>
+        <span class="open-btn">Buka →</span>
+      </a>
+
+      <a class="entry" href="03_churn_modeling.html">
+        <span class="entry-idx"><span class="n">03</span>ml</span>
+        <span class="entry-body">
+          <h3>Churn Modeling &amp; Rekomendasi</h3>
+          <p>Logistic Regression vs Random Forest, feature importance, dan rekomendasi bisnis untuk tim retensi nasabah.</p>
+          <span class="tags"><span class="tag">Scikit-learn</span><span class="tag">Plotly</span></span>
+        </span>
+        <span class="status"><span class="dot" style="background:var(--gold)"></span>2 model</span>
+        <span class="open-btn">Buka →</span>
+      </a>
+    </div>
+  </section>
+
+  <section class="section" id="stack">
+    <p class="eyebrow">Tech Stack</p>
+    <h2>Alat yang dipakai</h2>
+    <div class="stack-grid">
+      <div class="stack-card"><div class="icon">Query</div><h4>SQL / SQLite</h4><p>Profiling data & agregasi churn rate langsung dari database.</p></div>
+      <div class="stack-card"><div class="icon">Wrangling</div><h4>Pandas</h4><p>Cleaning, imputasi, feature engineering end-to-end.</p></div>
+      <div class="stack-card"><div class="icon">Visual</div><h4>Plotly</h4><p>Grafik interaktif: bar, box, heatmap, ROC curve.</p></div>
+      <div class="stack-card"><div class="icon">Model</div><h4>Scikit-learn</h4><p>Logistic Regression & Random Forest untuk prediksi churn.</p></div>
+    </div>
+  </section>
+
+  <section class="section" id="findings">
+    <p class="eyebrow">Ringkasan</p>
+    <h2>Temuan utama</h2>
+    <ul class="findings">
+      <li><b>Nasabah tidak aktif</b> adalah prediktor churn terkuat di semua kelompok usia — prioritas utama program reaktivasi.</li>
+      <li>Satu kota konsisten berada <b>di atas rata-rata churn nasional</b>, jadi kandidat prioritas kampanye retensi lokal.</li>
+      <li>Kepemilikan <b>≥3 produk</b> justru berasosiasi dengan churn lebih tinggi — indikasi cross-sell kurang tepat sasaran.</li>
+      <li>Model Random Forest mengungguli baseline Logistic Regression pada metrik AUC (lihat notebook <code>03</code>).</li>
+    </ul>
+  </section>
+
+  <footer>
+    <div class="foot-row">
+      <span>Bank Customer Churn Analytics — Portfolio Project, 2026</span>
+      <span><a href="https://github.com/DKhrisadi/bank-churn-analytics">Source di GitHub →</a></span>
+    </div>
+  </footer>
+</div>
+
+</body>
+</html>
