@@ -1,0 +1,1922 @@
+[
+  {
+    "review_id": "19feb76d-7b5a-4b78-b6ed-a53a19d46aae",
+    "bank_id": "bank_jago",
+    "display_name": "Bank Jago",
+    "segment": "digital_bank",
+    "platform": "android_play_store",
+    "app_version": "8.100.0",
+    "reviewed_at": "2026-12-24 22:20:10+00:00",
+    "observed_score": 3,
+    "observed_churn_risk": 0,
+    "explicit_exit_intent": true,
+    "content": "Kenapa sih pengiriman kartunya pake jne? Saya tungguin dari sore ga ada giliran udah malam baru dikirim tapi kurir ga nemu katanya nama ga dikenal, harusnya masuk pager ketok pintu biar saya denger kalo cuman tanya orang emang pada ga tau, karna saya baru pindah ke alamat baru, kalo jne ga ada hubungi kurir jadi ga bisa tau jg.. Ya udahlah kalo ga dikirim kartunya jg gpp tadinya mau belanja gesek kartu biar bergaya gt 😂😂 tp ya udahlah bukan rejekinya orang miskin..",
+    "probabilities": {
+      "multimodal_fusion_stack": 0.7991,
+      "catboost_multimodal": 0.8367,
+      "tabm_deep_tabular": 0.864,
+      "indobert_finetuned": 0.8289
+    },
+    "dominant_friction": "sem_payment_qris_transfer",
+    "friction_similarities": {
+      "sem_outage_login": 0.8485,
+      "sem_fee_admin": 0.8471,
+      "sem_payment_qris_transfer": 0.868,
+      "sem_cs_support_failure": 0.8573,
+      "sem_kyc_account_block": 0.8622,
+      "sem_exit_switching": 0.8678
+    },
+    "top_shap_drivers": [
+      {
+        "feature": "e5_svd_01",
+        "shap_value": 2.1329,
+        "feature_value": -0.1724
+      },
+      {
+        "feature": "sem_kyc_account_block",
+        "shap_value": 0.3764,
+        "feature_value": 0.8622
+      },
+      {
+        "feature": "e5_svd_17",
+        "shap_value": 0.3547,
+        "feature_value": 0.0515
+      },
+      {
+        "feature": "content_word_count",
+        "shap_value": 0.3243,
+        "feature_value": 83.0
+      },
+      {
+        "feature": "sem_payment_qris_transfer",
+        "shap_value": 0.2438,
+        "feature_value": 0.868
+      },
+      {
+        "feature": "e5_svd_11",
+        "shap_value": -0.2013,
+        "feature_value": 0.0331
+      }
+    ]
+  },
+  {
+    "review_id": "8f45f091-0299-4353-a264-28ff15eebf61",
+    "bank_id": "bank_jago",
+    "display_name": "Bank Jago",
+    "segment": "digital_bank",
+    "platform": "android_play_store",
+    "app_version": "8.78.0",
+    "reviewed_at": "2026-12-28 10:53:55+00:00",
+    "observed_score": 1,
+    "observed_churn_risk": 1,
+    "explicit_exit_intent": false,
+    "content": "hati hati pakai bank ini orang ny seenak nya menghentikan akun kita akun saya TDK bisa login uang saya tinggal di dalam dan pihak bank TDK ada respon di email dan wa",
+    "probabilities": {
+      "multimodal_fusion_stack": 0.9999,
+      "catboost_multimodal": 0.9545,
+      "tabm_deep_tabular": 0.9908,
+      "indobert_finetuned": 0.9333
+    },
+    "dominant_friction": "sem_exit_switching",
+    "friction_similarities": {
+      "sem_outage_login": 0.885,
+      "sem_fee_admin": 0.857,
+      "sem_payment_qris_transfer": 0.8665,
+      "sem_cs_support_failure": 0.8551,
+      "sem_kyc_account_block": 0.8871,
+      "sem_exit_switching": 0.8918
+    },
+    "top_shap_drivers": [
+      {
+        "feature": "e5_svd_01",
+        "shap_value": 1.7708,
+        "feature_value": -0.1631
+      },
+      {
+        "feature": "sem_outage_login",
+        "shap_value": 0.5139,
+        "feature_value": 0.885
+      },
+      {
+        "feature": "sem_kyc_account_block",
+        "shap_value": 0.4784,
+        "feature_value": 0.8871
+      },
+      {
+        "feature": "e5_svd_17",
+        "shap_value": 0.3084,
+        "feature_value": 0.0496
+      },
+      {
+        "feature": "sem_payment_qris_transfer",
+        "shap_value": 0.2836,
+        "feature_value": 0.8665
+      },
+      {
+        "feature": "sem_exit_switching",
+        "shap_value": 0.2741,
+        "feature_value": 0.8918
+      }
+    ]
+  },
+  {
+    "review_id": "355a9b05-e7e3-4f51-a7c2-97eeaf14b618",
+    "bank_id": "bank_jago",
+    "display_name": "Bank Jago",
+    "segment": "digital_bank",
+    "platform": "android_play_store",
+    "app_version": "unknown",
+    "reviewed_at": "2026-12-31 02:01:12+00:00",
+    "observed_score": 1,
+    "observed_churn_risk": 1,
+    "explicit_exit_intent": false,
+    "content": "aplikasi bank paling buruk !!!! lupa sandi malah jdi ribet,di blokir semua...jago aneh !!!",
+    "probabilities": {
+      "multimodal_fusion_stack": 0.9999,
+      "catboost_multimodal": 0.9999,
+      "tabm_deep_tabular": 0.9999,
+      "indobert_finetuned": 0.9417
+    },
+    "dominant_friction": "sem_exit_switching",
+    "friction_similarities": {
+      "sem_outage_login": 0.858,
+      "sem_fee_admin": 0.808,
+      "sem_payment_qris_transfer": 0.8325,
+      "sem_cs_support_failure": 0.8228,
+      "sem_kyc_account_block": 0.8296,
+      "sem_exit_switching": 0.8648
+    },
+    "top_shap_drivers": [
+      {
+        "feature": "e5_svd_01",
+        "shap_value": 2.0058,
+        "feature_value": -0.1642
+      },
+      {
+        "feature": "exclamation_count",
+        "shap_value": 0.7551,
+        "feature_value": 7.0
+      },
+      {
+        "feature": "e5_svd_04",
+        "shap_value": 0.7343,
+        "feature_value": -0.0694
+      },
+      {
+        "feature": "e5_svd_05",
+        "shap_value": -0.3479,
+        "feature_value": 0.1098
+      },
+      {
+        "feature": "e5_svd_14",
+        "shap_value": 0.3335,
+        "feature_value": 0.0457
+      },
+      {
+        "feature": "e5_svd_11",
+        "shap_value": 0.3181,
+        "feature_value": -0.0807
+      }
+    ]
+  },
+  {
+    "review_id": "1ed6f725-cbf3-499d-a1aa-904343fa7eb8",
+    "bank_id": "bank_jago",
+    "display_name": "Bank Jago",
+    "segment": "digital_bank",
+    "platform": "android_play_store",
+    "app_version": "unknown",
+    "reviewed_at": "2026-12-23 10:05:37+00:00",
+    "observed_score": 1,
+    "observed_churn_risk": 1,
+    "explicit_exit_intent": false,
+    "content": "Lupa password diwajibkan video call minta selfie dengan KTP, minta selfie dengan KK. Dikit-dikit dimatikan video call nya. tapi timbul tagihan pinjol yang tidak pernah saya lakukan dan tebak data pinjol itu pakai foto saya waktu video call sebagai bukti! Gak bener ini Bank, saya sudah buat laporan ke perlindungan konsumen di LAPOR!",
+    "probabilities": {
+      "multimodal_fusion_stack": 0.989,
+      "catboost_multimodal": 0.9804,
+      "tabm_deep_tabular": 0.9908,
+      "indobert_finetuned": 0.9999
+    },
+    "dominant_friction": "sem_kyc_account_block",
+    "friction_similarities": {
+      "sem_outage_login": 0.8451,
+      "sem_fee_admin": 0.8214,
+      "sem_payment_qris_transfer": 0.8397,
+      "sem_cs_support_failure": 0.8267,
+      "sem_kyc_account_block": 0.8699,
+      "sem_exit_switching": 0.8556
+    },
+    "top_shap_drivers": [
+      {
+        "feature": "e5_svd_01",
+        "shap_value": 1.8292,
+        "feature_value": -0.1424
+      },
+      {
+        "feature": "exclamation_count",
+        "shap_value": 0.8997,
+        "feature_value": 2.0
+      },
+      {
+        "feature": "sem_kyc_account_block",
+        "shap_value": 0.4588,
+        "feature_value": 0.8699
+      },
+      {
+        "feature": "e5_svd_17",
+        "shap_value": 0.3108,
+        "feature_value": 0.0907
+      },
+      {
+        "feature": "content_char_len",
+        "shap_value": 0.2585,
+        "feature_value": 333.0
+      },
+      {
+        "feature": "content_word_count",
+        "shap_value": 0.2554,
+        "feature_value": 53.0
+      }
+    ]
+  },
+  {
+    "review_id": "36ca97f5-595f-4e99-8f6b-3388df139668",
+    "bank_id": "blu_bca",
+    "display_name": "blu by BCA Digital",
+    "segment": "digital_bank",
+    "platform": "android_play_store",
+    "app_version": "unknown",
+    "reviewed_at": "2026-12-18 20:13:36+00:00",
+    "observed_score": 1,
+    "observed_churn_risk": 1,
+    "explicit_exit_intent": true,
+    "content": "BINTANG 1 KAPOK SEUMUR HIDUP. Ini jebakan, bukan tabungan. Buka online katanya GRATIS, ternyata saldo mengendap 50rb DISEMBUNYIIN, transfer 22rb masuk statusnya PEND saldo tampil 0 kayak duit ilang. TabunganKu yang adminnya gratis SENGAJA tidak ditampilkan di myBCA, pilihannya cuma Tahapan/Xpresi/Gold yang semuanya ada admin bulanan. OTP SMS nyedot pulsa 20rb sampe nol kena limit. Mau tutup rekening? Harus ke cabang BAYAR 50rb. Total rugi 50rb + waktu + emosi. Bank sekaya ini masih ngambil duit",
+    "probabilities": {
+      "multimodal_fusion_stack": 0.9254,
+      "catboost_multimodal": 0.8367,
+      "tabm_deep_tabular": 0.9054,
+      "indobert_finetuned": 0.9999
+    },
+    "dominant_friction": "sem_exit_switching",
+    "friction_similarities": {
+      "sem_outage_login": 0.8701,
+      "sem_fee_admin": 0.8551,
+      "sem_payment_qris_transfer": 0.8672,
+      "sem_cs_support_failure": 0.8341,
+      "sem_kyc_account_block": 0.8617,
+      "sem_exit_switching": 0.8757
+    },
+    "top_shap_drivers": [
+      {
+        "feature": "e5_svd_01",
+        "shap_value": 1.3446,
+        "feature_value": -0.1143
+      },
+      {
+        "feature": "e5_svd_08",
+        "shap_value": 0.7287,
+        "feature_value": 0.1052
+      },
+      {
+        "feature": "e5_svd_06",
+        "shap_value": -0.6353,
+        "feature_value": -0.1159
+      },
+      {
+        "feature": "e5_svd_17",
+        "shap_value": 0.35,
+        "feature_value": 0.0673
+      },
+      {
+        "feature": "sem_outage_login",
+        "shap_value": 0.349,
+        "feature_value": 0.8701
+      },
+      {
+        "feature": "content_word_count",
+        "shap_value": 0.335,
+        "feature_value": 76.0
+      }
+    ]
+  },
+  {
+    "review_id": "497ece39-0cd0-49d3-bd15-4c0f7a104352",
+    "bank_id": "blu_bca",
+    "display_name": "blu by BCA Digital",
+    "segment": "digital_bank",
+    "platform": "android_play_store",
+    "app_version": "2.21.0",
+    "reviewed_at": "2026-12-14 10:54:50+00:00",
+    "observed_score": 5,
+    "observed_churn_risk": 0,
+    "explicit_exit_intent": true,
+    "content": "tiba2 pagi ini icon aplikasi hilang padahal di play store masih terinstal ... uninstal langsung bisa",
+    "probabilities": {
+      "multimodal_fusion_stack": 0.7991,
+      "catboost_multimodal": 0.8367,
+      "tabm_deep_tabular": 0.7826,
+      "indobert_finetuned": 0.8286
+    },
+    "dominant_friction": "sem_outage_login",
+    "friction_similarities": {
+      "sem_outage_login": 0.8947,
+      "sem_fee_admin": 0.8247,
+      "sem_payment_qris_transfer": 0.8733,
+      "sem_cs_support_failure": 0.8632,
+      "sem_kyc_account_block": 0.8796,
+      "sem_exit_switching": 0.8939
+    },
+    "top_shap_drivers": [
+      {
+        "feature": "e5_svd_01",
+        "shap_value": 1.6224,
+        "feature_value": -0.1479
+      },
+      {
+        "feature": "sem_outage_login",
+        "shap_value": 0.7224,
+        "feature_value": 0.8947
+      },
+      {
+        "feature": "e5_svd_04",
+        "shap_value": 0.3901,
+        "feature_value": -0.0201
+      },
+      {
+        "feature": "sem_kyc_account_block",
+        "shap_value": 0.3157,
+        "feature_value": 0.8796
+      },
+      {
+        "feature": "sem_exit_switching",
+        "shap_value": 0.2899,
+        "feature_value": 0.8939
+      },
+      {
+        "feature": "e5_svd_08",
+        "shap_value": -0.2445,
+        "feature_value": -0.0726
+      }
+    ]
+  },
+  {
+    "review_id": "d6c99ced-f11c-45fd-8518-5e2cb60bbfec",
+    "bank_id": "blu_bca",
+    "display_name": "blu by BCA Digital",
+    "segment": "digital_bank",
+    "platform": "android_play_store",
+    "app_version": "unknown",
+    "reviewed_at": "2026-12-07 20:14:07+00:00",
+    "observed_score": 1,
+    "observed_churn_risk": 1,
+    "explicit_exit_intent": false,
+    "content": "TERLALU RIBET REGISTRASINYA, TERUTAMA PAS SCAN WAJAH ITU, PADAHAL UDAH BENER TAPI SELALU ADA TULISAN PASTIKAN HANDPHONE TIDAK BERGOYANG, HEHH!!! LAMA LAMA GUA YANG GOYANG NIH KARENA KEBURU EMOSI!! UDAH COBA BERKALI-KALI TETEP AJA ZONK, RIBET SKIP!!!!",
+    "probabilities": {
+      "multimodal_fusion_stack": 0.9999,
+      "catboost_multimodal": 0.9999,
+      "tabm_deep_tabular": 0.9999,
+      "indobert_finetuned": 0.9333
+    },
+    "dominant_friction": "sem_kyc_account_block",
+    "friction_similarities": {
+      "sem_outage_login": 0.8599,
+      "sem_fee_admin": 0.8352,
+      "sem_payment_qris_transfer": 0.8644,
+      "sem_cs_support_failure": 0.851,
+      "sem_kyc_account_block": 0.8676,
+      "sem_exit_switching": 0.8662
+    },
+    "top_shap_drivers": [
+      {
+        "feature": "e5_svd_01",
+        "shap_value": 1.3177,
+        "feature_value": -0.1048
+      },
+      {
+        "feature": "exclamation_count",
+        "shap_value": 0.9016,
+        "feature_value": 9.0
+      },
+      {
+        "feature": "uppercase_ratio",
+        "shap_value": 0.8584,
+        "feature_value": 1.0
+      },
+      {
+        "feature": "sem_kyc_account_block",
+        "shap_value": 0.3904,
+        "feature_value": 0.8676
+      },
+      {
+        "feature": "e5_svd_17",
+        "shap_value": 0.3098,
+        "feature_value": 0.0521
+      },
+      {
+        "feature": "e5_svd_06",
+        "shap_value": 0.2718,
+        "feature_value": 0.0241
+      }
+    ]
+  },
+  {
+    "review_id": "ed1b7054-ed34-4a1a-8afb-8adef0fd1eae",
+    "bank_id": "blu_bca",
+    "display_name": "blu by BCA Digital",
+    "segment": "digital_bank",
+    "platform": "android_play_store",
+    "app_version": "unknown",
+    "reviewed_at": "2026-12-12 13:49:54+00:00",
+    "observed_score": 1,
+    "observed_churn_risk": 1,
+    "explicit_exit_intent": false,
+    "content": "Bank aneh verifikasi muka susah kali smarphone udah ga goyang tetap ga bisa parah kocak",
+    "probabilities": {
+      "multimodal_fusion_stack": 0.9999,
+      "catboost_multimodal": 0.9999,
+      "tabm_deep_tabular": 0.9999,
+      "indobert_finetuned": 0.9167
+    },
+    "dominant_friction": "sem_outage_login",
+    "friction_similarities": {
+      "sem_outage_login": 0.8929,
+      "sem_fee_admin": 0.8258,
+      "sem_payment_qris_transfer": 0.8846,
+      "sem_cs_support_failure": 0.8724,
+      "sem_kyc_account_block": 0.8875,
+      "sem_exit_switching": 0.876
+    },
+    "top_shap_drivers": [
+      {
+        "feature": "e5_svd_01",
+        "shap_value": 1.5731,
+        "feature_value": -0.135
+      },
+      {
+        "feature": "e5_svd_04",
+        "shap_value": 0.8226,
+        "feature_value": -0.0965
+      },
+      {
+        "feature": "sem_outage_login",
+        "shap_value": 0.7846,
+        "feature_value": 0.8929
+      },
+      {
+        "feature": "sem_kyc_account_block",
+        "shap_value": 0.4933,
+        "feature_value": 0.8875
+      },
+      {
+        "feature": "e5_svd_09",
+        "shap_value": 0.3429,
+        "feature_value": -0.0641
+      },
+      {
+        "feature": "e5_svd_10",
+        "shap_value": 0.3356,
+        "feature_value": -0.0739
+      }
+    ]
+  },
+  {
+    "review_id": "e16e48e2-4598-4f3f-977a-f2da35954576",
+    "bank_id": "brimo",
+    "display_name": "BRImo",
+    "segment": "incumbent_kbmi4",
+    "platform": "android_play_store",
+    "app_version": "2.104.0",
+    "reviewed_at": "2026-12-28 18:31:37+00:00",
+    "observed_score": 1,
+    "observed_churn_risk": 1,
+    "explicit_exit_intent": true,
+    "content": "tolong ibu saya tadi ke kantor anda, dari segi pelayanan anda sangat buruk gunakanlah bahasa yang baku dan jelas jangan gunakan bahasa yang membingungkan supaya tidak terjadi kesalah pahaman alangkah baiknya perbaikkilah SOP perusahaan ini. Dan usahakan jangan terlalu kaku dikit- dikit akun di blokir padahal ibu saya seorang pegawai yang gajinya sudah kena potong untuk membayar bunga dan utang, kalau seperti ini terus tidak heran kalau nanti saya akan berpindah ke akun bank lain",
+    "probabilities": {
+      "multimodal_fusion_stack": 0.8995,
+      "catboost_multimodal": 0.7885,
+      "tabm_deep_tabular": 0.7826,
+      "indobert_finetuned": 0.9333
+    },
+    "dominant_friction": "sem_exit_switching",
+    "friction_similarities": {
+      "sem_outage_login": 0.8637,
+      "sem_fee_admin": 0.8413,
+      "sem_payment_qris_transfer": 0.8533,
+      "sem_cs_support_failure": 0.8446,
+      "sem_kyc_account_block": 0.8595,
+      "sem_exit_switching": 0.8813
+    },
+    "top_shap_drivers": [
+      {
+        "feature": "e5_svd_01",
+        "shap_value": 1.506,
+        "feature_value": -0.1207
+      },
+      {
+        "feature": "sem_kyc_account_block",
+        "shap_value": 0.3427,
+        "feature_value": 0.8595
+      },
+      {
+        "feature": "content_word_count",
+        "shap_value": 0.3146,
+        "feature_value": 75.0
+      },
+      {
+        "feature": "sem_outage_login",
+        "shap_value": 0.2724,
+        "feature_value": 0.8637
+      },
+      {
+        "feature": "e5_svd_05",
+        "shap_value": 0.2717,
+        "feature_value": -0.0466
+      },
+      {
+        "feature": "content_char_len",
+        "shap_value": 0.2697,
+        "feature_value": 483.0
+      }
+    ]
+  },
+  {
+    "review_id": "f0910b46-fc6a-4cb1-bc78-57c7a5bcee1e",
+    "bank_id": "brimo",
+    "display_name": "BRImo",
+    "segment": "incumbent_kbmi4",
+    "platform": "android_play_store",
+    "app_version": "2.104.0",
+    "reviewed_at": "2026-12-28 10:39:56+00:00",
+    "observed_score": 4,
+    "observed_churn_risk": 0,
+    "explicit_exit_intent": true,
+    "content": "Agak susah..jarang dipakai tp ada notif akun ke blokir..padahal login selalu pake face id sama FP dan selalu sukses gk pernah gagal. Udah lebih dari 10x ganti password. Kalo masih gini2 aja dlm sebulan kedepan ganti bank ajalah.. edited : oke sudah saya buat laporan ke email terkait,,sambil nunggu dlam beberapa bulan ke depan, apakah ada perbaikan atau masih sama aja..bintang akan saya ubah jika sudah ada perbaikan",
+    "probabilities": {
+      "multimodal_fusion_stack": 0.7991,
+      "catboost_multimodal": 0.8367,
+      "tabm_deep_tabular": 0.6389,
+      "indobert_finetuned": 0.8286
+    },
+    "dominant_friction": "sem_kyc_account_block",
+    "friction_similarities": {
+      "sem_outage_login": 0.8734,
+      "sem_fee_admin": 0.8344,
+      "sem_payment_qris_transfer": 0.8625,
+      "sem_cs_support_failure": 0.8472,
+      "sem_kyc_account_block": 0.8747,
+      "sem_exit_switching": 0.8702
+    },
+    "top_shap_drivers": [
+      {
+        "feature": "e5_svd_01",
+        "shap_value": 1.7195,
+        "feature_value": -0.1758
+      },
+      {
+        "feature": "sem_outage_login",
+        "shap_value": 0.4418,
+        "feature_value": 0.8734
+      },
+      {
+        "feature": "sem_kyc_account_block",
+        "shap_value": 0.3752,
+        "feature_value": 0.8747
+      },
+      {
+        "feature": "e5_svd_04",
+        "shap_value": -0.3425,
+        "feature_value": 0.0649
+      },
+      {
+        "feature": "content_word_count",
+        "shap_value": 0.2625,
+        "feature_value": 68.0
+      },
+      {
+        "feature": "e5_svd_09",
+        "shap_value": 0.2584,
+        "feature_value": -0.0382
+      }
+    ]
+  },
+  {
+    "review_id": "aa6a8e63-8e2b-4809-9ce6-4f1bca89de4a",
+    "bank_id": "brimo",
+    "display_name": "BRImo",
+    "segment": "incumbent_kbmi4",
+    "platform": "android_play_store",
+    "app_version": "2.104.0",
+    "reviewed_at": "2026-12-28 18:48:52+00:00",
+    "observed_score": 1,
+    "observed_churn_risk": 1,
+    "explicit_exit_intent": true,
+    "content": "tolong di perbaiki lagi masa dah login nunggu lama dah masuk malah keluar sendiri gimna sih ini perbaiki dong kalo kaya gini jadi susah buat transaksinya tolong di perbaiki lagi dari pihak banknya kalo kaya gini pada pindah ke bank lain' ini tiap update terbaru masa jadi lemot dan keluar sendiri bukannya update makin baik malah jadi makin buruk tolong di perbaiki lagi biar ga pad kecewa nasabahnya",
+    "probabilities": {
+      "multimodal_fusion_stack": 0.7991,
+      "catboost_multimodal": 0.7885,
+      "tabm_deep_tabular": 0.7554,
+      "indobert_finetuned": 0.8043
+    },
+    "dominant_friction": "sem_exit_switching",
+    "friction_similarities": {
+      "sem_outage_login": 0.882,
+      "sem_fee_admin": 0.8353,
+      "sem_payment_qris_transfer": 0.8633,
+      "sem_cs_support_failure": 0.8589,
+      "sem_kyc_account_block": 0.8437,
+      "sem_exit_switching": 0.8885
+    },
+    "top_shap_drivers": [
+      {
+        "feature": "e5_svd_01",
+        "shap_value": 1.56,
+        "feature_value": -0.2036
+      },
+      {
+        "feature": "sem_outage_login",
+        "shap_value": 0.5832,
+        "feature_value": 0.882
+      },
+      {
+        "feature": "e5_svd_14",
+        "shap_value": 0.3532,
+        "feature_value": 0.0596
+      },
+      {
+        "feature": "e5_svd_17",
+        "shap_value": -0.3408,
+        "feature_value": -0.1029
+      },
+      {
+        "feature": "sem_exit_switching",
+        "shap_value": 0.2742,
+        "feature_value": 0.8885
+      },
+      {
+        "feature": "e5_svd_09",
+        "shap_value": 0.2662,
+        "feature_value": -0.05
+      }
+    ]
+  },
+  {
+    "review_id": "531b14f9-87d6-4fc1-a497-6f57018f4d2c",
+    "bank_id": "brimo",
+    "display_name": "BRImo",
+    "segment": "incumbent_kbmi4",
+    "platform": "android_play_store",
+    "app_version": "unknown",
+    "reviewed_at": "2026-12-31 12:50:18+00:00",
+    "observed_score": 1,
+    "observed_churn_risk": 1,
+    "explicit_exit_intent": true,
+    "content": "GA JELAS BNGTT ASLI, Adek aku TF dari bank BCA ke rek BRI aku, tapi aku cek di BRIMO gaada transaksi apa2 pdhl udh tf dari tadi malem sampe skrng JAM 12 SIANG BLM ADA NOTIF SALDO MASUK. nih duit ny mau sy pake di hari ini malah gaada tanda2 masuk. lama2 pindah bank aja dah, sering bngt dapet masalah lewat BRIMO ni.",
+    "probabilities": {
+      "multimodal_fusion_stack": 0.7991,
+      "catboost_multimodal": 0.5944,
+      "tabm_deep_tabular": 0.6389,
+      "indobert_finetuned": 0.9167
+    },
+    "dominant_friction": "sem_payment_qris_transfer",
+    "friction_similarities": {
+      "sem_outage_login": 0.8368,
+      "sem_fee_admin": 0.828,
+      "sem_payment_qris_transfer": 0.8415,
+      "sem_cs_support_failure": 0.8177,
+      "sem_kyc_account_block": 0.8221,
+      "sem_exit_switching": 0.8412
+    },
+    "top_shap_drivers": [
+      {
+        "feature": "e5_svd_01",
+        "shap_value": 1.6979,
+        "feature_value": -0.1857
+      },
+      {
+        "feature": "e5_svd_08",
+        "shap_value": 0.7712,
+        "feature_value": 0.1424
+      },
+      {
+        "feature": "e5_svd_06",
+        "shap_value": -0.4377,
+        "feature_value": -0.0878
+      },
+      {
+        "feature": "e5_svd_05",
+        "shap_value": -0.3626,
+        "feature_value": 0.0741
+      },
+      {
+        "feature": "e5_svd_14",
+        "shap_value": 0.3102,
+        "feature_value": 0.0443
+      },
+      {
+        "feature": "e5_svd_11",
+        "shap_value": 0.1974,
+        "feature_value": -0.0396
+      }
+    ]
+  },
+  {
+    "review_id": "ios_1079340119_14768167871",
+    "bank_id": "jenius",
+    "display_name": "Jenius",
+    "segment": "digital_bank",
+    "platform": "ios_app_store",
+    "app_version": "4.88.0",
+    "reviewed_at": "2026-11-09 02:14:34+00:00",
+    "observed_score": 1,
+    "observed_churn_risk": 1,
+    "explicit_exit_intent": true,
+    "content": "Bad app. Instal, pengajuan ditolak, uninstal. Padahal kredit bagus hadehh byeee",
+    "probabilities": {
+      "multimodal_fusion_stack": 0.9999,
+      "catboost_multimodal": 0.9804,
+      "tabm_deep_tabular": 0.9808,
+      "indobert_finetuned": 0.9333
+    },
+    "dominant_friction": "sem_exit_switching",
+    "friction_similarities": {
+      "sem_outage_login": 0.8948,
+      "sem_fee_admin": 0.8584,
+      "sem_payment_qris_transfer": 0.8841,
+      "sem_cs_support_failure": 0.8743,
+      "sem_kyc_account_block": 0.8947,
+      "sem_exit_switching": 0.9137
+    },
+    "top_shap_drivers": [
+      {
+        "feature": "e5_svd_01",
+        "shap_value": 0.6405,
+        "feature_value": -0.0822
+      },
+      {
+        "feature": "e5_svd_04",
+        "shap_value": 0.5714,
+        "feature_value": -0.0454
+      },
+      {
+        "feature": "sem_outage_login",
+        "shap_value": 0.5581,
+        "feature_value": 0.8948
+      },
+      {
+        "feature": "e5_svd_14",
+        "shap_value": 0.5278,
+        "feature_value": 0.0907
+      },
+      {
+        "feature": "sem_kyc_account_block",
+        "shap_value": 0.3823,
+        "feature_value": 0.8947
+      },
+      {
+        "feature": "bank_id",
+        "shap_value": 0.3602,
+        "feature_value": "jenius"
+      }
+    ]
+  },
+  {
+    "review_id": "2d65b32e-f54f-4ce4-9c80-fc1132d4cbff",
+    "bank_id": "jenius",
+    "display_name": "Jenius",
+    "segment": "digital_bank",
+    "platform": "android_play_store",
+    "app_version": "unknown",
+    "reviewed_at": "2026-12-22 17:25:03+00:00",
+    "observed_score": 1,
+    "observed_churn_risk": 1,
+    "explicit_exit_intent": true,
+    "content": "aplikasi gajelas akun sudah aktif sudah isi data diri repot\" sudah verifikasi dll,mau login gabisa malah di hapus akun secara paksa aneh aneh",
+    "probabilities": {
+      "multimodal_fusion_stack": 0.9999,
+      "catboost_multimodal": 0.9999,
+      "tabm_deep_tabular": 0.9908,
+      "indobert_finetuned": 0.9333
+    },
+    "dominant_friction": "sem_kyc_account_block",
+    "friction_similarities": {
+      "sem_outage_login": 0.8912,
+      "sem_fee_admin": 0.8263,
+      "sem_payment_qris_transfer": 0.8599,
+      "sem_cs_support_failure": 0.8504,
+      "sem_kyc_account_block": 0.8971,
+      "sem_exit_switching": 0.8912
+    },
+    "top_shap_drivers": [
+      {
+        "feature": "e5_svd_01",
+        "shap_value": 1.4462,
+        "feature_value": -0.1829
+      },
+      {
+        "feature": "sem_outage_login",
+        "shap_value": 0.705,
+        "feature_value": 0.8912
+      },
+      {
+        "feature": "e5_svd_04",
+        "shap_value": 0.5261,
+        "feature_value": -0.0298
+      },
+      {
+        "feature": "e5_svd_09",
+        "shap_value": 0.4116,
+        "feature_value": -0.0665
+      },
+      {
+        "feature": "sem_kyc_account_block",
+        "shap_value": 0.3456,
+        "feature_value": 0.8971
+      },
+      {
+        "feature": "bank_id",
+        "shap_value": 0.3133,
+        "feature_value": "jenius"
+      }
+    ]
+  },
+  {
+    "review_id": "403548df-568b-4e82-9a68-3b91398ec131",
+    "bank_id": "jenius",
+    "display_name": "Jenius",
+    "segment": "digital_bank",
+    "platform": "android_play_store",
+    "app_version": "4.38.5",
+    "reviewed_at": "2026-10-14 09:29:47+00:00",
+    "observed_score": 1,
+    "observed_churn_risk": 1,
+    "explicit_exit_intent": true,
+    "content": "Aplikasi parah ribetnya, berkali kali request otp, otp ga pernah masuk. uninstall aja lah.",
+    "probabilities": {
+      "multimodal_fusion_stack": 0.989,
+      "catboost_multimodal": 0.9545,
+      "tabm_deep_tabular": 0.9808,
+      "indobert_finetuned": 0.9333
+    },
+    "dominant_friction": "sem_exit_switching",
+    "friction_similarities": {
+      "sem_outage_login": 0.8819,
+      "sem_fee_admin": 0.8359,
+      "sem_payment_qris_transfer": 0.8797,
+      "sem_cs_support_failure": 0.8829,
+      "sem_kyc_account_block": 0.8767,
+      "sem_exit_switching": 0.9071
+    },
+    "top_shap_drivers": [
+      {
+        "feature": "e5_svd_01",
+        "shap_value": 1.3879,
+        "feature_value": -0.1783
+      },
+      {
+        "feature": "sem_outage_login",
+        "shap_value": 0.3633,
+        "feature_value": 0.8819
+      },
+      {
+        "feature": "sem_kyc_account_block",
+        "shap_value": 0.3503,
+        "feature_value": 0.8767
+      },
+      {
+        "feature": "e5_svd_04",
+        "shap_value": 0.3489,
+        "feature_value": -0.0192
+      },
+      {
+        "feature": "bank_id",
+        "shap_value": 0.3438,
+        "feature_value": "jenius"
+      },
+      {
+        "feature": "e5_svd_08",
+        "shap_value": -0.255,
+        "feature_value": -0.0773
+      }
+    ]
+  },
+  {
+    "review_id": "2e6b0567-888e-43df-8b31-ccd49c604b12",
+    "bank_id": "jenius",
+    "display_name": "Jenius",
+    "segment": "digital_bank",
+    "platform": "android_play_store",
+    "app_version": "4.89.3",
+    "reviewed_at": "2026-11-25 16:15:18+00:00",
+    "observed_score": 1,
+    "observed_churn_risk": 1,
+    "explicit_exit_intent": true,
+    "content": "udah di tanya2, terus sempet video call juga, nanya nya detail banget kaya malaikat pencabut nyawa. malah ga di acc. yaudah kalo kaya gitu gausah masang iklan. ga guna lu !!!!",
+    "probabilities": {
+      "multimodal_fusion_stack": 0.9737,
+      "catboost_multimodal": 0.9045,
+      "tabm_deep_tabular": 0.9908,
+      "indobert_finetuned": 0.9417
+    },
+    "dominant_friction": "sem_outage_login",
+    "friction_similarities": {
+      "sem_outage_login": 0.8272,
+      "sem_fee_admin": 0.7902,
+      "sem_payment_qris_transfer": 0.8115,
+      "sem_cs_support_failure": 0.8134,
+      "sem_kyc_account_block": 0.8142,
+      "sem_exit_switching": 0.8264
+    },
+    "top_shap_drivers": [
+      {
+        "feature": "e5_svd_01",
+        "shap_value": 1.4971,
+        "feature_value": -0.1588
+      },
+      {
+        "feature": "exclamation_count",
+        "shap_value": 0.8717,
+        "feature_value": 4.0
+      },
+      {
+        "feature": "bank_id",
+        "shap_value": 0.4452,
+        "feature_value": "jenius"
+      },
+      {
+        "feature": "e5_svd_05",
+        "shap_value": -0.4093,
+        "feature_value": 0.1311
+      },
+      {
+        "feature": "e5_svd_14",
+        "shap_value": 0.2826,
+        "feature_value": 0.0276
+      },
+      {
+        "feature": "e5_svd_09",
+        "shap_value": 0.2303,
+        "feature_value": -0.0386
+      }
+    ]
+  },
+  {
+    "review_id": "706d7329-c0d9-4362-95d4-1431e123c040",
+    "bank_id": "livin_mandiri",
+    "display_name": "Livin' by Mandiri",
+    "segment": "incumbent_kbmi4",
+    "platform": "android_play_store",
+    "app_version": "3.10.0",
+    "reviewed_at": "2026-12-25 23:31:53+00:00",
+    "observed_score": 1,
+    "observed_churn_risk": 1,
+    "explicit_exit_intent": true,
+    "content": "aplikasi macam apa ini mau login egk bisa tulisanya belum berhasil terhubung habis itu bisa login saat mau transaksi eror lagi dah gitu potongan banya pula mending pindah bank lain aja",
+    "probabilities": {
+      "multimodal_fusion_stack": 0.9999,
+      "catboost_multimodal": 0.9999,
+      "tabm_deep_tabular": 0.9908,
+      "indobert_finetuned": 0.9333
+    },
+    "dominant_friction": "sem_outage_login",
+    "friction_similarities": {
+      "sem_outage_login": 0.9094,
+      "sem_fee_admin": 0.8491,
+      "sem_payment_qris_transfer": 0.8896,
+      "sem_cs_support_failure": 0.8662,
+      "sem_kyc_account_block": 0.8833,
+      "sem_exit_switching": 0.909
+    },
+    "top_shap_drivers": [
+      {
+        "feature": "e5_svd_01",
+        "shap_value": 1.5803,
+        "feature_value": -0.185
+      },
+      {
+        "feature": "sem_outage_login",
+        "shap_value": 0.5304,
+        "feature_value": 0.9094
+      },
+      {
+        "feature": "bank_id",
+        "shap_value": 0.3809,
+        "feature_value": "livin_mandiri"
+      },
+      {
+        "feature": "sem_kyc_account_block",
+        "shap_value": 0.3751,
+        "feature_value": 0.8833
+      },
+      {
+        "feature": "e5_svd_14",
+        "shap_value": 0.3114,
+        "feature_value": 0.0482
+      },
+      {
+        "feature": "sem_exit_switching",
+        "shap_value": 0.3037,
+        "feature_value": 0.909
+      }
+    ]
+  },
+  {
+    "review_id": "a6b0e34d-074b-4cdf-ac6c-b8b9d64c5ee9",
+    "bank_id": "livin_mandiri",
+    "display_name": "Livin' by Mandiri",
+    "segment": "incumbent_kbmi4",
+    "platform": "android_play_store",
+    "app_version": "unknown",
+    "reviewed_at": "2026-12-28 14:08:03+00:00",
+    "observed_score": 1,
+    "observed_churn_risk": 1,
+    "explicit_exit_intent": true,
+    "content": "aplikasi taiiik. mau buat rekening aja panjang lebar njijeni. segala isi wali lah pekerjaan wali. org buruh suruh isi nama perusahaan goblokkkknya. lngsung uninstal ribet",
+    "probabilities": {
+      "multimodal_fusion_stack": 0.9999,
+      "catboost_multimodal": 0.9999,
+      "tabm_deep_tabular": 0.9999,
+      "indobert_finetuned": 0.9333
+    },
+    "dominant_friction": "sem_exit_switching",
+    "friction_similarities": {
+      "sem_outage_login": 0.8547,
+      "sem_fee_admin": 0.8303,
+      "sem_payment_qris_transfer": 0.8351,
+      "sem_cs_support_failure": 0.8328,
+      "sem_kyc_account_block": 0.8406,
+      "sem_exit_switching": 0.8697
+    },
+    "top_shap_drivers": [
+      {
+        "feature": "e5_svd_01",
+        "shap_value": 1.5375,
+        "feature_value": -0.1687
+      },
+      {
+        "feature": "e5_svd_04",
+        "shap_value": 0.606,
+        "feature_value": -0.0403
+      },
+      {
+        "feature": "bank_id",
+        "shap_value": 0.4768,
+        "feature_value": "livin_mandiri"
+      },
+      {
+        "feature": "e5_svd_11",
+        "shap_value": 0.4736,
+        "feature_value": -0.0887
+      },
+      {
+        "feature": "e5_svd_05",
+        "shap_value": -0.2666,
+        "feature_value": 0.0732
+      },
+      {
+        "feature": "e5_svd_14",
+        "shap_value": 0.2477,
+        "feature_value": 0.0246
+      }
+    ]
+  },
+  {
+    "review_id": "00c4cff5-d6db-4003-92bf-daa64454a010",
+    "bank_id": "livin_mandiri",
+    "display_name": "Livin' by Mandiri",
+    "segment": "incumbent_kbmi4",
+    "platform": "android_play_store",
+    "app_version": "unknown",
+    "reviewed_at": "2026-12-28 19:25:22+00:00",
+    "observed_score": 1,
+    "observed_churn_risk": 1,
+    "explicit_exit_intent": true,
+    "content": "Beralih ke bank yg lain, di sini uang nya g' cair² pdhal sebagai pedagang kecil uang nya hrus di putar terus buat modal. Bukan mempermudah malah jdi mempersulit di mandiri ini.",
+    "probabilities": {
+      "multimodal_fusion_stack": 0.989,
+      "catboost_multimodal": 0.9045,
+      "tabm_deep_tabular": 0.898,
+      "indobert_finetuned": 0.9417
+    },
+    "dominant_friction": "sem_exit_switching",
+    "friction_similarities": {
+      "sem_outage_login": 0.8549,
+      "sem_fee_admin": 0.8579,
+      "sem_payment_qris_transfer": 0.8616,
+      "sem_cs_support_failure": 0.8304,
+      "sem_kyc_account_block": 0.8516,
+      "sem_exit_switching": 0.8698
+    },
+    "top_shap_drivers": [
+      {
+        "feature": "e5_svd_01",
+        "shap_value": 1.1463,
+        "feature_value": -0.1133
+      },
+      {
+        "feature": "e5_svd_08",
+        "shap_value": 0.7634,
+        "feature_value": 0.1124
+      },
+      {
+        "feature": "bank_id",
+        "shap_value": 0.4943,
+        "feature_value": "livin_mandiri"
+      },
+      {
+        "feature": "e5_svd_06",
+        "shap_value": -0.4286,
+        "feature_value": -0.0778
+      },
+      {
+        "feature": "e5_svd_14",
+        "shap_value": 0.4151,
+        "feature_value": 0.0551
+      },
+      {
+        "feature": "e5_svd_17",
+        "shap_value": 0.2706,
+        "feature_value": 0.0448
+      }
+    ]
+  },
+  {
+    "review_id": "0026b040-105a-47cb-9410-87db35a33ef6",
+    "bank_id": "livin_mandiri",
+    "display_name": "Livin' by Mandiri",
+    "segment": "incumbent_kbmi4",
+    "platform": "android_play_store",
+    "app_version": "3.10.0",
+    "reviewed_at": "2026-12-25 15:33:46+00:00",
+    "observed_score": 1,
+    "observed_churn_risk": 1,
+    "explicit_exit_intent": true,
+    "content": "tidak bisa login sdh diuninstal, kmbali diinstal ttp tdk bsa login",
+    "probabilities": {
+      "multimodal_fusion_stack": 0.9254,
+      "catboost_multimodal": 0.9045,
+      "tabm_deep_tabular": 0.864,
+      "indobert_finetuned": 0.8462
+    },
+    "dominant_friction": "sem_outage_login",
+    "friction_similarities": {
+      "sem_outage_login": 0.9064,
+      "sem_fee_admin": 0.8446,
+      "sem_payment_qris_transfer": 0.8979,
+      "sem_cs_support_failure": 0.8716,
+      "sem_kyc_account_block": 0.8835,
+      "sem_exit_switching": 0.879
+    },
+    "top_shap_drivers": [
+      {
+        "feature": "e5_svd_01",
+        "shap_value": 1.142,
+        "feature_value": -0.1507
+      },
+      {
+        "feature": "e5_svd_04",
+        "shap_value": 0.7938,
+        "feature_value": -0.1035
+      },
+      {
+        "feature": "sem_outage_login",
+        "shap_value": 0.4669,
+        "feature_value": 0.9064
+      },
+      {
+        "feature": "e5_svd_14",
+        "shap_value": -0.3798,
+        "feature_value": -0.0637
+      },
+      {
+        "feature": "bank_id",
+        "shap_value": 0.3584,
+        "feature_value": "livin_mandiri"
+      },
+      {
+        "feature": "e5_svd_11",
+        "shap_value": -0.3502,
+        "feature_value": 0.0725
+      }
+    ]
+  },
+  {
+    "review_id": "d0449f2e-bf17-41d9-b106-d4025ca8b84c",
+    "bank_id": "mybca",
+    "display_name": "myBCA",
+    "segment": "incumbent_kbmi4",
+    "platform": "android_play_store",
+    "app_version": "unknown",
+    "reviewed_at": "2026-12-19 13:19:55+00:00",
+    "observed_score": 1,
+    "observed_churn_risk": 1,
+    "explicit_exit_intent": true,
+    "content": "semua tahapan berhasil tp saat verifikasi wajah selalu gagal dan diharuskan untuk datang ke kantor cabang atau video call. padahal ini baru proses pendaftaran di aplikasi bukan proses transfer tp kenapa dibikin ribet seperti ini jadinya uninstall saja, pendaftarannya ribet tidak seperti bca Mobile yg lebih mudah",
+    "probabilities": {
+      "multimodal_fusion_stack": 0.9254,
+      "catboost_multimodal": 0.9045,
+      "tabm_deep_tabular": 0.898,
+      "indobert_finetuned": 0.9643
+    },
+    "dominant_friction": "sem_kyc_account_block",
+    "friction_similarities": {
+      "sem_outage_login": 0.8756,
+      "sem_fee_admin": 0.8465,
+      "sem_payment_qris_transfer": 0.8782,
+      "sem_cs_support_failure": 0.8691,
+      "sem_kyc_account_block": 0.8878,
+      "sem_exit_switching": 0.8872
+    },
+    "top_shap_drivers": [
+      {
+        "feature": "e5_svd_01",
+        "shap_value": 1.4999,
+        "feature_value": -0.1335
+      },
+      {
+        "feature": "sem_outage_login",
+        "shap_value": 0.453,
+        "feature_value": 0.8756
+      },
+      {
+        "feature": "sem_kyc_account_block",
+        "shap_value": 0.4063,
+        "feature_value": 0.8878
+      },
+      {
+        "feature": "e5_svd_09",
+        "shap_value": 0.3976,
+        "feature_value": -0.0705
+      },
+      {
+        "feature": "sem_payment_qris_transfer",
+        "shap_value": 0.2934,
+        "feature_value": 0.8782
+      },
+      {
+        "feature": "e5_svd_02",
+        "shap_value": 0.2354,
+        "feature_value": -0.1783
+      }
+    ]
+  },
+  {
+    "review_id": "7d3f711c-0601-4670-acd5-220a4b4f1568",
+    "bank_id": "mybca",
+    "display_name": "myBCA",
+    "segment": "incumbent_kbmi4",
+    "platform": "android_play_store",
+    "app_version": "2.25.0",
+    "reviewed_at": "2026-12-21 17:59:03+00:00",
+    "observed_score": 2,
+    "observed_churn_risk": 1,
+    "explicit_exit_intent": true,
+    "content": "nyesel beralih ke my BCA gak tau lemot parah2 kesel2 sya hapus aja ini kalo gak sya blokir...",
+    "probabilities": {
+      "multimodal_fusion_stack": 0.8995,
+      "catboost_multimodal": 0.7885,
+      "tabm_deep_tabular": 0.7826,
+      "indobert_finetuned": 0.8289
+    },
+    "dominant_friction": "sem_exit_switching",
+    "friction_similarities": {
+      "sem_outage_login": 0.8426,
+      "sem_fee_admin": 0.777,
+      "sem_payment_qris_transfer": 0.8366,
+      "sem_cs_support_failure": 0.8206,
+      "sem_kyc_account_block": 0.8194,
+      "sem_exit_switching": 0.8451
+    },
+    "top_shap_drivers": [
+      {
+        "feature": "e5_svd_01",
+        "shap_value": 1.6136,
+        "feature_value": -0.1917
+      },
+      {
+        "feature": "e5_svd_04",
+        "shap_value": 0.7592,
+        "feature_value": -0.1475
+      },
+      {
+        "feature": "e5_svd_05",
+        "shap_value": -0.3613,
+        "feature_value": 0.1065
+      },
+      {
+        "feature": "e5_svd_14",
+        "shap_value": -0.3489,
+        "feature_value": -0.0801
+      },
+      {
+        "feature": "e5_svd_06",
+        "shap_value": 0.2631,
+        "feature_value": 0.0118
+      },
+      {
+        "feature": "e5_svd_03",
+        "shap_value": 0.2175,
+        "feature_value": -0.041
+      }
+    ]
+  },
+  {
+    "review_id": "b6602b47-a9d8-4986-9273-fdc66a76a1b3",
+    "bank_id": "mybca",
+    "display_name": "myBCA",
+    "segment": "incumbent_kbmi4",
+    "platform": "android_play_store",
+    "app_version": "unknown",
+    "reviewed_at": "2026-12-30 02:37:21+00:00",
+    "observed_score": 1,
+    "observed_churn_risk": 1,
+    "explicit_exit_intent": true,
+    "content": "APLIKASI SERING KELUAR PADAHAL UDAH VERSI TERBARU, MAKIN SINI MAKIN JELEK, MENDING PINDAH KE BANK LAIN AJA",
+    "probabilities": {
+      "multimodal_fusion_stack": 0.8995,
+      "catboost_multimodal": 0.6596,
+      "tabm_deep_tabular": 0.864,
+      "indobert_finetuned": 0.9333
+    },
+    "dominant_friction": "sem_outage_login",
+    "friction_similarities": {
+      "sem_outage_login": 0.8634,
+      "sem_fee_admin": 0.8457,
+      "sem_payment_qris_transfer": 0.8401,
+      "sem_cs_support_failure": 0.823,
+      "sem_kyc_account_block": 0.8387,
+      "sem_exit_switching": 0.8614
+    },
+    "top_shap_drivers": [
+      {
+        "feature": "uppercase_ratio",
+        "shap_value": 0.8628,
+        "feature_value": 1.0
+      },
+      {
+        "feature": "e5_svd_01",
+        "shap_value": 0.5398,
+        "feature_value": -0.0506
+      },
+      {
+        "feature": "e5_svd_04",
+        "shap_value": 0.4404,
+        "feature_value": -0.0128
+      },
+      {
+        "feature": "e5_svd_06",
+        "shap_value": -0.4328,
+        "feature_value": -0.0912
+      },
+      {
+        "feature": "e5_svd_11",
+        "shap_value": 0.3332,
+        "feature_value": -0.0768
+      },
+      {
+        "feature": "sem_outage_login",
+        "shap_value": 0.3047,
+        "feature_value": 0.8634
+      }
+    ]
+  },
+  {
+    "review_id": "34a75544-db90-4bd3-8395-c36c97e4403c",
+    "bank_id": "mybca",
+    "display_name": "myBCA",
+    "segment": "incumbent_kbmi4",
+    "platform": "android_play_store",
+    "app_version": "2.25.0",
+    "reviewed_at": "2026-12-19 22:09:36+00:00",
+    "observed_score": 1,
+    "observed_churn_risk": 1,
+    "explicit_exit_intent": false,
+    "content": "mau verifikasi wajah susah bener ..... sinyal sudah 3 jaringan gagal terus, sekalinya berhasil verifikasi malah loading nya lama bgt sampe gagal konek sendiri dan akhirnya ngulang lagi verifikasi nya ..... aman sih aman tpi mbanking itu untuk mempermudah transaksi..... ini udh gagal verifikasi disuruh datang ke kantor cabang gmna lah aneh bgt kok yg gagal aplikasi nya malah nasabah yg dibikin ribet ..... mending pake BCA mobile",
+    "probabilities": {
+      "multimodal_fusion_stack": 0.989,
+      "catboost_multimodal": 0.9738,
+      "tabm_deep_tabular": 0.9908,
+      "indobert_finetuned": 0.9333
+    },
+    "dominant_friction": "sem_kyc_account_block",
+    "friction_similarities": {
+      "sem_outage_login": 0.8809,
+      "sem_fee_admin": 0.8343,
+      "sem_payment_qris_transfer": 0.8786,
+      "sem_cs_support_failure": 0.8604,
+      "sem_kyc_account_block": 0.8954,
+      "sem_exit_switching": 0.8743
+    },
+    "top_shap_drivers": [
+      {
+        "feature": "e5_svd_01",
+        "shap_value": 1.5507,
+        "feature_value": -0.1647
+      },
+      {
+        "feature": "e5_svd_14",
+        "shap_value": 0.4904,
+        "feature_value": 0.0812
+      },
+      {
+        "feature": "sem_outage_login",
+        "shap_value": 0.4801,
+        "feature_value": 0.8809
+      },
+      {
+        "feature": "sem_kyc_account_block",
+        "shap_value": 0.4067,
+        "feature_value": 0.8954
+      },
+      {
+        "feature": "e5_svd_09",
+        "shap_value": 0.3193,
+        "feature_value": -0.0512
+      },
+      {
+        "feature": "sem_payment_qris_transfer",
+        "shap_value": 0.2606,
+        "feature_value": 0.8786
+      }
+    ]
+  },
+  {
+    "review_id": "48f7857b-13b3-4d8b-aa7c-6667a491f0e9",
+    "bank_id": "seabank",
+    "display_name": "SeaBank",
+    "segment": "digital_bank",
+    "platform": "android_play_store",
+    "app_version": "3.58.0",
+    "reviewed_at": "2026-12-30 23:32:32+00:00",
+    "observed_score": 5,
+    "observed_churn_risk": 0,
+    "explicit_exit_intent": false,
+    "content": "sulit klo penarikan 1 juta trs ada penawaran tpi tdk pernah di acc pdhl sy sdh lama pke aplikasi ini...",
+    "probabilities": {
+      "multimodal_fusion_stack": 0.7991,
+      "catboost_multimodal": 0.8367,
+      "tabm_deep_tabular": 0.7826,
+      "indobert_finetuned": 0.8289
+    },
+    "dominant_friction": "sem_outage_login",
+    "friction_similarities": {
+      "sem_outage_login": 0.8474,
+      "sem_fee_admin": 0.813,
+      "sem_payment_qris_transfer": 0.8421,
+      "sem_cs_support_failure": 0.8203,
+      "sem_kyc_account_block": 0.8274,
+      "sem_exit_switching": 0.8398
+    },
+    "top_shap_drivers": [
+      {
+        "feature": "e5_svd_01",
+        "shap_value": 2.0939,
+        "feature_value": -0.1815
+      },
+      {
+        "feature": "e5_svd_04",
+        "shap_value": 0.6617,
+        "feature_value": -0.0499
+      },
+      {
+        "feature": "e5_svd_09",
+        "shap_value": 0.3567,
+        "feature_value": -0.0526
+      },
+      {
+        "feature": "e5_svd_05",
+        "shap_value": -0.2878,
+        "feature_value": 0.0602
+      },
+      {
+        "feature": "bank_id",
+        "shap_value": -0.2234,
+        "feature_value": "seabank"
+      },
+      {
+        "feature": "e5_svd_11",
+        "shap_value": 0.2179,
+        "feature_value": -0.0464
+      }
+    ]
+  },
+  {
+    "review_id": "360e8da2-50ac-4d4f-be89-e19d6b67d04c",
+    "bank_id": "seabank",
+    "display_name": "SeaBank",
+    "segment": "digital_bank",
+    "platform": "android_play_store",
+    "app_version": "3.58.0",
+    "reviewed_at": "2026-12-31 00:16:22+00:00",
+    "observed_score": 1,
+    "observed_churn_risk": 1,
+    "explicit_exit_intent": false,
+    "content": "transaksi nyentuh 50jt fitur pinjaman ada tapi selalu di tolak, sangat mengecewakan padahal saya sudah menunggu 2 bulan, jadi males untuk bertransaksi lagi di seabank 👎",
+    "probabilities": {
+      "multimodal_fusion_stack": 0.7991,
+      "catboost_multimodal": 0.8367,
+      "tabm_deep_tabular": 0.7554,
+      "indobert_finetuned": 0.9417
+    },
+    "dominant_friction": "sem_payment_qris_transfer",
+    "friction_similarities": {
+      "sem_outage_login": 0.8611,
+      "sem_fee_admin": 0.8511,
+      "sem_payment_qris_transfer": 0.873,
+      "sem_cs_support_failure": 0.8544,
+      "sem_kyc_account_block": 0.859,
+      "sem_exit_switching": 0.8713
+    },
+    "top_shap_drivers": [
+      {
+        "feature": "e5_svd_01",
+        "shap_value": 2.1275,
+        "feature_value": -0.1549
+      },
+      {
+        "feature": "e5_svd_08",
+        "shap_value": 0.856,
+        "feature_value": 0.1224
+      },
+      {
+        "feature": "e5_svd_04",
+        "shap_value": -0.6468,
+        "feature_value": 0.0761
+      },
+      {
+        "feature": "e5_svd_14",
+        "shap_value": 0.5682,
+        "feature_value": 0.1072
+      },
+      {
+        "feature": "sem_outage_login",
+        "shap_value": 0.3573,
+        "feature_value": 0.8611
+      },
+      {
+        "feature": "sem_kyc_account_block",
+        "shap_value": 0.3415,
+        "feature_value": 0.859
+      }
+    ]
+  },
+  {
+    "review_id": "f059529e-7e92-4e4d-8929-22d709092267",
+    "bank_id": "seabank",
+    "display_name": "SeaBank",
+    "segment": "digital_bank",
+    "platform": "android_play_store",
+    "app_version": "3.58.0",
+    "reviewed_at": "2026-12-31 04:42:10+00:00",
+    "observed_score": 5,
+    "observed_churn_risk": 0,
+    "explicit_exit_intent": false,
+    "content": "akun aku tiba tiba gabisa d buka d blokir ,ada tulisan akun kamu d batasi untuk demi ke amanan ,mana ada saldo nya besar dari hasil uang gajihan kerja 😭😭😭😭",
+    "probabilities": {
+      "multimodal_fusion_stack": 0.7991,
+      "catboost_multimodal": 0.8507,
+      "tabm_deep_tabular": 0.7826,
+      "indobert_finetuned": 0.9999
+    },
+    "dominant_friction": "sem_exit_switching",
+    "friction_similarities": {
+      "sem_outage_login": 0.8517,
+      "sem_fee_admin": 0.8399,
+      "sem_payment_qris_transfer": 0.841,
+      "sem_cs_support_failure": 0.8245,
+      "sem_kyc_account_block": 0.8637,
+      "sem_exit_switching": 0.8651
+    },
+    "top_shap_drivers": [
+      {
+        "feature": "e5_svd_01",
+        "shap_value": 2.206,
+        "feature_value": -0.1939
+      },
+      {
+        "feature": "e5_svd_08",
+        "shap_value": 0.5832,
+        "feature_value": 0.094
+      },
+      {
+        "feature": "e5_svd_04",
+        "shap_value": 0.5554,
+        "feature_value": -0.0368
+      },
+      {
+        "feature": "sem_kyc_account_block",
+        "shap_value": 0.3839,
+        "feature_value": 0.8637
+      },
+      {
+        "feature": "e5_svd_05",
+        "shap_value": -0.3284,
+        "feature_value": 0.0875
+      },
+      {
+        "feature": "bank_id",
+        "shap_value": -0.215,
+        "feature_value": "seabank"
+      }
+    ]
+  },
+  {
+    "review_id": "9f2da0cd-6c7c-4f51-82cb-82bc5640cc73",
+    "bank_id": "seabank",
+    "display_name": "SeaBank",
+    "segment": "digital_bank",
+    "platform": "android_play_store",
+    "app_version": "unknown",
+    "reviewed_at": "2026-12-31 11:17:41+00:00",
+    "observed_score": 1,
+    "observed_churn_risk": 1,
+    "explicit_exit_intent": false,
+    "content": "gk jelas laporan dari bulan Maret gk di tangani, di hubungi jawabnya cuma minta tunggu\" saja, hampir ganti tahun masih di suruh tunggu,kacau",
+    "probabilities": {
+      "multimodal_fusion_stack": 0.7991,
+      "catboost_multimodal": 0.7885,
+      "tabm_deep_tabular": 0.7554,
+      "indobert_finetuned": 0.9417
+    },
+    "dominant_friction": "sem_outage_login",
+    "friction_similarities": {
+      "sem_outage_login": 0.8595,
+      "sem_fee_admin": 0.829,
+      "sem_payment_qris_transfer": 0.8446,
+      "sem_cs_support_failure": 0.8478,
+      "sem_kyc_account_block": 0.8332,
+      "sem_exit_switching": 0.8485
+    },
+    "top_shap_drivers": [
+      {
+        "feature": "e5_svd_01",
+        "shap_value": 2.0717,
+        "feature_value": -0.1486
+      },
+      {
+        "feature": "e5_svd_09",
+        "shap_value": 0.3628,
+        "feature_value": -0.0872
+      },
+      {
+        "feature": "sem_outage_login",
+        "shap_value": 0.3336,
+        "feature_value": 0.8595
+      },
+      {
+        "feature": "e5_svd_14",
+        "shap_value": 0.308,
+        "feature_value": 0.0545
+      },
+      {
+        "feature": "e5_svd_05",
+        "shap_value": -0.2674,
+        "feature_value": 0.0676
+      },
+      {
+        "feature": "bank_id",
+        "shap_value": -0.2043,
+        "feature_value": "seabank"
+      }
+    ]
+  },
+  {
+    "review_id": "6c2fa02a-03da-4f04-935f-cd9a41e29902",
+    "bank_id": "wondr_bni",
+    "display_name": "wondr by BNI",
+    "segment": "incumbent_kbmi4",
+    "platform": "android_play_store",
+    "app_version": "1.6.3",
+    "reviewed_at": "2026-12-30 00:59:43+00:00",
+    "observed_score": 2,
+    "observed_churn_risk": 1,
+    "explicit_exit_intent": true,
+    "content": "awalnya aku malas buat kasih Bintan tapi karna aku merasa di rugikan aku buka suara, kenapa setiap aku mau transaksi selalu ada masalah error awalnya sekali aja, kok makin lama makin sering errornya aku kira saldo aku nga cukup ternyata emang dari aplikasinya yang bermasalah kalo gini terus mending ganti bank..............!!!!!!",
+    "probabilities": {
+      "multimodal_fusion_stack": 0.7991,
+      "catboost_multimodal": 0.8367,
+      "tabm_deep_tabular": 0.7554,
+      "indobert_finetuned": 0.8043
+    },
+    "dominant_friction": "sem_exit_switching",
+    "friction_similarities": {
+      "sem_outage_login": 0.8565,
+      "sem_fee_admin": 0.8444,
+      "sem_payment_qris_transfer": 0.8571,
+      "sem_cs_support_failure": 0.8537,
+      "sem_kyc_account_block": 0.8571,
+      "sem_exit_switching": 0.8746
+    },
+    "top_shap_drivers": [
+      {
+        "feature": "e5_svd_01",
+        "shap_value": 1.9933,
+        "feature_value": -0.1483
+      },
+      {
+        "feature": "e5_svd_04",
+        "shap_value": -0.8988,
+        "feature_value": 0.087
+      },
+      {
+        "feature": "exclamation_count",
+        "shap_value": 0.7792,
+        "feature_value": 6.0
+      },
+      {
+        "feature": "e5_svd_14",
+        "shap_value": 0.4018,
+        "feature_value": 0.0681
+      },
+      {
+        "feature": "sem_kyc_account_block",
+        "shap_value": 0.364,
+        "feature_value": 0.8571
+      },
+      {
+        "feature": "sem_outage_login",
+        "shap_value": 0.3061,
+        "feature_value": 0.8565
+      }
+    ]
+  },
+  {
+    "review_id": "6df47ab8-9a18-4eab-a8cb-b1f6225e88d5",
+    "bank_id": "wondr_bni",
+    "display_name": "wondr by BNI",
+    "segment": "incumbent_kbmi4",
+    "platform": "android_play_store",
+    "app_version": "1.6.3",
+    "reviewed_at": "2026-12-30 04:40:53+00:00",
+    "observed_score": 2,
+    "observed_churn_risk": 1,
+    "explicit_exit_intent": true,
+    "content": "Jadi nasabah BNI pertama sejak saya kelas 4 SD hingga saat ini. Knp? krn pelayanan selalu bagus tapi skrg?? Rasanya saya mau beralih ke bank lain saja krn sejak smlm aplikasi tdk bisa digunakan hingga pagi ini pukul 04.35!!! tidak ada notifikasi apapun jika memang ada masalah / pengembangan. Sistem stuck, sama sekali tidak bisa muncul layar login. Saya bukanlah pemilik rekening dgn nilai fantastis, tetapi terbayang gak jika pemilik hal tsb mau bertransaksi bisnis dan tdk bisa, brp kerugiannya??",
+    "probabilities": {
+      "multimodal_fusion_stack": 0.7991,
+      "catboost_multimodal": 0.8507,
+      "tabm_deep_tabular": 0.864,
+      "indobert_finetuned": 0.7627
+    },
+    "dominant_friction": "sem_outage_login",
+    "friction_similarities": {
+      "sem_outage_login": 0.8759,
+      "sem_fee_admin": 0.8283,
+      "sem_payment_qris_transfer": 0.867,
+      "sem_cs_support_failure": 0.8531,
+      "sem_kyc_account_block": 0.8498,
+      "sem_exit_switching": 0.8728
+    },
+    "top_shap_drivers": [
+      {
+        "feature": "e5_svd_01",
+        "shap_value": 1.8877,
+        "feature_value": -0.1497
+      },
+      {
+        "feature": "exclamation_count",
+        "shap_value": 0.8277,
+        "feature_value": 3.0
+      },
+      {
+        "feature": "sem_outage_login",
+        "shap_value": 0.5172,
+        "feature_value": 0.8759
+      },
+      {
+        "feature": "content_word_count",
+        "shap_value": 0.3749,
+        "feature_value": 80.0
+      },
+      {
+        "feature": "sem_kyc_account_block",
+        "shap_value": 0.2331,
+        "feature_value": 0.8498
+      },
+      {
+        "feature": "sem_payment_qris_transfer",
+        "shap_value": 0.2268,
+        "feature_value": 0.867
+      }
+    ]
+  },
+  {
+    "review_id": "924b5d1b-4e21-4199-b406-957dab8645cc",
+    "bank_id": "wondr_bni",
+    "display_name": "wondr by BNI",
+    "segment": "incumbent_kbmi4",
+    "platform": "android_play_store",
+    "app_version": "unknown",
+    "reviewed_at": "2026-12-30 11:13:56+00:00",
+    "observed_score": 1,
+    "observed_churn_risk": 1,
+    "explicit_exit_intent": false,
+    "content": "Aplikasinya jelek banget dan gajelas, mau tf uang ke bank lain tidak berhasil terus",
+    "probabilities": {
+      "multimodal_fusion_stack": 0.9737,
+      "catboost_multimodal": 0.9045,
+      "tabm_deep_tabular": 0.9908,
+      "indobert_finetuned": 0.9643
+    },
+    "dominant_friction": "sem_exit_switching",
+    "friction_similarities": {
+      "sem_outage_login": 0.8996,
+      "sem_fee_admin": 0.8768,
+      "sem_payment_qris_transfer": 0.9097,
+      "sem_cs_support_failure": 0.8921,
+      "sem_kyc_account_block": 0.9007,
+      "sem_exit_switching": 0.9276
+    },
+    "top_shap_drivers": [
+      {
+        "feature": "e5_svd_01",
+        "shap_value": 1.6536,
+        "feature_value": -0.1202
+      },
+      {
+        "feature": "sem_kyc_account_block",
+        "shap_value": 0.5403,
+        "feature_value": 0.9007
+      },
+      {
+        "feature": "sem_outage_login",
+        "shap_value": 0.5262,
+        "feature_value": 0.8996
+      },
+      {
+        "feature": "sem_payment_qris_transfer",
+        "shap_value": 0.4223,
+        "feature_value": 0.9097
+      },
+      {
+        "feature": "sem_cs_support_failure",
+        "shap_value": 0.4136,
+        "feature_value": 0.8921
+      },
+      {
+        "feature": "e5_svd_14",
+        "shap_value": 0.3905,
+        "feature_value": 0.062
+      }
+    ]
+  },
+  {
+    "review_id": "621c6375-722c-4be9-8e51-fc83200a9a7b",
+    "bank_id": "wondr_bni",
+    "display_name": "wondr by BNI",
+    "segment": "incumbent_kbmi4",
+    "platform": "android_play_store",
+    "app_version": "unknown",
+    "reviewed_at": "2026-12-30 15:10:54+00:00",
+    "observed_score": 1,
+    "observed_churn_risk": 1,
+    "explicit_exit_intent": false,
+    "content": "aplikasi banking apaan segala sumber duit irt dipertanyakan, udah jawab pekerjaan suami masih ga bisa juga daftar entah apa yang salah, aplikasi kurang bagus, jujur jelek, bye!",
+    "probabilities": {
+      "multimodal_fusion_stack": 0.9254,
+      "catboost_multimodal": 0.9045,
+      "tabm_deep_tabular": 0.898,
+      "indobert_finetuned": 0.9643
+    },
+    "dominant_friction": "sem_exit_switching",
+    "friction_similarities": {
+      "sem_outage_login": 0.8891,
+      "sem_fee_admin": 0.8429,
+      "sem_payment_qris_transfer": 0.8683,
+      "sem_cs_support_failure": 0.8544,
+      "sem_kyc_account_block": 0.8635,
+      "sem_exit_switching": 0.892
+    },
+    "top_shap_drivers": [
+      {
+        "feature": "e5_svd_01",
+        "shap_value": 1.7991,
+        "feature_value": -0.1343
+      },
+      {
+        "feature": "sem_outage_login",
+        "shap_value": 0.4161,
+        "feature_value": 0.8891
+      },
+      {
+        "feature": "sem_kyc_account_block",
+        "shap_value": 0.3781,
+        "feature_value": 0.8635
+      },
+      {
+        "feature": "e5_svd_14",
+        "shap_value": 0.3473,
+        "feature_value": 0.0396
+      },
+      {
+        "feature": "e5_svd_05",
+        "shap_value": -0.3241,
+        "feature_value": 0.058
+      },
+      {
+        "feature": "exclamation_count",
+        "shap_value": 0.2837,
+        "feature_value": 1.0
+      }
+    ]
+  }
+]

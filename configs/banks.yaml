@@ -1,0 +1,109 @@
+experiment:
+  name: "churnguard-id-banking-v2"
+  seed: 42
+  play_store_reviews_per_bank: 2500
+  app_store_max_pages_per_bank: 10
+  request_delay_seconds: 0.35
+  temporal_split:
+    train_frac: 0.70
+    val_frac: 0.15
+    test_frac: 0.15
+  lobo_holdout_banks:
+    - "jenius"
+    - "livin_mandiri"
+  # Realistic Indonesian retail banking retention economics (IDR)
+  economics:
+    avg_annual_clv_idr: 1850000.0
+    intervention_cost_idr: 45000.0
+    expected_save_rate: 0.22
+
+banks:
+  - bank_id: "mybca"
+    display_name: "myBCA"
+    institution: "PT Bank Central Asia Tbk"
+    ticker: "BBCA.JK"
+    segment: "incumbent_kbmi4"
+    play_store_id: "com.bca.mybca.omni.android"
+    app_store_id: "1440241902"
+    aliases: ["mybca", "bca", "bca mobile", "mbca", "halo bca", "halobca"]
+    policy_urls:
+      - "https://www.bca.co.id/id/Individu/layanan/e-banking/myBCA"
+      - "https://www.bca.co.id/id/Individu/layanan/Customer-Service/HaloBCA"
+
+  - bank_id: "livin_mandiri"
+    display_name: "Livin' by Mandiri"
+    institution: "PT Bank Mandiri (Persero) Tbk"
+    ticker: "BMRI.JK"
+    segment: "incumbent_kbmi4"
+    play_store_id: "id.bmri.livin"
+    app_store_id: "1555414743"
+    aliases: ["livin", "mandiri", "bank mandiri", "livin mandiri"]
+    policy_urls:
+      - "https://www.bankmandiri.co.id/livin"
+      - "https://www.bankmandiri.co.id/web/guest/bantuan"
+
+  - bank_id: "brimo"
+    display_name: "BRImo"
+    institution: "PT Bank Rakyat Indonesia (Persero) Tbk"
+    ticker: "BBRI.JK"
+    segment: "incumbent_kbmi4"
+    play_store_id: "id.co.bri.brimo"
+    app_store_id: "1439730817"
+    aliases: ["brimo", "bri", "bank bri"]
+    policy_urls:
+      - "https://bri.co.id/brimo"
+
+  - bank_id: "wondr_bni"
+    display_name: "wondr by BNI"
+    institution: "PT Bank Negara Indonesia (Persero) Tbk"
+    ticker: "BBNI.JK"
+    segment: "incumbent_kbmi4"
+    play_store_id: "id.bni.wondr"
+    app_store_id: "6499518320"
+    aliases: ["wondr", "bni", "bank bni", "bni mobile"]
+    policy_urls:
+      - "https://wondr.bni.co.id"
+
+  - bank_id: "bank_jago"
+    display_name: "Bank Jago"
+    institution: "PT Bank Jago Tbk"
+    ticker: "ARTO.JK"
+    segment: "digital_bank"
+    play_store_id: "com.jago.digitalBanking"
+    app_store_id: "1539402234"
+    aliases: ["jago", "bank jago", "jago syariah"]
+    policy_urls:
+      - "https://www.jago.com/id"
+
+  - bank_id: "blu_bca"
+    display_name: "blu by BCA Digital"
+    institution: "PT Bank Digital BCA"
+    ticker: "PRIVATE_BCA_DIGITAL"
+    segment: "digital_bank"
+    play_store_id: "com.bcadigital.blu"
+    app_store_id: "1550237185"
+    aliases: ["blu", "blu bca", "bca digital"]
+    policy_urls:
+      - "https://blubybcadigital.id/info/faq"
+
+  - bank_id: "seabank"
+    display_name: "SeaBank"
+    institution: "PT Bank Seabank Indonesia"
+    ticker: "PRIVATE_SEA"
+    segment: "digital_bank"
+    play_store_id: "id.co.bankbkemobile.digitalbank"
+    app_store_id: "1525477806"
+    aliases: ["seabank", "sea bank"]
+    policy_urls:
+      - "https://www.seabank.co.id"
+
+  - bank_id: "jenius"
+    display_name: "Jenius"
+    institution: "PT Bank SMBC Indonesia Tbk"
+    ticker: "BTPN.JK"
+    segment: "digital_bank"
+    play_store_id: "com.btpn.dc"
+    app_store_id: "1079340119"
+    aliases: ["jenius", "btpn", "smbc"]
+    policy_urls:
+      - "https://www.jenius.com/faq"

@@ -1,0 +1,10 @@
+version: 2
+
+sources:
+  - name: raw_lakehouse
+    schema: raw
+    tables:
+      - name: silver_reviews
+      - name: silver_bank_metadata
+      - name: silver_policy_docs
+      - name: bank_aliases

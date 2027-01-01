@@ -1,0 +1,62 @@
+version: 2
+
+models:
+  - name: mart_pit_churn_features
+    description: "Point-in-time causal Gold feature mart for multimodal bank churn modeling."
+    columns:
+      - name: review_id
+        data_tests:
+          - unique
+          - not_null
+      - name: bank_id
+        data_tests:
+          - not_null
+          - accepted_values:
+              arguments:
+                values:
+                  - mybca
+                  - livin_mandiri
+                  - brimo
+                  - wondr_bni
+                  - bank_jago
+                  - blu_bca
+                  - seabank
+                  - jenius
+      - name: platform
+        data_tests:
+          - not_null
+          - accepted_values:
+              arguments:
+                values: ["android_play_store", "ios_app_store"]
+      - name: is_churn_risk
+        data_tests:
+          - not_null
+          - accepted_values:
+              arguments:
+                values: [0, 1]
+      - name: reviewer_hash
+        data_tests:
+          - not_null
+      - name: reviewed_at
+        data_tests:
+          - not_null
+
+  - name: mart_bank_switching_flows
+    description: "Directed cross-bank competitor switching mentions from detractor reviews."
+    columns:
+      - name: source_bank_id
+        data_tests: [not_null]
+      - name: target_bank_id
+        data_tests: [not_null]
+      - name: switching_mention_count
+        data_tests: [not_null]
+
+  - name: mart_release_regression
+    description: "App version release regression monitor across Indonesian banking apps."
+    columns:
+      - name: bank_id
+        data_tests: [not_null]
+      - name: app_version_minor
+        data_tests: [not_null]
+      - name: review_count
+        data_tests: [not_null]

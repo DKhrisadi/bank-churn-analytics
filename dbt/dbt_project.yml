@@ -1,0 +1,19 @@
+name: "churnguard_lakehouse"
+version: "2.0.0"
+config-version: 2
+
+profile: "churnguard_duckdb"
+
+model-paths: ["models"]
+test-paths: ["tests"]
+target-path: "target"
+clean-targets:
+  - "target"
+  - "dbt_packages"
+
+models:
+  churnguard_lakehouse:
+    staging:
+      +materialized: view
+    marts:
+      +materialized: table

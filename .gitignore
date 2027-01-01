@@ -1,0 +1,37 @@
+# Python & uv
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+
+# Environment & secrets
+.env
+.env.local
+
+# Heavy local artifacts (keep small reproducible JSON summaries & manifests tracked)
+data/bronze/*.jsonl
+data/bronze/*.parquet
+data/bronze/web_html/
+data/silver/
+data/gold/
+data/lakehouse.duckdb*
+data/lancedb/
+mlruns/
+mlflow.db
+artifacts/models/
+artifacts/embeddings/
+dbt/target/
+dbt/logs/
+dbt/dbt_packages/
+dbt/.user.yml
+catboost_info/
+
+# Node / Web
+web/node_modules/
+web/dist/
+web/*.tsbuildinfo
+
+# OS
+.DS_Store

@@ -1,0 +1,37 @@
+{
+  "generated_at_utc": "2027-01-01T07:17:26.175887+00:00",
+  "silver": {
+    "raw_union_rows": 20850,
+    "silver_rows": 20339,
+    "dropped_rows": 511,
+    "contract_report": {
+      "contract_status": "PASSED",
+      "rows_validated": 20339,
+      "unique_banks": 8,
+      "platforms": [
+        "ios_app_store",
+        "android_play_store"
+      ],
+      "min_reviewed_at": "2025-07-09 09:16:55+00:00",
+      "max_reviewed_at": "2026-12-31 13:58:02+00:00",
+      "pii_raw_columns_present": false
+    }
+  },
+  "gold": {
+    "dbt_status": "PASSED",
+    "gold_marts": {
+      "mart_pit_churn_features": {
+        "rows": 20339,
+        "file": "data/gold/mart_pit_churn_features.parquet"
+      },
+      "mart_bank_switching_flows": {
+        "rows": 31,
+        "file": "data/gold/mart_bank_switching_flows.parquet"
+      },
+      "mart_release_regression": {
+        "rows": 60,
+        "file": "data/gold/mart_release_regression.parquet"
+      }
+    }
+  }
+}

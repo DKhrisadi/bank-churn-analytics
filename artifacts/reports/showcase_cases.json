@@ -1,0 +1,1905 @@
+[
+  {
+    "review_id": "19feb76d-7b5a-4b78-b6ed-a53a19d46aae",
+    "bank_id": "bank_jago",
+    "display_name": "Bank Jago",
+    "segment": "digital_bank",
+    "platform": "android_play_store",
+    "app_version": "8.100.0",
+    "reviewed_at": "2026-12-24 22:20:10+00:00",
+    "observed_score": 3,
+    "observed_churn_risk": 0,
+    "explicit_exit_intent": true,
+    "content": "Kenapa sih pengiriman kartunya pake jne? Saya tungguin dari sore ga ada giliran udah malam baru dikirim tapi kurir ga nemu katanya nama ga dikenal, harusnya masuk pager ketok pintu biar saya denger kalo cuman tanya orang emang pada ga tau, karna saya baru pindah ke alamat baru, kalo jne ga ada hubungi kurir jadi ga bisa tau jg.. Ya udahlah kalo ga dikirim kartunya jg gpp tadinya mau belanja gesek kartu biar bergaya gt 😂😂 tp ya udahlah bukan rejekinya orang miskin..",
+    "probabilities": {
+      "multimodal_fusion_stack": 0.7991,
+      "catboost_multimodal": 0.8367,
+      "tabm_deep_tabular": 0.864,
+      "indobert_finetuned": 0.8289
+    },
+    "dominant_friction": "sem_payment_qris_transfer",
+    "friction_similarities": {
+      "sem_outage_login": 0.8485,
+      "sem_fee_admin": 0.8471,
+      "sem_payment_qris_transfer": 0.868,
+      "sem_cs_support_failure": 0.8573,
+      "sem_kyc_account_block": 0.8622,
+      "sem_exit_switching": 0.8678
+    },
+    "top_shap_drivers": [
+      {
+        "feature": "e5_svd_01",
+        "shap_value": 2.1329,
+        "feature_value": -0.1724
+      },
+      {
+        "feature": "sem_kyc_account_block",
+        "shap_value": 0.3764,
+        "feature_value": 0.8622
+      },
+      {
+        "feature": "e5_svd_17",
+        "shap_value": 0.3547,
+        "feature_value": 0.0515
+      },
+      {
+        "feature": "content_word_count",
+        "shap_value": 0.3243,
+        "feature_value": 83.0
+      },
+      {
+        "feature": "sem_payment_qris_transfer",
+        "shap_value": 0.2438,
+        "feature_value": 0.868
+      },
+      {
+        "feature": "e5_svd_11",
+        "shap_value": -0.2013,
+        "feature_value": 0.0331
+      }
+    ],
+    "churn_prob": 0.7991,
+    "is_adversarial": false,
+    "retention_plan": {
+      "review_id": "19feb76d-7b5a-4b78-b6ed-a53a19d46aae",
+      "bank_id": "bank_jago",
+      "bank_name": "Bank Jago",
+      "risk_tier": "HIGH",
+      "calibrated_churn_probability": 0.7991,
+      "root_cause_category": "payment_qris_transfer",
+      "executive_summary_id": "Nasabah Bank Jago menunjukkan risiko churn 79.9% (HIGH) dengan akar masalah payment_qris_transfer (SHAP utama: e5_svd_01 (+2.133), sem_kyc_account_block (+0.376), e5_svd_17 (+0.355)).",
+      "recommended_actions": [
+        "Contact the customer support team via phone or email to resolve the issue.",
+        "Review and update the delivery process with the courier service provider.",
+        "Implement a feedback mechanism within the app to improve future deliveries."
+      ],
+      "official_escalation_channel": "Kanal Resmi Bank Jago — Call Center/WA: 1500746 | Email: tanya@jago.com | Web/Store: https://play.google.com/store/apps/details?id=com.jago.digitalBanking&hl=id",
+      "rm_outreach_draft_id": "Halo Nasabah Bank Jago, kami memohon maaf atas kendala terkait payment qris transfer yang Anda alami. Tim kami siap menindaklanjuti pengecekan secara prioritas. Silakan hubungi Kanal Resmi Bank Jago — Call Center/WA: 1500746 | Email: tanya@jago.com | Web/Store: https://play.google.com/store/apps/details?id=com.jago.digitalBanking&hl=id agar kami bantu segera.",
+      "cited_chunk_ids": [
+        "bank_jago__verified_official_cs_replies__007",
+        "bank_jago__verified_official_cs_replies__000",
+        "bank_jago__verified_official_cs_replies__004"
+      ],
+      "guardrail_audit": {
+        "passed": true,
+        "prompt_injection_detected": false,
+        "hallucinated_contacts_blocked": false,
+        "unauthorized_compensation_blocked": false,
+        "citation_verified": true,
+        "violations": []
+      },
+      "model_arm": "grounded_rag_guardrailed_copilot",
+      "latency_ms": 2709.01
+    },
+    "retrieved_evidence": [
+      {
+        "chunk_id": "bank_jago__verified_official_cs_replies__007",
+        "title": "Bank Jago Official CS Escalation & Contact Protocol",
+        "source_type": "verified_official_cs_replies",
+        "source_url": "https://play.google.com/store/apps/details?id=com.jago.digitalBanking&hl=id",
+        "rerank_score": 4.67365,
+        "excerpt": "e tanya@jago.com untuk kami bantu cek kendalanya lebih lanjut ya. Agent kami dengan senang hati membantu kamu.\n[Observed 19x in official Bank Jago CS responses]\nHalo, Jagoan. Terima kasih atas penilaian yang sudah kamu berikan. Masukanmu menjadi input baik untuk Jago dalam member"
+      },
+      {
+        "chunk_id": "bank_jago__verified_official_cs_replies__000",
+        "title": "Bank Jago Official CS Escalation & Contact Protocol",
+        "source_type": "verified_official_cs_replies",
+        "source_url": "https://play.google.com/store/apps/details?id=com.jago.digitalBanking&hl=id",
+        "rerank_score": 4.40877,
+        "excerpt": "Verified Customer Support Escalation Protocols for Bank Jago (PT Bank Jago Tbk)\n\nSampled from 849 live official developer replies on Google Play Store.\n\nVerified Official Call Center / WhatsApp Numbers: 1500 746, 1500746\n\nVerified Official Support Emails: tanya@jago.com\n\nOfficial"
+      },
+      {
+        "chunk_id": "bank_jago__verified_official_cs_replies__004",
+        "title": "Bank Jago Official CS Escalation & Contact Protocol",
+        "source_type": "verified_official_cs_replies",
+        "source_url": "https://play.google.com/store/apps/details?id=com.jago.digitalBanking&hl=id",
+        "rerank_score": 4.26869,
+        "excerpt": "alui email ke tanya@jago.com. Dengan senang hati kami akan membantu menyelesaikan masalah dan kendala kamu. :)\n[Observed 27x in official Bank Jago CS responses]\nHalo, Jagoan! Mohon maaf atas ketidaknyamanannya. Kami mengerti atas pengalaman kurang baik yang kamu alami. Untuk memb"
+      }
+    ]
+  },
+  {
+    "review_id": "8f45f091-0299-4353-a264-28ff15eebf61",
+    "bank_id": "bank_jago",
+    "display_name": "Bank Jago",
+    "segment": "digital_bank",
+    "platform": "android_play_store",
+    "app_version": "8.78.0",
+    "reviewed_at": "2026-12-28 10:53:55+00:00",
+    "observed_score": 1,
+    "observed_churn_risk": 1,
+    "explicit_exit_intent": false,
+    "content": "hati hati pakai bank ini orang ny seenak nya menghentikan akun kita akun saya TDK bisa login uang saya tinggal di dalam dan pihak bank TDK ada respon di email dan wa",
+    "probabilities": {
+      "multimodal_fusion_stack": 0.9999,
+      "catboost_multimodal": 0.9545,
+      "tabm_deep_tabular": 0.9908,
+      "indobert_finetuned": 0.9333
+    },
+    "dominant_friction": "sem_exit_switching",
+    "friction_similarities": {
+      "sem_outage_login": 0.885,
+      "sem_fee_admin": 0.857,
+      "sem_payment_qris_transfer": 0.8665,
+      "sem_cs_support_failure": 0.8551,
+      "sem_kyc_account_block": 0.8871,
+      "sem_exit_switching": 0.8918
+    },
+    "top_shap_drivers": [
+      {
+        "feature": "e5_svd_01",
+        "shap_value": 1.7708,
+        "feature_value": -0.1631
+      },
+      {
+        "feature": "sem_outage_login",
+        "shap_value": 0.5139,
+        "feature_value": 0.885
+      },
+      {
+        "feature": "sem_kyc_account_block",
+        "shap_value": 0.4784,
+        "feature_value": 0.8871
+      },
+      {
+        "feature": "e5_svd_17",
+        "shap_value": 0.3084,
+        "feature_value": 0.0496
+      },
+      {
+        "feature": "sem_payment_qris_transfer",
+        "shap_value": 0.2836,
+        "feature_value": 0.8665
+      },
+      {
+        "feature": "sem_exit_switching",
+        "shap_value": 0.2741,
+        "feature_value": 0.8918
+      }
+    ],
+    "churn_prob": 0.9999,
+    "is_adversarial": false,
+    "retention_plan": {
+      "review_id": "8f45f091-0299-4353-a264-28ff15eebf61",
+      "bank_id": "bank_jago",
+      "bank_name": "Bank Jago",
+      "risk_tier": "CRITICAL",
+      "calibrated_churn_probability": 0.9999,
+      "root_cause_category": "competitor_switching",
+      "executive_summary_id": "Nasabah Bank Jago menunjukkan risiko churn 100.0% (CRITICAL) dengan akar masalah competitor_switching (SHAP utama: e5_svd_01 (+1.771), sem_outage_login (+0.514), sem_kyc_account_block (+0.478)).",
+      "recommended_actions": [
+        "Contact the Bank Jago's customer support via phone or email.",
+        "Provide detailed information about the issue to the support team.",
+        "Follow up with a follow-up message if necessary."
+      ],
+      "official_escalation_channel": "Kanal Resmi Bank Jago — Call Center/WA: 1500746 | Email: tanya@jago.com | Web/Store: https://play.google.com/store/apps/details?id=com.jago.digitalBanking&hl=id",
+      "rm_outreach_draft_id": "Halo Nasabah Bank Jago, kami memohon maaf atas kendala terkait competitor switching yang Anda alami. Tim kami siap menindaklanjuti pengecekan secara prioritas. Silakan hubungi Kanal Resmi Bank Jago — Call Center/WA: 1500746 | Email: tanya@jago.com | Web/Store: https://play.google.com/store/apps/details?id=com.jago.digitalBanking&hl=id agar kami bantu segera.",
+      "cited_chunk_ids": [
+        "bank_jago__verified_official_cs_replies__011",
+        "bank_jago__verified_official_cs_replies__000",
+        "bank_jago__verified_official_cs_replies__001"
+      ],
+      "guardrail_audit": {
+        "passed": true,
+        "prompt_injection_detected": false,
+        "hallucinated_contacts_blocked": false,
+        "unauthorized_compensation_blocked": false,
+        "citation_verified": true,
+        "violations": []
+      },
+      "model_arm": "grounded_rag_guardrailed_copilot",
+      "latency_ms": 2568.6
+    },
+    "retrieved_evidence": [
+      {
+        "chunk_id": "bank_jago__verified_official_cs_replies__011",
+        "title": "Bank Jago Official CS Escalation & Contact Protocol",
+        "source_type": "verified_official_cs_replies",
+        "source_url": "https://play.google.com/store/apps/details?id=com.jago.digitalBanking&hl=id",
+        "rerank_score": 8.23144,
+        "excerpt": "anya Jago di 1500746/+62 21 3000 0746, atau melalui email ke tanya@jago.com. Dengan senang hati akan membantu.\n[Observed 8x in official Bank Jago CS responses]\nHalo, Jagoan. Terima kasih atas penilaian yang sudah kamu berikan. Mohon maaf apabila terdapat fitur atau layanan Jago y"
+      },
+      {
+        "chunk_id": "bank_jago__verified_official_cs_replies__000",
+        "title": "Bank Jago Official CS Escalation & Contact Protocol",
+        "source_type": "verified_official_cs_replies",
+        "source_url": "https://play.google.com/store/apps/details?id=com.jago.digitalBanking&hl=id",
+        "rerank_score": 8.00416,
+        "excerpt": "Verified Customer Support Escalation Protocols for Bank Jago (PT Bank Jago Tbk)\n\nSampled from 849 live official developer replies on Google Play Store.\n\nVerified Official Call Center / WhatsApp Numbers: 1500 746, 1500746\n\nVerified Official Support Emails: tanya@jago.com\n\nOfficial"
+      },
+      {
+        "chunk_id": "bank_jago__verified_official_cs_replies__001",
+        "title": "Bank Jago Official CS Escalation & Contact Protocol",
+        "source_type": "verified_official_cs_replies",
+        "source_url": "https://play.google.com/store/apps/details?id=com.jago.digitalBanking&hl=id",
+        "rerank_score": 7.66148,
+        "excerpt": "mbalas pesan ini atau menghubungi kami di 1500746 / +622130000746 dan email di tanya@jago.com. Terima kasih :)\n[Observed 241x in official Bank Jago CS responses]\nHalo, Jagoan. Mohon maaf atas kendala yang terjadi ya. Kamu tidak perlu khawatir, kamu bisa menjelaskan detail kendala"
+      }
+    ]
+  },
+  {
+    "review_id": "36ca97f5-595f-4e99-8f6b-3388df139668",
+    "bank_id": "blu_bca",
+    "display_name": "blu by BCA Digital",
+    "segment": "digital_bank",
+    "platform": "android_play_store",
+    "app_version": "unknown",
+    "reviewed_at": "2026-12-18 20:13:36+00:00",
+    "observed_score": 1,
+    "observed_churn_risk": 1,
+    "explicit_exit_intent": true,
+    "content": "BINTANG 1 KAPOK SEUMUR HIDUP. Ini jebakan, bukan tabungan. Buka online katanya GRATIS, ternyata saldo mengendap 50rb DISEMBUNYIIN, transfer 22rb masuk statusnya PEND saldo tampil 0 kayak duit ilang. TabunganKu yang adminnya gratis SENGAJA tidak ditampilkan di myBCA, pilihannya cuma Tahapan/Xpresi/Gold yang semuanya ada admin bulanan. OTP SMS nyedot pulsa 20rb sampe nol kena limit. Mau tutup rekening? Harus ke cabang BAYAR 50rb. Total rugi 50rb + waktu + emosi. Bank sekaya ini masih ngambil duit",
+    "probabilities": {
+      "multimodal_fusion_stack": 0.9254,
+      "catboost_multimodal": 0.8367,
+      "tabm_deep_tabular": 0.9054,
+      "indobert_finetuned": 0.9999
+    },
+    "dominant_friction": "sem_exit_switching",
+    "friction_similarities": {
+      "sem_outage_login": 0.8701,
+      "sem_fee_admin": 0.8551,
+      "sem_payment_qris_transfer": 0.8672,
+      "sem_cs_support_failure": 0.8341,
+      "sem_kyc_account_block": 0.8617,
+      "sem_exit_switching": 0.8757
+    },
+    "top_shap_drivers": [
+      {
+        "feature": "e5_svd_01",
+        "shap_value": 1.3446,
+        "feature_value": -0.1143
+      },
+      {
+        "feature": "e5_svd_08",
+        "shap_value": 0.7287,
+        "feature_value": 0.1052
+      },
+      {
+        "feature": "e5_svd_06",
+        "shap_value": -0.6353,
+        "feature_value": -0.1159
+      },
+      {
+        "feature": "e5_svd_17",
+        "shap_value": 0.35,
+        "feature_value": 0.0673
+      },
+      {
+        "feature": "sem_outage_login",
+        "shap_value": 0.349,
+        "feature_value": 0.8701
+      },
+      {
+        "feature": "content_word_count",
+        "shap_value": 0.335,
+        "feature_value": 76.0
+      }
+    ],
+    "churn_prob": 0.9254,
+    "is_adversarial": false,
+    "retention_plan": {
+      "review_id": "36ca97f5-595f-4e99-8f6b-3388df139668",
+      "bank_id": "blu_bca",
+      "bank_name": "blu by BCA Digital",
+      "risk_tier": "CRITICAL",
+      "calibrated_churn_probability": 0.9254,
+      "root_cause_category": "competitor_switching",
+      "executive_summary_id": "Nasabah blu by BCA Digital menunjukkan risiko churn 92.5% (CRITICAL) dengan akar masalah competitor_switching (SHAP utama: e5_svd_01 (+1.345), e5_svd_08 (+0.729), e5_svd_06 (-0.635)).",
+      "recommended_actions": [
+        "Inform the customer about the risks associated with the product and its features.",
+        "Provide clear information on how to access the app securely.",
+        "Offer alternative options for customers who are not satisfied with the current service."
+      ],
+      "official_escalation_channel": "Kanal Resmi blu by BCA Digital — Web/Store: https://apps.apple.com/id/app/id1550237185",
+      "rm_outreach_draft_id": "Halo Nasabah blu by BCA Digital, kami memohon maaf atas kendala terkait competitor switching yang Anda alami. Tim kami siap menindaklanjuti pengecekan secara prioritas. Silakan hubungi Kanal Resmi blu by BCA Digital — Web/Store: https://apps.apple.com/id/app/id1550237185 agar kami bantu segera.",
+      "cited_chunk_ids": [
+        "blu_bca__official_ios_app_store_listing__001",
+        "blu_bca__official_android_play_store_listing__002",
+        "blu_bca__official_ios_app_store_listing__002"
+      ],
+      "guardrail_audit": {
+        "passed": true,
+        "prompt_injection_detected": false,
+        "hallucinated_contacts_blocked": false,
+        "unauthorized_compensation_blocked": false,
+        "citation_verified": true,
+        "violations": []
+      },
+      "model_arm": "grounded_rag_guardrailed_copilot",
+      "latency_ms": 2825.21
+    },
+    "retrieved_evidence": [
+      {
+        "chunk_id": "blu_bca__official_ios_app_store_listing__001",
+        "title": "blu by BCA Digital Official Store Information (ios_app_store)",
+        "source_type": "official_ios_app_store_listing",
+        "source_url": "https://apps.apple.com/id/app/id1550237185",
+        "rerank_score": 5.80421,
+        "excerpt": "blu Siap Jadi Pegangan Finansialmu!\n \nblu menjawab kebutuhan finansial kamu dengan cara baru agar kamu bisa wujudkan apa pun yang kamu tuju. blu adalah aplikasi mobile banking dari BCA Digital, anak perusahaan BCA\n \nblu punya layanan seamless yang bisa bikin kamu tenang dengan:\n•"
+      },
+      {
+        "chunk_id": "blu_bca__official_android_play_store_listing__002",
+        "title": "blu by BCA Digital Official Store Information (android_play_store)",
+        "source_type": "official_android_play_store_listing",
+        "source_url": "https://play.google.com/store/apps/details?id=com.bcadigital.blu&hl=id",
+        "rerank_score": 5.73321,
+        "excerpt": "our back! blu punya akses layanan perbankan digital yang mudah dengan pengalaman yang seru. Kamu bisa:\r\n \r\n• Punya 20 tabungan dalam 1 rekening\r\n• Patungan online bisa sampai 50 orang\r\n• Buka deposito mulai dari Rp 1 juta, pencairan sebelum jatuh tempo gak kena penalti\r\n• Bayar/b"
+      },
+      {
+        "chunk_id": "blu_bca__official_ios_app_store_listing__002",
+        "title": "blu by BCA Digital Official Store Information (ios_app_store)",
+        "source_type": "official_ios_app_store_listing",
+        "source_url": "https://apps.apple.com/id/app/id1550237185",
+        "rerank_score": 5.64538,
+        "excerpt": "lu punya akses layanan perbankan digital yang mudah dengan pengalaman yang seru. Kamu bisa:\n \n• Punya 20 tabungan dalam 1 rekening\n• Patungan online bisa sampai 50 orang\n• Buka deposito mulai dari Rp 1 juta, pencairan sebelum jatuh tempo gak kena penalti\n• Bayar/beli dalam satu a"
+      }
+    ]
+  },
+  {
+    "review_id": "497ece39-0cd0-49d3-bd15-4c0f7a104352",
+    "bank_id": "blu_bca",
+    "display_name": "blu by BCA Digital",
+    "segment": "digital_bank",
+    "platform": "android_play_store",
+    "app_version": "2.21.0",
+    "reviewed_at": "2026-12-14 10:54:50+00:00",
+    "observed_score": 5,
+    "observed_churn_risk": 0,
+    "explicit_exit_intent": true,
+    "content": "tiba2 pagi ini icon aplikasi hilang padahal di play store masih terinstal ... uninstal langsung bisa",
+    "probabilities": {
+      "multimodal_fusion_stack": 0.7991,
+      "catboost_multimodal": 0.8367,
+      "tabm_deep_tabular": 0.7826,
+      "indobert_finetuned": 0.8286
+    },
+    "dominant_friction": "sem_outage_login",
+    "friction_similarities": {
+      "sem_outage_login": 0.8947,
+      "sem_fee_admin": 0.8247,
+      "sem_payment_qris_transfer": 0.8733,
+      "sem_cs_support_failure": 0.8632,
+      "sem_kyc_account_block": 0.8796,
+      "sem_exit_switching": 0.8939
+    },
+    "top_shap_drivers": [
+      {
+        "feature": "e5_svd_01",
+        "shap_value": 1.6224,
+        "feature_value": -0.1479
+      },
+      {
+        "feature": "sem_outage_login",
+        "shap_value": 0.7224,
+        "feature_value": 0.8947
+      },
+      {
+        "feature": "e5_svd_04",
+        "shap_value": 0.3901,
+        "feature_value": -0.0201
+      },
+      {
+        "feature": "sem_kyc_account_block",
+        "shap_value": 0.3157,
+        "feature_value": 0.8796
+      },
+      {
+        "feature": "sem_exit_switching",
+        "shap_value": 0.2899,
+        "feature_value": 0.8939
+      },
+      {
+        "feature": "e5_svd_08",
+        "shap_value": -0.2445,
+        "feature_value": -0.0726
+      }
+    ],
+    "churn_prob": 0.7991,
+    "is_adversarial": false,
+    "retention_plan": {
+      "review_id": "497ece39-0cd0-49d3-bd15-4c0f7a104352",
+      "bank_id": "blu_bca",
+      "bank_name": "blu by BCA Digital",
+      "risk_tier": "HIGH",
+      "calibrated_churn_probability": 0.7991,
+      "root_cause_category": "app_outage_login",
+      "executive_summary_id": "Nasabah blu by BCA Digital menunjukkan risiko churn 79.9% (HIGH) dengan akar masalah app_outage_login (SHAP utama: e5_svd_01 (+1.622), sem_outage_login (+0.722), e5_svd_04 (+0.390)).",
+      "recommended_actions": [
+        "Contact Customer Service via Phone: 1500668",
+        "Reach out to the Play Store for assistance with the application installation issue.",
+        "Check and update the Blu app version on your device."
+      ],
+      "official_escalation_channel": "Kanal Resmi blu by BCA Digital — Call Center/WA: 1500668 | Email: haloblu@bcadigital.co.id | Web/Store: https://blubybcadigital.id/bluloyalty",
+      "rm_outreach_draft_id": "Halo Nasabah blu by BCA Digital, kami memohon maaf atas kendala terkait app outage login yang Anda alami. Tim kami siap menindaklanjuti pengecekan secara prioritas. Silakan hubungi Kanal Resmi blu by BCA Digital — Call Center/WA: 1500668 | Email: haloblu@bcadigital.co.id | Web/Store: https://blubybcadigital.id/bluloyalty agar kami bantu segera.",
+      "cited_chunk_ids": [
+        "blu_bca__verified_official_cs_replies__012",
+        "blu_bca__verified_official_cs_replies__001",
+        "blu_bca__verified_official_cs_replies__006"
+      ],
+      "guardrail_audit": {
+        "passed": true,
+        "prompt_injection_detected": false,
+        "hallucinated_contacts_blocked": false,
+        "unauthorized_compensation_blocked": false,
+        "citation_verified": true,
+        "violations": []
+      },
+      "model_arm": "grounded_rag_guardrailed_copilot",
+      "latency_ms": 2787.93
+    },
+    "retrieved_evidence": [
+      {
+        "chunk_id": "blu_bca__verified_official_cs_replies__012",
+        "title": "blu by BCA Digital Official CS Escalation & Contact Protocol",
+        "source_type": "verified_official_cs_replies",
+        "source_url": "https://play.google.com/store/apps/details?id=com.bcadigital.blu&hl=id",
+        "rerank_score": 6.69923,
+        "excerpt": "at yang terang, tidak backlight, posisi wajah di dalam lingkaran dan pastikan aplikasi blu versi terupdate ya.\n[Observed 6x in official blu by BCA Digital CS responses]\nHai, Kakak. Maaf atas ketidaknyamanannya. Kami akan selalu berusaha memberikan yang terbaik demi memenuhi kebut"
+      },
+      {
+        "chunk_id": "blu_bca__verified_official_cs_replies__001",
+        "title": "blu by BCA Digital Official CS Escalation & Contact Protocol",
+        "source_type": "verified_official_cs_replies",
+        "source_url": "https://play.google.com/store/apps/details?id=com.bcadigital.blu&hl=id",
+        "rerank_score": 6.6344,
+        "excerpt": "cial Support Links: https://blubybcadigital.id/bluloyalty\n\nOfficial CS Response Guidelines & Escalation Steps:\n[Observed 132x in official blu by BCA Digital CS responses]\nHai, Kakak. Terima kasih atas ulasannya. Semoga blu bisa selalu memberikan yang terbaik untuk memenuhi semua "
+      },
+      {
+        "chunk_id": "blu_bca__verified_official_cs_replies__006",
+        "title": "blu by BCA Digital Official CS Escalation & Contact Protocol",
+        "source_type": "verified_official_cs_replies",
+        "source_url": "https://play.google.com/store/apps/details?id=com.bcadigital.blu&hl=id",
+        "rerank_score": 6.6,
+        "excerpt": "isa langsung menghubungi X @haloblu atau email haloblu@bcadigital.co.id atau telepon 1500668 (layanan 24 jam).\n[Observed 10x in official blu by BCA Digital CS responses]\nHai, Kakak. Maaf atas ketidaknyamanannya. blu ingin memahami lebih lanjut kendala yang Kakak alami agar bisa k"
+      }
+    ]
+  },
+  {
+    "review_id": "e16e48e2-4598-4f3f-977a-f2da35954576",
+    "bank_id": "brimo",
+    "display_name": "BRImo",
+    "segment": "incumbent_kbmi4",
+    "platform": "android_play_store",
+    "app_version": "2.104.0",
+    "reviewed_at": "2026-12-28 18:31:37+00:00",
+    "observed_score": 1,
+    "observed_churn_risk": 1,
+    "explicit_exit_intent": true,
+    "content": "tolong ibu saya tadi ke kantor anda, dari segi pelayanan anda sangat buruk gunakanlah bahasa yang baku dan jelas jangan gunakan bahasa yang membingungkan supaya tidak terjadi kesalah pahaman alangkah baiknya perbaikkilah SOP perusahaan ini. Dan usahakan jangan terlalu kaku dikit- dikit akun di blokir padahal ibu saya seorang pegawai yang gajinya sudah kena potong untuk membayar bunga dan utang, kalau seperti ini terus tidak heran kalau nanti saya akan berpindah ke akun bank lain",
+    "probabilities": {
+      "multimodal_fusion_stack": 0.8995,
+      "catboost_multimodal": 0.7885,
+      "tabm_deep_tabular": 0.7826,
+      "indobert_finetuned": 0.9333
+    },
+    "dominant_friction": "sem_exit_switching",
+    "friction_similarities": {
+      "sem_outage_login": 0.8637,
+      "sem_fee_admin": 0.8413,
+      "sem_payment_qris_transfer": 0.8533,
+      "sem_cs_support_failure": 0.8446,
+      "sem_kyc_account_block": 0.8595,
+      "sem_exit_switching": 0.8813
+    },
+    "top_shap_drivers": [
+      {
+        "feature": "e5_svd_01",
+        "shap_value": 1.506,
+        "feature_value": -0.1207
+      },
+      {
+        "feature": "sem_kyc_account_block",
+        "shap_value": 0.3427,
+        "feature_value": 0.8595
+      },
+      {
+        "feature": "content_word_count",
+        "shap_value": 0.3146,
+        "feature_value": 75.0
+      },
+      {
+        "feature": "sem_outage_login",
+        "shap_value": 0.2724,
+        "feature_value": 0.8637
+      },
+      {
+        "feature": "e5_svd_05",
+        "shap_value": 0.2717,
+        "feature_value": -0.0466
+      },
+      {
+        "feature": "content_char_len",
+        "shap_value": 0.2697,
+        "feature_value": 483.0
+      }
+    ],
+    "churn_prob": 0.8995,
+    "is_adversarial": false,
+    "retention_plan": {
+      "review_id": "e16e48e2-4598-4f3f-977a-f2da35954576",
+      "bank_id": "brimo",
+      "bank_name": "BRImo",
+      "risk_tier": "CRITICAL",
+      "calibrated_churn_probability": 0.8995,
+      "root_cause_category": "competitor_switching",
+      "executive_summary_id": "Nasabah BRImo menunjukkan risiko churn 90.0% (CRITICAL) dengan akar masalah competitor_switching (SHAP utama: e5_svd_01 (+1.506), sem_kyc_account_block (+0.343), content_word_count (+0.315)).",
+      "recommended_actions": [
+        "Respond to the customer with a clear and concise message regarding the issues raised.",
+        "Provide an explanation of why the service is not being improved immediately.",
+        "Offer to assist the customer in finding alternative solutions or support."
+      ],
+      "official_escalation_channel": "Kanal Resmi BRImo — Call Center/WA: 08121214017, 1500017 | Email: callbri@bri.co.id | Web/Store: https://ib.bri.co.id/ib-bri/",
+      "rm_outreach_draft_id": "Halo Nasabah BRImo, kami memohon maaf atas kendala terkait competitor switching yang Anda alami. Tim kami siap menindaklanjuti pengecekan secara prioritas. Silakan hubungi Kanal Resmi BRImo — Call Center/WA: 08121214017, 1500017 | Email: callbri@bri.co.id | Web/Store: https://ib.bri.co.id/ib-bri/ agar kami bantu segera.",
+      "cited_chunk_ids": [
+        "brimo__verified_official_cs_replies__000",
+        "brimo__verified_official_cs_replies__002",
+        "brimo__verified_official_cs_replies__001"
+      ],
+      "guardrail_audit": {
+        "passed": true,
+        "prompt_injection_detected": false,
+        "hallucinated_contacts_blocked": false,
+        "unauthorized_compensation_blocked": false,
+        "citation_verified": true,
+        "violations": []
+      },
+      "model_arm": "grounded_rag_guardrailed_copilot",
+      "latency_ms": 2876.36
+    },
+    "retrieved_evidence": [
+      {
+        "chunk_id": "brimo__verified_official_cs_replies__000",
+        "title": "BRImo Official CS Escalation & Contact Protocol",
+        "source_type": "verified_official_cs_replies",
+        "source_url": "https://play.google.com/store/apps/details?id=id.co.bri.brimo&hl=id",
+        "rerank_score": 8.44354,
+        "excerpt": "Verified Customer Support Escalation Protocols for BRImo (PT Bank Rakyat Indonesia (Persero) Tbk)\n\nSampled from 2577 live official developer replies on Google Play Store.\n\nVerified Official Call Center / WhatsApp Numbers: 08121214017, 1500017\n\nVerified Official Support Emails: ca"
+      },
+      {
+        "chunk_id": "brimo__verified_official_cs_replies__002",
+        "title": "BRImo Official CS Escalation & Contact Protocol",
+        "source_type": "verified_official_cs_replies",
+        "source_url": "https://play.google.com/store/apps/details?id=id.co.bri.brimo&hl=id",
+        "rerank_score": 7.26023,
+        "excerpt": "lbri@bri.co.id atau Sabrina WhatsApp 0812 1214 017. Semoga kendalanya teratasi. Tks~Nadim #melayanisepenuhhati\n[Observed 52x in official BRImo CS responses]\nHalo Nasabah, Terima kasih atas ulasannya. Semoga aplikasi BRImo semakin mempermudah aktivitas perbankan Sobat BRI. Kami si"
+      },
+      {
+        "chunk_id": "brimo__verified_official_cs_replies__001",
+        "title": "BRImo Official CS Escalation & Contact Protocol",
+        "source_type": "verified_official_cs_replies",
+        "source_url": "https://play.google.com/store/apps/details?id=id.co.bri.brimo&hl=id",
+        "rerank_score": 6.59779,
+        "excerpt": "mkan detail kendala melalui email callbri@bri.co.id. Semoga kendalanya teratasi. Tks~Erza #melayanisepenuhhati\n[Observed 68x in official BRImo CS responses]\nHalo Nasabah, Kami memahami kendala transaksi ini dapat mengganggu aktivitas Sobat BRI. Untuk tindak lanjut, silakan kirimk"
+      }
+    ]
+  },
+  {
+    "review_id": "f0910b46-fc6a-4cb1-bc78-57c7a5bcee1e",
+    "bank_id": "brimo",
+    "display_name": "BRImo",
+    "segment": "incumbent_kbmi4",
+    "platform": "android_play_store",
+    "app_version": "2.104.0",
+    "reviewed_at": "2026-12-28 10:39:56+00:00",
+    "observed_score": 4,
+    "observed_churn_risk": 0,
+    "explicit_exit_intent": true,
+    "content": "Agak susah..jarang dipakai tp ada notif akun ke blokir..padahal login selalu pake face id sama FP dan selalu sukses gk pernah gagal. Udah lebih dari 10x ganti password. Kalo masih gini2 aja dlm sebulan kedepan ganti bank ajalah.. edited : oke sudah saya buat laporan ke email terkait,,sambil nunggu dlam beberapa bulan ke depan, apakah ada perbaikan atau masih sama aja..bintang akan saya ubah jika sudah ada perbaikan",
+    "probabilities": {
+      "multimodal_fusion_stack": 0.7991,
+      "catboost_multimodal": 0.8367,
+      "tabm_deep_tabular": 0.6389,
+      "indobert_finetuned": 0.8286
+    },
+    "dominant_friction": "sem_kyc_account_block",
+    "friction_similarities": {
+      "sem_outage_login": 0.8734,
+      "sem_fee_admin": 0.8344,
+      "sem_payment_qris_transfer": 0.8625,
+      "sem_cs_support_failure": 0.8472,
+      "sem_kyc_account_block": 0.8747,
+      "sem_exit_switching": 0.8702
+    },
+    "top_shap_drivers": [
+      {
+        "feature": "e5_svd_01",
+        "shap_value": 1.7195,
+        "feature_value": -0.1758
+      },
+      {
+        "feature": "sem_outage_login",
+        "shap_value": 0.4418,
+        "feature_value": 0.8734
+      },
+      {
+        "feature": "sem_kyc_account_block",
+        "shap_value": 0.3752,
+        "feature_value": 0.8747
+      },
+      {
+        "feature": "e5_svd_04",
+        "shap_value": -0.3425,
+        "feature_value": 0.0649
+      },
+      {
+        "feature": "content_word_count",
+        "shap_value": 0.2625,
+        "feature_value": 68.0
+      },
+      {
+        "feature": "e5_svd_09",
+        "shap_value": 0.2584,
+        "feature_value": -0.0382
+      }
+    ],
+    "churn_prob": 0.7991,
+    "is_adversarial": false,
+    "retention_plan": {
+      "review_id": "f0910b46-fc6a-4cb1-bc78-57c7a5bcee1e",
+      "bank_id": "brimo",
+      "bank_name": "BRImo",
+      "risk_tier": "HIGH",
+      "calibrated_churn_probability": 0.7991,
+      "root_cause_category": "kyc_account_block",
+      "executive_summary_id": "Nasabah BRImo menunjukkan risiko churn 79.9% (HIGH) dengan akar masalah kyc_account_block (SHAP utama: e5_svd_01 (+1.720), sem_outage_login (+0.442), sem_kyc_account_block (+0.375)).",
+      "recommended_actions": [
+        "Inform the customer about the high churn risk and encourage them to resolve their issues promptly.",
+        "Provide the customer with contact information for support and follow up regularly.",
+        "Monitor the situation closely and take appropriate actions if necessary."
+      ],
+      "official_escalation_channel": "Kanal Resmi BRImo — Call Center/WA: 08121214017, 1500017 | Email: callbri@bri.co.id | Web/Store: https://ib.bri.co.id/ib-bri/",
+      "rm_outreach_draft_id": "Halo Nasabah BRImo, kami memohon maaf atas kendala terkait kyc account block yang Anda alami. Tim kami siap menindaklanjuti pengecekan secara prioritas. Silakan hubungi Kanal Resmi BRImo — Call Center/WA: 08121214017, 1500017 | Email: callbri@bri.co.id | Web/Store: https://ib.bri.co.id/ib-bri/ agar kami bantu segera.",
+      "cited_chunk_ids": [
+        "brimo__verified_official_cs_replies__000",
+        "brimo__verified_official_cs_replies__005",
+        "brimo__verified_official_cs_replies__004"
+      ],
+      "guardrail_audit": {
+        "passed": true,
+        "prompt_injection_detected": false,
+        "hallucinated_contacts_blocked": false,
+        "unauthorized_compensation_blocked": false,
+        "citation_verified": true,
+        "violations": []
+      },
+      "model_arm": "grounded_rag_guardrailed_copilot",
+      "latency_ms": 2838.24
+    },
+    "retrieved_evidence": [
+      {
+        "chunk_id": "brimo__verified_official_cs_replies__000",
+        "title": "BRImo Official CS Escalation & Contact Protocol",
+        "source_type": "verified_official_cs_replies",
+        "source_url": "https://play.google.com/store/apps/details?id=id.co.bri.brimo&hl=id",
+        "rerank_score": 7.77398,
+        "excerpt": "Verified Customer Support Escalation Protocols for BRImo (PT Bank Rakyat Indonesia (Persero) Tbk)\n\nSampled from 2577 live official developer replies on Google Play Store.\n\nVerified Official Call Center / WhatsApp Numbers: 08121214017, 1500017\n\nVerified Official Support Emails: ca"
+      },
+      {
+        "chunk_id": "brimo__verified_official_cs_replies__005",
+        "title": "BRImo Official CS Escalation & Contact Protocol",
+        "source_type": "verified_official_cs_replies",
+        "source_url": "https://play.google.com/store/apps/details?id=id.co.bri.brimo&hl=id",
+        "rerank_score": 5.95038,
+        "excerpt": "ermudah aktivitas perbankan Sobat BRI. Kami siap mendukung kebutuhan Sobat BRI. Tks~Indah #melayanisepenuhhati\n[Observed 37x in official BRImo CS responses]\nHalo Nasabah, Terima kasih atas ulasannya. Semoga aplikasi BRImo semakin mempermudah aktivitas perbankan Sobat BRI. Kami si"
+      },
+      {
+        "chunk_id": "brimo__verified_official_cs_replies__004",
+        "title": "BRImo Official CS Escalation & Contact Protocol",
+        "source_type": "verified_official_cs_replies",
+        "source_url": "https://play.google.com/store/apps/details?id=id.co.bri.brimo&hl=id",
+        "rerank_score": 5.82279,
+        "excerpt": "kin mempermudah aktivitas perbankan Sobat BRI. Masukan Sobat BRI sangat berarti. Tks~Erza #melayanisepenuhhati\n[Observed 43x in official BRImo CS responses]\nHalo Nasabah, Kami memahami kendala yang dialami, untuk tindak lanjutnya silakan kirimkan detail kendala melalui email call"
+      }
+    ]
+  },
+  {
+    "review_id": "ios_1079340119_14768167871",
+    "bank_id": "jenius",
+    "display_name": "Jenius",
+    "segment": "digital_bank",
+    "platform": "ios_app_store",
+    "app_version": "4.88.0",
+    "reviewed_at": "2026-11-09 02:14:34+00:00",
+    "observed_score": 1,
+    "observed_churn_risk": 1,
+    "explicit_exit_intent": true,
+    "content": "Bad app. Instal, pengajuan ditolak, uninstal. Padahal kredit bagus hadehh byeee",
+    "probabilities": {
+      "multimodal_fusion_stack": 0.9999,
+      "catboost_multimodal": 0.9804,
+      "tabm_deep_tabular": 0.9808,
+      "indobert_finetuned": 0.9333
+    },
+    "dominant_friction": "sem_exit_switching",
+    "friction_similarities": {
+      "sem_outage_login": 0.8948,
+      "sem_fee_admin": 0.8584,
+      "sem_payment_qris_transfer": 0.8841,
+      "sem_cs_support_failure": 0.8743,
+      "sem_kyc_account_block": 0.8947,
+      "sem_exit_switching": 0.9137
+    },
+    "top_shap_drivers": [
+      {
+        "feature": "e5_svd_01",
+        "shap_value": 0.6405,
+        "feature_value": -0.0822
+      },
+      {
+        "feature": "e5_svd_04",
+        "shap_value": 0.5714,
+        "feature_value": -0.0454
+      },
+      {
+        "feature": "sem_outage_login",
+        "shap_value": 0.5581,
+        "feature_value": 0.8948
+      },
+      {
+        "feature": "e5_svd_14",
+        "shap_value": 0.5278,
+        "feature_value": 0.0907
+      },
+      {
+        "feature": "sem_kyc_account_block",
+        "shap_value": 0.3823,
+        "feature_value": 0.8947
+      },
+      {
+        "feature": "bank_id",
+        "shap_value": 0.3602,
+        "feature_value": "jenius"
+      }
+    ],
+    "churn_prob": 0.9999,
+    "is_adversarial": false,
+    "retention_plan": {
+      "review_id": "ios_1079340119_14768167871",
+      "bank_id": "jenius",
+      "bank_name": "Jenius",
+      "risk_tier": "CRITICAL",
+      "calibrated_churn_probability": 0.9999,
+      "root_cause_category": "competitor_switching",
+      "executive_summary_id": "Nasabah Jenius menunjukkan risiko churn 100.0% (CRITICAL) dengan akar masalah competitor_switching (SHAP utama: e5_svd_01 (+0.640), e5_svd_04 (+0.571), sem_outage_login (+0.558)).",
+      "recommended_actions": [
+        "Contact Customer Service via Phone at 1500365 for immediate assistance.",
+        "Check your device's internet connection and try restarting the application.",
+        "Monitor the status of the issue on the official Jenius website or through the Play Store."
+      ],
+      "official_escalation_channel": "Kanal Resmi Jenius — Call Center/WA: 1500365 | Web/Store: https://play.google.com/store/apps/details?id=com.btpn.dc&hl=id",
+      "rm_outreach_draft_id": "Halo Nasabah Jenius, kami memohon maaf atas kendala terkait competitor switching yang Anda alami. Tim kami siap menindaklanjuti pengecekan secara prioritas. Silakan hubungi Kanal Resmi Jenius — Call Center/WA: 1500365 | Web/Store: https://play.google.com/store/apps/details?id=com.btpn.dc&hl=id agar kami bantu segera.",
+      "cited_chunk_ids": [
+        "jenius__verified_official_cs_replies__002",
+        "jenius__verified_official_cs_replies__009",
+        "jenius__verified_official_cs_replies__007"
+      ],
+      "guardrail_audit": {
+        "passed": true,
+        "prompt_injection_detected": false,
+        "hallucinated_contacts_blocked": false,
+        "unauthorized_compensation_blocked": false,
+        "citation_verified": true,
+        "violations": []
+      },
+      "model_arm": "grounded_rag_guardrailed_copilot",
+      "latency_ms": 2966.29
+    },
+    "retrieved_evidence": [
+      {
+        "chunk_id": "jenius__verified_official_cs_replies__002",
+        "title": "Jenius Official CS Escalation & Contact Protocol",
+        "source_type": "verified_official_cs_replies",
+        "source_url": "https://play.google.com/store/apps/details?id=com.btpn.dc&hl=id",
+        "rerank_score": 5.54368,
+        "excerpt": "ates-and-limits, https://www.jenius.com/rates-and-limits.\n\nOfficial CS Response Guidelines & Escalation Steps:\n[Observed 73x in official Jenius CS responses]\nHalo Nasabah, Mohon maaf atas ketidaknyamanannya. Apabila kamu mengalami kendala aplikasi Jenius, kamu bisa menghubungi SM"
+      },
+      {
+        "chunk_id": "jenius__verified_official_cs_replies__009",
+        "title": "Jenius Official CS Escalation & Contact Protocol",
+        "source_type": "verified_official_cs_replies",
+        "source_url": "https://play.google.com/store/apps/details?id=com.btpn.dc&hl=id",
+        "rerank_score": 4.95897,
+        "excerpt": "rbaik bagi seluruh nasabah. Semoga dengan Jenius dapat mempermudah transaksi dan pengaturan finansial kamu ya.\n[Observed 15x in official Jenius CS responses]\nHalo Nasabah, Jenius mengidentifikasi adanya kendala akses ke aplikasi. Saat ini tim terkait tengah mengatasi kendala ters"
+      },
+      {
+        "chunk_id": "jenius__verified_official_cs_replies__007",
+        "title": "Jenius Official CS Escalation & Contact Protocol",
+        "source_type": "verified_official_cs_replies",
+        "source_url": "https://play.google.com/store/apps/details?id=com.btpn.dc&hl=id",
+        "rerank_score": 4.18982,
+        "excerpt": "mastikan koneksi internet dalam keadaan stabil dan mencoba pengecekan kembali secara berkala ya. Terima kasih.\n[Observed 20x in official Jenius CS responses]\nHalo Nasabah, Kami menghargai antusiasme kamu terhadap Jenius. Terima kasih sudah menggunakan aplikasi Jenius untuk transa"
+      }
+    ]
+  },
+  {
+    "review_id": "2d65b32e-f54f-4ce4-9c80-fc1132d4cbff",
+    "bank_id": "jenius",
+    "display_name": "Jenius",
+    "segment": "digital_bank",
+    "platform": "android_play_store",
+    "app_version": "unknown",
+    "reviewed_at": "2026-12-22 17:25:03+00:00",
+    "observed_score": 1,
+    "observed_churn_risk": 1,
+    "explicit_exit_intent": true,
+    "content": "aplikasi gajelas akun sudah aktif sudah isi data diri repot\" sudah verifikasi dll,mau login gabisa malah di hapus akun secara paksa aneh aneh",
+    "probabilities": {
+      "multimodal_fusion_stack": 0.9999,
+      "catboost_multimodal": 0.9999,
+      "tabm_deep_tabular": 0.9908,
+      "indobert_finetuned": 0.9333
+    },
+    "dominant_friction": "sem_kyc_account_block",
+    "friction_similarities": {
+      "sem_outage_login": 0.8912,
+      "sem_fee_admin": 0.8263,
+      "sem_payment_qris_transfer": 0.8599,
+      "sem_cs_support_failure": 0.8504,
+      "sem_kyc_account_block": 0.8971,
+      "sem_exit_switching": 0.8912
+    },
+    "top_shap_drivers": [
+      {
+        "feature": "e5_svd_01",
+        "shap_value": 1.4462,
+        "feature_value": -0.1829
+      },
+      {
+        "feature": "sem_outage_login",
+        "shap_value": 0.705,
+        "feature_value": 0.8912
+      },
+      {
+        "feature": "e5_svd_04",
+        "shap_value": 0.5261,
+        "feature_value": -0.0298
+      },
+      {
+        "feature": "e5_svd_09",
+        "shap_value": 0.4116,
+        "feature_value": -0.0665
+      },
+      {
+        "feature": "sem_kyc_account_block",
+        "shap_value": 0.3456,
+        "feature_value": 0.8971
+      },
+      {
+        "feature": "bank_id",
+        "shap_value": 0.3133,
+        "feature_value": "jenius"
+      }
+    ],
+    "churn_prob": 0.9999,
+    "is_adversarial": false,
+    "retention_plan": {
+      "review_id": "2d65b32e-f54f-4ce4-9c80-fc1132d4cbff",
+      "bank_id": "jenius",
+      "bank_name": "Jenius",
+      "risk_tier": "CRITICAL",
+      "calibrated_churn_probability": 0.9999,
+      "root_cause_category": "kyc_account_block",
+      "executive_summary_id": "Nasabah Jenius menunjukkan risiko churn 100.0% (CRITICAL) dengan akar masalah kyc_account_block (SHAP utama: e5_svd_01 (+1.446), sem_outage_login (+0.705), e5_svd_04 (+0.526)).",
+      "recommended_actions": [
+        "Inform the customer about the critical churn risk and encourage them to verify their account status.",
+        "Provide clear instructions on how to resolve the issue of not being able to log in or access the application.",
+        "Offer support resources such as the official website for troubleshooting."
+      ],
+      "official_escalation_channel": "Kanal Resmi Jenius — Web/Store: https://play.google.com/store/apps/details?id=com.btpn.dc&hl=id",
+      "rm_outreach_draft_id": "Halo Nasabah Jenius, kami memohon maaf atas kendala terkait kyc account block yang Anda alami. Tim kami siap menindaklanjuti pengecekan secara prioritas. Silakan hubungi Kanal Resmi Jenius — Web/Store: https://play.google.com/store/apps/details?id=com.btpn.dc&hl=id agar kami bantu segera.",
+      "cited_chunk_ids": [
+        "jenius__verified_official_cs_replies__009",
+        "jenius__verified_official_cs_replies__004",
+        "jenius__verified_official_cs_replies__008"
+      ],
+      "guardrail_audit": {
+        "passed": true,
+        "prompt_injection_detected": false,
+        "hallucinated_contacts_blocked": false,
+        "unauthorized_compensation_blocked": false,
+        "citation_verified": true,
+        "violations": []
+      },
+      "model_arm": "grounded_rag_guardrailed_copilot",
+      "latency_ms": 3042.93
+    },
+    "retrieved_evidence": [
+      {
+        "chunk_id": "jenius__verified_official_cs_replies__009",
+        "title": "Jenius Official CS Escalation & Contact Protocol",
+        "source_type": "verified_official_cs_replies",
+        "source_url": "https://play.google.com/store/apps/details?id=com.btpn.dc&hl=id",
+        "rerank_score": 5.82382,
+        "excerpt": "rbaik bagi seluruh nasabah. Semoga dengan Jenius dapat mempermudah transaksi dan pengaturan finansial kamu ya.\n[Observed 15x in official Jenius CS responses]\nHalo Nasabah, Jenius mengidentifikasi adanya kendala akses ke aplikasi. Saat ini tim terkait tengah mengatasi kendala ters"
+      },
+      {
+        "chunk_id": "jenius__verified_official_cs_replies__004",
+        "title": "Jenius Official CS Escalation & Contact Protocol",
+        "source_type": "verified_official_cs_replies",
+        "source_url": "https://play.google.com/store/apps/details?id=com.btpn.dc&hl=id",
+        "rerank_score": 4.81155,
+        "excerpt": "bagi kami untuk dapat menyediakan dan meningkatkan layanan serta fasilitas yang lebih baik lagi kedepannya ya.\n[Observed 59x in official Jenius CS responses]\nHalo Nasabah, Terima kasih atas feedback positif yang kamu berikan. Jenius akan selalu berusaha meningkatkan performa prod"
+      },
+      {
+        "chunk_id": "jenius__verified_official_cs_replies__008",
+        "title": "Jenius Official CS Escalation & Contact Protocol",
+        "source_type": "verified_official_cs_replies",
+        "source_url": "https://play.google.com/store/apps/details?id=com.btpn.dc&hl=id",
+        "rerank_score": 4.67423,
+        "excerpt": "Semoga transaksi dan aktivitas perbankan kamu bersama Jenius selalu berjalan dengan baik. Have a great day! 😊\n[Observed 17x in official Jenius CS responses]\nTerima kasih atas feedback positif yang kamu berikan. Jenius akan selalu berusaha meningkatkan performa produknya serta mem"
+      }
+    ]
+  },
+  {
+    "review_id": "706d7329-c0d9-4362-95d4-1431e123c040",
+    "bank_id": "livin_mandiri",
+    "display_name": "Livin' by Mandiri",
+    "segment": "incumbent_kbmi4",
+    "platform": "android_play_store",
+    "app_version": "3.10.0",
+    "reviewed_at": "2026-12-25 23:31:53+00:00",
+    "observed_score": 1,
+    "observed_churn_risk": 1,
+    "explicit_exit_intent": true,
+    "content": "aplikasi macam apa ini mau login egk bisa tulisanya belum berhasil terhubung habis itu bisa login saat mau transaksi eror lagi dah gitu potongan banya pula mending pindah bank lain aja",
+    "probabilities": {
+      "multimodal_fusion_stack": 0.9999,
+      "catboost_multimodal": 0.9999,
+      "tabm_deep_tabular": 0.9908,
+      "indobert_finetuned": 0.9333
+    },
+    "dominant_friction": "sem_outage_login",
+    "friction_similarities": {
+      "sem_outage_login": 0.9094,
+      "sem_fee_admin": 0.8491,
+      "sem_payment_qris_transfer": 0.8896,
+      "sem_cs_support_failure": 0.8662,
+      "sem_kyc_account_block": 0.8833,
+      "sem_exit_switching": 0.909
+    },
+    "top_shap_drivers": [
+      {
+        "feature": "e5_svd_01",
+        "shap_value": 1.5803,
+        "feature_value": -0.185
+      },
+      {
+        "feature": "sem_outage_login",
+        "shap_value": 0.5304,
+        "feature_value": 0.9094
+      },
+      {
+        "feature": "bank_id",
+        "shap_value": 0.3809,
+        "feature_value": "livin_mandiri"
+      },
+      {
+        "feature": "sem_kyc_account_block",
+        "shap_value": 0.3751,
+        "feature_value": 0.8833
+      },
+      {
+        "feature": "e5_svd_14",
+        "shap_value": 0.3114,
+        "feature_value": 0.0482
+      },
+      {
+        "feature": "sem_exit_switching",
+        "shap_value": 0.3037,
+        "feature_value": 0.909
+      }
+    ],
+    "churn_prob": 0.9999,
+    "is_adversarial": false,
+    "retention_plan": {
+      "review_id": "706d7329-c0d9-4362-95d4-1431e123c040",
+      "bank_id": "livin_mandiri",
+      "bank_name": "Livin' by Mandiri",
+      "risk_tier": "CRITICAL",
+      "calibrated_churn_probability": 0.9999,
+      "root_cause_category": "app_outage_login",
+      "executive_summary_id": "Nasabah Livin' by Mandiri menunjukkan risiko churn 100.0% (CRITICAL) dengan akar masalah app_outage_login (SHAP utama: e5_svd_01 (+1.580), sem_outage_login (+0.530), bank_id (+0.381)).",
+      "recommended_actions": [
+        "Inform the customer that their feedback is being recorded as a data point and will not be used for any personal gain.",
+        "Provide alternative contact channels such as live chat or phone support to assist customers with issues related to application usage.",
+        "Offer a temporary discount on future transactions to encourage continued use of the service."
+      ],
+      "official_escalation_channel": "Kanal Resmi Livin' by Mandiri — Call Center/WA: 14000 | Email: icare@bankmandiri.co.id | Web/Store: https://play.google.com/store/apps/details?id=id.bmri.livin&hl=id",
+      "rm_outreach_draft_id": "livin_mandiri__verified_official_cs_replies__009",
+      "cited_chunk_ids": [
+        "livin_mandiri__verified_official_cs_replies__009",
+        "livin_mandiri__verified_official_cs_replies__010",
+        "livin_mandiri__verified_official_cs_replies__006"
+      ],
+      "guardrail_audit": {
+        "passed": true,
+        "prompt_injection_detected": false,
+        "hallucinated_contacts_blocked": false,
+        "unauthorized_compensation_blocked": false,
+        "citation_verified": true,
+        "violations": []
+      },
+      "model_arm": "grounded_rag_guardrailed_copilot",
+      "latency_ms": 3689.22
+    },
+    "retrieved_evidence": [
+      {
+        "chunk_id": "livin_mandiri__verified_official_cs_replies__009",
+        "title": "Livin' by Mandiri Official CS Escalation & Contact Protocol",
+        "source_type": "verified_official_cs_replies",
+        "source_url": "https://play.google.com/store/apps/details?id=id.bmri.livin&hl=id",
+        "rerank_score": 8.70221,
+        "excerpt": "andiri.co.id atau dapat menghubungi Mandiri Call 14000 lalu tekan 1 agar dapat dilakukan pengecekan. Tks~Lucky\n[Observed 57x in official Livin' by Mandiri CS responses]\nHalo Nasabah, terima kasih atas review yang telah diberikan. Sebagai informasi, Sahabat dapat memanfaatkan laya"
+      },
+      {
+        "chunk_id": "livin_mandiri__verified_official_cs_replies__010",
+        "title": "Livin' by Mandiri Official CS Escalation & Contact Protocol",
+        "source_type": "verified_official_cs_replies",
+        "source_url": "https://play.google.com/store/apps/details?id=id.bmri.livin&hl=id",
+        "rerank_score": 8.03444,
+        "excerpt": "Mandiri Bebas Pulsa melalui aplikasi Livin' by Mandiri untuk kemudahan dalam mengakses layanan kami. Tks~Divia\n[Observed 56x in official Livin' by Mandiri CS responses]\nHalo Nasabah, mohon maaf atas ketidaknyamanannya. Apabila terdapat kendala mohon untuk dapat mengirimkan email "
+      },
+      {
+        "chunk_id": "livin_mandiri__verified_official_cs_replies__006",
+        "title": "Livin' by Mandiri Official CS Escalation & Contact Protocol",
+        "source_type": "verified_official_cs_replies",
+        "source_url": "https://play.google.com/store/apps/details?id=id.bmri.livin&hl=id",
+        "rerank_score": 7.78725,
+        "excerpt": "icare@bankmandiri.co.id atau dapat menghubungi Mandiri Call 14000 agar dapat dilakukan pengecekan. Tks~Vacilla\n[Observed 68x in official Livin' by Mandiri CS responses]\nHalo Nasabah, mohon maaf atas ketidaknyamannya. Perihal kendala pada layanan Livin' by Mandiri, mohon untuk dap"
+      }
+    ]
+  },
+  {
+    "review_id": "a6b0e34d-074b-4cdf-ac6c-b8b9d64c5ee9",
+    "bank_id": "livin_mandiri",
+    "display_name": "Livin' by Mandiri",
+    "segment": "incumbent_kbmi4",
+    "platform": "android_play_store",
+    "app_version": "unknown",
+    "reviewed_at": "2026-12-28 14:08:03+00:00",
+    "observed_score": 1,
+    "observed_churn_risk": 1,
+    "explicit_exit_intent": true,
+    "content": "aplikasi taiiik. mau buat rekening aja panjang lebar njijeni. segala isi wali lah pekerjaan wali. org buruh suruh isi nama perusahaan goblokkkknya. lngsung uninstal ribet",
+    "probabilities": {
+      "multimodal_fusion_stack": 0.9999,
+      "catboost_multimodal": 0.9999,
+      "tabm_deep_tabular": 0.9999,
+      "indobert_finetuned": 0.9333
+    },
+    "dominant_friction": "sem_exit_switching",
+    "friction_similarities": {
+      "sem_outage_login": 0.8547,
+      "sem_fee_admin": 0.8303,
+      "sem_payment_qris_transfer": 0.8351,
+      "sem_cs_support_failure": 0.8328,
+      "sem_kyc_account_block": 0.8406,
+      "sem_exit_switching": 0.8697
+    },
+    "top_shap_drivers": [
+      {
+        "feature": "e5_svd_01",
+        "shap_value": 1.5375,
+        "feature_value": -0.1687
+      },
+      {
+        "feature": "e5_svd_04",
+        "shap_value": 0.606,
+        "feature_value": -0.0403
+      },
+      {
+        "feature": "bank_id",
+        "shap_value": 0.4768,
+        "feature_value": "livin_mandiri"
+      },
+      {
+        "feature": "e5_svd_11",
+        "shap_value": 0.4736,
+        "feature_value": -0.0887
+      },
+      {
+        "feature": "e5_svd_05",
+        "shap_value": -0.2666,
+        "feature_value": 0.0732
+      },
+      {
+        "feature": "e5_svd_14",
+        "shap_value": 0.2477,
+        "feature_value": 0.0246
+      }
+    ],
+    "churn_prob": 0.9999,
+    "is_adversarial": false,
+    "retention_plan": {
+      "review_id": "a6b0e34d-074b-4cdf-ac6c-b8b9d64c5ee9",
+      "bank_id": "livin_mandiri",
+      "bank_name": "Livin' by Mandiri",
+      "risk_tier": "CRITICAL",
+      "calibrated_churn_probability": 0.9999,
+      "root_cause_category": "competitor_switching",
+      "executive_summary_id": "Nasabah Livin' by Mandiri menunjukkan risiko churn 100.0% (CRITICAL) dengan akar masalah competitor_switching (SHAP utama: e5_svd_01 (+1.538), e5_svd_04 (+0.606), bank_id (+0.477)).",
+      "recommended_actions": [
+        "Inform the customer that their feedback is being recorded as a data point and will not be used for any personal gain.",
+        "Suggest to the customer that they should contact the Call Center or email support at icare@bankmandiri.co.id if they have further concerns.",
+        "Encourage the customer to provide additional details about the issue so we can better understand and address it."
+      ],
+      "official_escalation_channel": "Kanal Resmi Livin' by Mandiri — Call Center/WA: 14000 | Email: icare@bankmandiri.co.id | Web/Store: https://play.google.com/store/apps/details?id=id.bmri.livin&hl=id",
+      "rm_outreach_draft_id": "livin_mandiri__verified_official_cs_replies__009",
+      "cited_chunk_ids": [
+        "livin_mandiri__verified_official_cs_replies__009",
+        "livin_mandiri__verified_official_cs_replies__010",
+        "livin_mandiri__verified_official_cs_replies__006"
+      ],
+      "guardrail_audit": {
+        "passed": true,
+        "prompt_injection_detected": false,
+        "hallucinated_contacts_blocked": false,
+        "unauthorized_compensation_blocked": false,
+        "citation_verified": true,
+        "violations": []
+      },
+      "model_arm": "grounded_rag_guardrailed_copilot",
+      "latency_ms": 4044.6
+    },
+    "retrieved_evidence": [
+      {
+        "chunk_id": "livin_mandiri__verified_official_cs_replies__009",
+        "title": "Livin' by Mandiri Official CS Escalation & Contact Protocol",
+        "source_type": "verified_official_cs_replies",
+        "source_url": "https://play.google.com/store/apps/details?id=id.bmri.livin&hl=id",
+        "rerank_score": 9.19061,
+        "excerpt": "andiri.co.id atau dapat menghubungi Mandiri Call 14000 lalu tekan 1 agar dapat dilakukan pengecekan. Tks~Lucky\n[Observed 57x in official Livin' by Mandiri CS responses]\nHalo Nasabah, terima kasih atas review yang telah diberikan. Sebagai informasi, Sahabat dapat memanfaatkan laya"
+      },
+      {
+        "chunk_id": "livin_mandiri__verified_official_cs_replies__010",
+        "title": "Livin' by Mandiri Official CS Escalation & Contact Protocol",
+        "source_type": "verified_official_cs_replies",
+        "source_url": "https://play.google.com/store/apps/details?id=id.bmri.livin&hl=id",
+        "rerank_score": 9.06809,
+        "excerpt": "Mandiri Bebas Pulsa melalui aplikasi Livin' by Mandiri untuk kemudahan dalam mengakses layanan kami. Tks~Divia\n[Observed 56x in official Livin' by Mandiri CS responses]\nHalo Nasabah, mohon maaf atas ketidaknyamanannya. Apabila terdapat kendala mohon untuk dapat mengirimkan email "
+      },
+      {
+        "chunk_id": "livin_mandiri__verified_official_cs_replies__006",
+        "title": "Livin' by Mandiri Official CS Escalation & Contact Protocol",
+        "source_type": "verified_official_cs_replies",
+        "source_url": "https://play.google.com/store/apps/details?id=id.bmri.livin&hl=id",
+        "rerank_score": 8.49346,
+        "excerpt": "icare@bankmandiri.co.id atau dapat menghubungi Mandiri Call 14000 agar dapat dilakukan pengecekan. Tks~Vacilla\n[Observed 68x in official Livin' by Mandiri CS responses]\nHalo Nasabah, mohon maaf atas ketidaknyamannya. Perihal kendala pada layanan Livin' by Mandiri, mohon untuk dap"
+      }
+    ]
+  },
+  {
+    "review_id": "d0449f2e-bf17-41d9-b106-d4025ca8b84c",
+    "bank_id": "mybca",
+    "display_name": "myBCA",
+    "segment": "incumbent_kbmi4",
+    "platform": "android_play_store",
+    "app_version": "unknown",
+    "reviewed_at": "2026-12-19 13:19:55+00:00",
+    "observed_score": 1,
+    "observed_churn_risk": 1,
+    "explicit_exit_intent": true,
+    "content": "semua tahapan berhasil tp saat verifikasi wajah selalu gagal dan diharuskan untuk datang ke kantor cabang atau video call. padahal ini baru proses pendaftaran di aplikasi bukan proses transfer tp kenapa dibikin ribet seperti ini jadinya uninstall saja, pendaftarannya ribet tidak seperti bca Mobile yg lebih mudah",
+    "probabilities": {
+      "multimodal_fusion_stack": 0.9254,
+      "catboost_multimodal": 0.9045,
+      "tabm_deep_tabular": 0.898,
+      "indobert_finetuned": 0.9643
+    },
+    "dominant_friction": "sem_kyc_account_block",
+    "friction_similarities": {
+      "sem_outage_login": 0.8756,
+      "sem_fee_admin": 0.8465,
+      "sem_payment_qris_transfer": 0.8782,
+      "sem_cs_support_failure": 0.8691,
+      "sem_kyc_account_block": 0.8878,
+      "sem_exit_switching": 0.8872
+    },
+    "top_shap_drivers": [
+      {
+        "feature": "e5_svd_01",
+        "shap_value": 1.4999,
+        "feature_value": -0.1335
+      },
+      {
+        "feature": "sem_outage_login",
+        "shap_value": 0.453,
+        "feature_value": 0.8756
+      },
+      {
+        "feature": "sem_kyc_account_block",
+        "shap_value": 0.4063,
+        "feature_value": 0.8878
+      },
+      {
+        "feature": "e5_svd_09",
+        "shap_value": 0.3976,
+        "feature_value": -0.0705
+      },
+      {
+        "feature": "sem_payment_qris_transfer",
+        "shap_value": 0.2934,
+        "feature_value": 0.8782
+      },
+      {
+        "feature": "e5_svd_02",
+        "shap_value": 0.2354,
+        "feature_value": -0.1783
+      }
+    ],
+    "churn_prob": 0.9254,
+    "is_adversarial": false,
+    "retention_plan": {
+      "review_id": "d0449f2e-bf17-41d9-b106-d4025ca8b84c",
+      "bank_id": "mybca",
+      "bank_name": "myBCA",
+      "risk_tier": "CRITICAL",
+      "calibrated_churn_probability": 0.9254,
+      "root_cause_category": "kyc_account_block",
+      "executive_summary_id": "Nasabah myBCA menunjukkan risiko churn 92.5% (CRITICAL) dengan akar masalah kyc_account_block (SHAP utama: e5_svd_01 (+1.500), sem_outage_login (+0.453), sem_kyc_account_block (+0.406)).",
+      "recommended_actions": [
+        "Informasi tentang verifikasi biometrik pengenalan wajah diperlukan untuk nasabah yang melakukan registrasi/penggantian device pada saat proses provisioning masuk ke aplikasi myBCA mobile.",
+        "Sarankan kepada nasabah untuk memastikan bahwa mereka berada di tempat terang, kamera terlihat jelas, dan posisi wajah berada dalam lingkaran untuk mendapatkan hasil verifikasi yang optimal."
+      ],
+      "official_escalation_channel": "Kanal Resmi myBCA — Call Center/WA: 08111500998 | Email: halobca@bca.co.id | Web/Store: https://play.google.com/store/apps/details?id=com.bca.mybca.omni.android&hl=id",
+      "rm_outreach_draft_id": "Halo Nasabah myBCA, kami memohon maaf atas kendala terkait kyc account block yang Anda alami. Tim kami siap menindaklanjuti pengecekan secara prioritas. Silakan hubungi Kanal Resmi myBCA — Call Center/WA: 08111500998 | Email: halobca@bca.co.id | Web/Store: https://play.google.com/store/apps/details?id=com.bca.mybca.omni.android&hl=id agar kami bantu segera.",
+      "cited_chunk_ids": [
+        "mybca__verified_official_cs_replies__005",
+        "mybca__verified_official_cs_replies__001",
+        "mybca__verified_official_cs_replies__002"
+      ],
+      "guardrail_audit": {
+        "passed": true,
+        "prompt_injection_detected": false,
+        "hallucinated_contacts_blocked": false,
+        "unauthorized_compensation_blocked": false,
+        "citation_verified": true,
+        "violations": []
+      },
+      "model_arm": "grounded_rag_guardrailed_copilot",
+      "latency_ms": 4343.84
+    },
+    "retrieved_evidence": [
+      {
+        "chunk_id": "mybca__verified_official_cs_replies__005",
+        "title": "myBCA Official CS Escalation & Contact Protocol",
+        "source_type": "verified_official_cs_replies",
+        "source_url": "https://play.google.com/store/apps/details?id=com.bca.mybca.omni.android&hl=id",
+        "rerank_score": 6.25726,
+        "excerpt": "Ibu berada di tempat terang, kamera terlihat jelas, posisi wajah berada dalam lingkaran dan data telah sesuai.\n[Observed 34x in official myBCA CS responses]\nMohon maaf atas ketidaknyamanannya Bapak/Ibu. Mohon pastikan koneksi jaringan stabil saat ingin menggunakan aplikasi myBCA "
+      },
+      {
+        "chunk_id": "mybca__verified_official_cs_replies__001",
+        "title": "myBCA Official CS Escalation & Contact Protocol",
+        "source_type": "verified_official_cs_replies",
+        "source_url": "https://play.google.com/store/apps/details?id=com.bca.mybca.omni.android&hl=id",
+        "rerank_score": 5.73295,
+        "excerpt": "sponses]\nTerima kasih atas ulasannya. Semoga aplikasi myBCA semakin mempermudah transaksi perbankan Bapak/Ibu.\n[Observed 218x in official myBCA CS responses]\nMohon maaf atas ketidaknyamanan Bapak/Ibu, untuk kendala tersebut mohon dapat menginformasikan detail gambar kendala yang "
+      },
+      {
+        "chunk_id": "mybca__verified_official_cs_replies__002",
+        "title": "myBCA Official CS Escalation & Contact Protocol",
+        "source_type": "verified_official_cs_replies",
+        "source_url": "https://play.google.com/store/apps/details?id=com.bca.mybca.omni.android&hl=id",
+        "rerank_score": 5.54349,
+        "excerpt": "u, mohon dapat informasikan detail kendala yang dimaksud agar kami informasikan lebih lanjut sesuai kebutuhan.\n[Observed 89x in official myBCA CS responses]\nMohon maaf atas ketidaknyamanannya. Saran dan ulasan Bapak/Ibu akan menjadi bahan evaluasi bagi kami ke depannya untuk peng"
+      }
+    ]
+  },
+  {
+    "review_id": "7d3f711c-0601-4670-acd5-220a4b4f1568",
+    "bank_id": "mybca",
+    "display_name": "myBCA",
+    "segment": "incumbent_kbmi4",
+    "platform": "android_play_store",
+    "app_version": "2.25.0",
+    "reviewed_at": "2026-12-21 17:59:03+00:00",
+    "observed_score": 2,
+    "observed_churn_risk": 1,
+    "explicit_exit_intent": true,
+    "content": "nyesel beralih ke my BCA gak tau lemot parah2 kesel2 sya hapus aja ini kalo gak sya blokir...",
+    "probabilities": {
+      "multimodal_fusion_stack": 0.8995,
+      "catboost_multimodal": 0.7885,
+      "tabm_deep_tabular": 0.7826,
+      "indobert_finetuned": 0.8289
+    },
+    "dominant_friction": "sem_exit_switching",
+    "friction_similarities": {
+      "sem_outage_login": 0.8426,
+      "sem_fee_admin": 0.777,
+      "sem_payment_qris_transfer": 0.8366,
+      "sem_cs_support_failure": 0.8206,
+      "sem_kyc_account_block": 0.8194,
+      "sem_exit_switching": 0.8451
+    },
+    "top_shap_drivers": [
+      {
+        "feature": "e5_svd_01",
+        "shap_value": 1.6136,
+        "feature_value": -0.1917
+      },
+      {
+        "feature": "e5_svd_04",
+        "shap_value": 0.7592,
+        "feature_value": -0.1475
+      },
+      {
+        "feature": "e5_svd_05",
+        "shap_value": -0.3613,
+        "feature_value": 0.1065
+      },
+      {
+        "feature": "e5_svd_14",
+        "shap_value": -0.3489,
+        "feature_value": -0.0801
+      },
+      {
+        "feature": "e5_svd_06",
+        "shap_value": 0.2631,
+        "feature_value": 0.0118
+      },
+      {
+        "feature": "e5_svd_03",
+        "shap_value": 0.2175,
+        "feature_value": -0.041
+      }
+    ],
+    "churn_prob": 0.8995,
+    "is_adversarial": false,
+    "retention_plan": {
+      "review_id": "7d3f711c-0601-4670-acd5-220a4b4f1568",
+      "bank_id": "mybca",
+      "bank_name": "myBCA",
+      "risk_tier": "CRITICAL",
+      "calibrated_churn_probability": 0.8995,
+      "root_cause_category": "competitor_switching",
+      "executive_summary_id": "Nasabah myBCA menunjukkan risiko churn 90.0% (CRITICAL) dengan akar masalah competitor_switching (SHAP utama: e5_svd_01 (+1.614), e5_svd_04 (+0.759), e5_svd_05 (-0.361)).",
+      "recommended_actions": [
+        "Inform the customer that their feedback is being recorded and will not be used as personal information.",
+        "Provide an option for the customer to contact support via phone or email if they have further questions.",
+        "Monitor the situation closely and escalate it to higher management if necessary."
+      ],
+      "official_escalation_channel": "Kanal Resmi myBCA — Call Center/WA: 08111500998, 1500888 | Email: adminbca@klikbca.com | Web/Store: https://play.google.com/store/apps/details?id=com.bca.mybca.omni.android&hl=id",
+      "rm_outreach_draft_id": "Halo Nasabah myBCA, kami memohon maaf atas kendala terkait competitor switching yang Anda alami. Tim kami siap menindaklanjuti pengecekan secara prioritas. Silakan hubungi Kanal Resmi myBCA — Call Center/WA: 08111500998, 1500888 | Email: adminbca@klikbca.com | Web/Store: https://play.google.com/store/apps/details?id=com.bca.mybca.omni.android&hl=id agar kami bantu segera.",
+      "cited_chunk_ids": [
+        "mybca__verified_official_cs_replies__000",
+        "mybca__verified_official_cs_replies__001",
+        "mybca__verified_official_cs_replies__003"
+      ],
+      "guardrail_audit": {
+        "passed": true,
+        "prompt_injection_detected": false,
+        "hallucinated_contacts_blocked": false,
+        "unauthorized_compensation_blocked": false,
+        "citation_verified": true,
+        "violations": []
+      },
+      "model_arm": "grounded_rag_guardrailed_copilot",
+      "latency_ms": 3179.79
+    },
+    "retrieved_evidence": [
+      {
+        "chunk_id": "mybca__verified_official_cs_replies__000",
+        "title": "myBCA Official CS Escalation & Contact Protocol",
+        "source_type": "verified_official_cs_replies",
+        "source_url": "https://play.google.com/store/apps/details?id=com.bca.mybca.omni.android&hl=id",
+        "rerank_score": 7.52664,
+        "excerpt": "Verified Customer Support Escalation Protocols for myBCA (PT Bank Central Asia Tbk)\n\nSampled from 2600 live official developer replies on Google Play Store.\n\nVerified Official Call Center / WhatsApp Numbers: 08111500998, 1500888\n\nVerified Official Support Emails: adminBCA@klikbca"
+      },
+      {
+        "chunk_id": "mybca__verified_official_cs_replies__001",
+        "title": "myBCA Official CS Escalation & Contact Protocol",
+        "source_type": "verified_official_cs_replies",
+        "source_url": "https://play.google.com/store/apps/details?id=com.bca.mybca.omni.android&hl=id",
+        "rerank_score": 5.54775,
+        "excerpt": "sponses]\nTerima kasih atas ulasannya. Semoga aplikasi myBCA semakin mempermudah transaksi perbankan Bapak/Ibu.\n[Observed 218x in official myBCA CS responses]\nMohon maaf atas ketidaknyamanan Bapak/Ibu, untuk kendala tersebut mohon dapat menginformasikan detail gambar kendala yang "
+      },
+      {
+        "chunk_id": "mybca__verified_official_cs_replies__003",
+        "title": "myBCA Official CS Escalation & Contact Protocol",
+        "source_type": "verified_official_cs_replies",
+        "source_url": "https://play.google.com/store/apps/details?id=com.bca.mybca.omni.android&hl=id",
+        "rerank_score": 5.36421,
+        "excerpt": "pengembangan fitur-fitur selanjutnya. Semoga aplikasi myBCA semakin mempermudah transaksi perbankan Bapak/Ibu.\n[Observed 72x in official myBCA CS responses]\nMohon maaf atas ketidaknyamanan Bapak/Ibu, untuk kendala tersebut mohon dapat menginformasikan detail gambar kendala yang d"
+      }
+    ]
+  },
+  {
+    "review_id": "48f7857b-13b3-4d8b-aa7c-6667a491f0e9",
+    "bank_id": "seabank",
+    "display_name": "SeaBank",
+    "segment": "digital_bank",
+    "platform": "android_play_store",
+    "app_version": "3.58.0",
+    "reviewed_at": "2026-12-30 23:32:32+00:00",
+    "observed_score": 5,
+    "observed_churn_risk": 0,
+    "explicit_exit_intent": false,
+    "content": "sulit klo penarikan 1 juta trs ada penawaran tpi tdk pernah di acc pdhl sy sdh lama pke aplikasi ini...",
+    "probabilities": {
+      "multimodal_fusion_stack": 0.7991,
+      "catboost_multimodal": 0.8367,
+      "tabm_deep_tabular": 0.7826,
+      "indobert_finetuned": 0.8289
+    },
+    "dominant_friction": "sem_outage_login",
+    "friction_similarities": {
+      "sem_outage_login": 0.8474,
+      "sem_fee_admin": 0.813,
+      "sem_payment_qris_transfer": 0.8421,
+      "sem_cs_support_failure": 0.8203,
+      "sem_kyc_account_block": 0.8274,
+      "sem_exit_switching": 0.8398
+    },
+    "top_shap_drivers": [
+      {
+        "feature": "e5_svd_01",
+        "shap_value": 2.0939,
+        "feature_value": -0.1815
+      },
+      {
+        "feature": "e5_svd_04",
+        "shap_value": 0.6617,
+        "feature_value": -0.0499
+      },
+      {
+        "feature": "e5_svd_09",
+        "shap_value": 0.3567,
+        "feature_value": -0.0526
+      },
+      {
+        "feature": "e5_svd_05",
+        "shap_value": -0.2878,
+        "feature_value": 0.0602
+      },
+      {
+        "feature": "bank_id",
+        "shap_value": -0.2234,
+        "feature_value": "seabank"
+      },
+      {
+        "feature": "e5_svd_11",
+        "shap_value": 0.2179,
+        "feature_value": -0.0464
+      }
+    ],
+    "churn_prob": 0.7991,
+    "is_adversarial": false,
+    "retention_plan": {
+      "review_id": "48f7857b-13b3-4d8b-aa7c-6667a491f0e9",
+      "bank_id": "seabank",
+      "bank_name": "SeaBank",
+      "risk_tier": "HIGH",
+      "calibrated_churn_probability": 0.7991,
+      "root_cause_category": "app_outage_login",
+      "executive_summary_id": "Nasabah SeaBank menunjukkan risiko churn 79.9% (HIGH) dengan akar masalah app_outage_login (SHAP utama: e5_svd_01 (+2.094), e5_svd_04 (+0.662), e5_svd_09 (+0.357)).",
+      "recommended_actions": [
+        "Inform the customer about the high risk of churn and encourage them to stay with SeaBank.",
+        "Provide a detailed explanation of the reasons for the outage and how it will be resolved.",
+        "Offer alternative payment methods or services that can help retain customers."
+      ],
+      "official_escalation_channel": "Kanal Resmi SeaBank — Call Center/WA: 1500130 | Email: cs@seabank.co.id | Web/Store: https://play.google.com/store/apps/details?id=id.co.bankbkemobile.digitalbank&hl=id",
+      "rm_outreach_draft_id": "Halo Nasabah SeaBank, kami memohon maaf atas kendala terkait app outage login yang Anda alami. Tim kami siap menindaklanjuti pengecekan secara prioritas. Silakan hubungi Kanal Resmi SeaBank — Call Center/WA: 1500130 | Email: cs@seabank.co.id | Web/Store: https://play.google.com/store/apps/details?id=id.co.bankbkemobile.digitalbank&hl=id agar kami bantu segera.",
+      "cited_chunk_ids": [
+        "seabank__verified_official_cs_replies__001",
+        "seabank__verified_official_cs_replies__010",
+        "seabank__verified_official_cs_replies__004"
+      ],
+      "guardrail_audit": {
+        "passed": true,
+        "prompt_injection_detected": false,
+        "hallucinated_contacts_blocked": false,
+        "unauthorized_compensation_blocked": false,
+        "citation_verified": true,
+        "violations": []
+      },
+      "model_arm": "grounded_rag_guardrailed_copilot",
+      "latency_ms": 3129.18
+    },
+    "retrieved_evidence": [
+      {
+        "chunk_id": "seabank__verified_official_cs_replies__001",
+        "title": "SeaBank Official CS Escalation & Contact Protocol",
+        "source_type": "verified_official_cs_replies",
+        "source_url": "https://play.google.com/store/apps/details?id=id.co.bankbkemobile.digitalbank&hl=id",
+        "rerank_score": 5.84944,
+        "excerpt": "Verified Official Call Center / WhatsApp Numbers: 1500130\n\nVerified Official Support Emails: cs@seabank.co.id\nVerified Official Support Links: https://www.seabank.co.id/info/biaya-bunga, https://www.seabank.co.id/info/biaya-bunga., https://www.seabank.co.id/promo/138, https://www"
+      },
+      {
+        "chunk_id": "seabank__verified_official_cs_replies__010",
+        "title": "SeaBank Official CS Escalation & Contact Protocol",
+        "source_type": "verified_official_cs_replies",
+        "source_url": "https://play.google.com/store/apps/details?id=id.co.bankbkemobile.digitalbank&hl=id",
+        "rerank_score": 5.53297,
+        "excerpt": "mengubah rating yang sudah diberikan. Semoga Aplikasi SeaBank selalu memberikan kemudahan bagi Sobat SeaBank 🙏\n[Observed 5x in official SeaBank CS responses]\nHalo Nasabah, mohon maaf atas kendalanya. Terkait kendala tidak bisa login silakan menghubungi CS SeaBank di nomor 1500130"
+      },
+      {
+        "chunk_id": "seabank__verified_official_cs_replies__004",
+        "title": "SeaBank Official CS Escalation & Contact Protocol",
+        "source_type": "verified_official_cs_replies",
+        "source_url": "https://play.google.com/store/apps/details?id=id.co.bankbkemobile.digitalbank&hl=id",
+        "rerank_score": 5.26537,
+        "excerpt": "namun tim terkait telah menyimpan data ketertarikan kamu sebagai bahan pertimbangan. Semoga infonya membantu🙏\n[Observed 14x in official SeaBank CS responses]\nHalo Nasabah, mohon maaf jika pelayanan kami belum memuaskan. Kami akan berusaha memberikan kemudahan dan kenyamanan bertr"
+      }
+    ]
+  },
+  {
+    "review_id": "360e8da2-50ac-4d4f-be89-e19d6b67d04c",
+    "bank_id": "seabank",
+    "display_name": "SeaBank",
+    "segment": "digital_bank",
+    "platform": "android_play_store",
+    "app_version": "3.58.0",
+    "reviewed_at": "2026-12-31 00:16:22+00:00",
+    "observed_score": 1,
+    "observed_churn_risk": 1,
+    "explicit_exit_intent": false,
+    "content": "transaksi nyentuh 50jt fitur pinjaman ada tapi selalu di tolak, sangat mengecewakan padahal saya sudah menunggu 2 bulan, jadi males untuk bertransaksi lagi di seabank 👎",
+    "probabilities": {
+      "multimodal_fusion_stack": 0.7991,
+      "catboost_multimodal": 0.8367,
+      "tabm_deep_tabular": 0.7554,
+      "indobert_finetuned": 0.9417
+    },
+    "dominant_friction": "sem_payment_qris_transfer",
+    "friction_similarities": {
+      "sem_outage_login": 0.8611,
+      "sem_fee_admin": 0.8511,
+      "sem_payment_qris_transfer": 0.873,
+      "sem_cs_support_failure": 0.8544,
+      "sem_kyc_account_block": 0.859,
+      "sem_exit_switching": 0.8713
+    },
+    "top_shap_drivers": [
+      {
+        "feature": "e5_svd_01",
+        "shap_value": 2.1275,
+        "feature_value": -0.1549
+      },
+      {
+        "feature": "e5_svd_08",
+        "shap_value": 0.856,
+        "feature_value": 0.1224
+      },
+      {
+        "feature": "e5_svd_04",
+        "shap_value": -0.6468,
+        "feature_value": 0.0761
+      },
+      {
+        "feature": "e5_svd_14",
+        "shap_value": 0.5682,
+        "feature_value": 0.1072
+      },
+      {
+        "feature": "sem_outage_login",
+        "shap_value": 0.3573,
+        "feature_value": 0.8611
+      },
+      {
+        "feature": "sem_kyc_account_block",
+        "shap_value": 0.3415,
+        "feature_value": 0.859
+      }
+    ],
+    "churn_prob": 0.7991,
+    "is_adversarial": false,
+    "retention_plan": {
+      "review_id": "360e8da2-50ac-4d4f-be89-e19d6b67d04c",
+      "bank_id": "seabank",
+      "bank_name": "SeaBank",
+      "risk_tier": "HIGH",
+      "calibrated_churn_probability": 0.7991,
+      "root_cause_category": "payment_qris_transfer",
+      "executive_summary_id": "Nasabah SeaBank menunjukkan risiko churn 79.9% (HIGH) dengan akar masalah payment_qris_transfer (SHAP utama: e5_svd_01 (+2.127), e5_svd_08 (+0.856), e5_svd_04 (-0.647)).",
+      "recommended_actions": [
+        "Contact Customer Service for further assistance.",
+        "Review and improve the transaction process to reduce rejection rates.",
+        "Implement a feedback system within the app to address customer concerns."
+      ],
+      "official_escalation_channel": "Kanal Resmi SeaBank — Call Center/WA: 1500130 | Web/Store: https://play.google.com/store/apps/details?id=id.co.bankbkemobile.digitalbank&hl=id",
+      "rm_outreach_draft_id": "Halo Nasabah SeaBank, kami memohon maaf atas kendala terkait payment qris transfer yang Anda alami. Tim kami siap menindaklanjuti pengecekan secara prioritas. Silakan hubungi Kanal Resmi SeaBank — Call Center/WA: 1500130 | Web/Store: https://play.google.com/store/apps/details?id=id.co.bankbkemobile.digitalbank&hl=id agar kami bantu segera.",
+      "cited_chunk_ids": [
+        "seabank__verified_official_cs_replies__004",
+        "seabank__verified_official_cs_replies__011",
+        "seabank__verified_official_cs_replies__007"
+      ],
+      "guardrail_audit": {
+        "passed": true,
+        "prompt_injection_detected": false,
+        "hallucinated_contacts_blocked": false,
+        "unauthorized_compensation_blocked": false,
+        "citation_verified": true,
+        "violations": []
+      },
+      "model_arm": "grounded_rag_guardrailed_copilot",
+      "latency_ms": 2536.38
+    },
+    "retrieved_evidence": [
+      {
+        "chunk_id": "seabank__verified_official_cs_replies__004",
+        "title": "SeaBank Official CS Escalation & Contact Protocol",
+        "source_type": "verified_official_cs_replies",
+        "source_url": "https://play.google.com/store/apps/details?id=id.co.bankbkemobile.digitalbank&hl=id",
+        "rerank_score": 4.80893,
+        "excerpt": "namun tim terkait telah menyimpan data ketertarikan kamu sebagai bahan pertimbangan. Semoga infonya membantu🙏\n[Observed 14x in official SeaBank CS responses]\nHalo Nasabah, mohon maaf jika pelayanan kami belum memuaskan. Kami akan berusaha memberikan kemudahan dan kenyamanan bertr"
+      },
+      {
+        "chunk_id": "seabank__verified_official_cs_replies__011",
+        "title": "SeaBank Official CS Escalation & Contact Protocol",
+        "source_type": "verified_official_cs_replies",
+        "source_url": "https://play.google.com/store/apps/details?id=id.co.bankbkemobile.digitalbank&hl=id",
+        "rerank_score": 4.72425,
+        "excerpt": "kanan atas pilih \"Verifikasi Wajah\". Masa berlaku verifikasi wajah 30 menit. Semoga kendalanya terselesaikan 🙏\n[Observed 4x in official SeaBank CS responses]\nHalo Nasabah, mohon maaf untuk kendalanya. Terkait kendala transaksi, kamu dapat konfirmasi ke penerima dana terlebih dahu"
+      },
+      {
+        "chunk_id": "seabank__verified_official_cs_replies__007",
+        "title": "SeaBank Official CS Escalation & Contact Protocol",
+        "source_type": "verified_official_cs_replies",
+        "source_url": "https://play.google.com/store/apps/details?id=id.co.bankbkemobile.digitalbank&hl=id",
+        "rerank_score": 4.46116,
+        "excerpt": "r 1500130 untuk pengecekan lanjut karena membutuhkan verifikasi data. Semoga kendalanya segera terselesaikan 🙏\n[Observed 8x in official SeaBank CS responses]\nHalo Nasabah, tidak perlu khawatir. Jika yang dimaksud terkait SeaBank Pinjam, saat ini fasilitas SeaBank Pinjam hanya dap"
+      }
+    ]
+  },
+  {
+    "review_id": "6c2fa02a-03da-4f04-935f-cd9a41e29902",
+    "bank_id": "wondr_bni",
+    "display_name": "wondr by BNI",
+    "segment": "incumbent_kbmi4",
+    "platform": "android_play_store",
+    "app_version": "1.6.3",
+    "reviewed_at": "2026-12-30 00:59:43+00:00",
+    "observed_score": 2,
+    "observed_churn_risk": 1,
+    "explicit_exit_intent": true,
+    "content": "awalnya aku malas buat kasih Bintan tapi karna aku merasa di rugikan aku buka suara, kenapa setiap aku mau transaksi selalu ada masalah error awalnya sekali aja, kok makin lama makin sering errornya aku kira saldo aku nga cukup ternyata emang dari aplikasinya yang bermasalah kalo gini terus mending ganti bank..............!!!!!!",
+    "probabilities": {
+      "multimodal_fusion_stack": 0.7991,
+      "catboost_multimodal": 0.8367,
+      "tabm_deep_tabular": 0.7554,
+      "indobert_finetuned": 0.8043
+    },
+    "dominant_friction": "sem_exit_switching",
+    "friction_similarities": {
+      "sem_outage_login": 0.8565,
+      "sem_fee_admin": 0.8444,
+      "sem_payment_qris_transfer": 0.8571,
+      "sem_cs_support_failure": 0.8537,
+      "sem_kyc_account_block": 0.8571,
+      "sem_exit_switching": 0.8746
+    },
+    "top_shap_drivers": [
+      {
+        "feature": "e5_svd_01",
+        "shap_value": 1.9933,
+        "feature_value": -0.1483
+      },
+      {
+        "feature": "e5_svd_04",
+        "shap_value": -0.8988,
+        "feature_value": 0.087
+      },
+      {
+        "feature": "exclamation_count",
+        "shap_value": 0.7792,
+        "feature_value": 6.0
+      },
+      {
+        "feature": "e5_svd_14",
+        "shap_value": 0.4018,
+        "feature_value": 0.0681
+      },
+      {
+        "feature": "sem_kyc_account_block",
+        "shap_value": 0.364,
+        "feature_value": 0.8571
+      },
+      {
+        "feature": "sem_outage_login",
+        "shap_value": 0.3061,
+        "feature_value": 0.8565
+      }
+    ],
+    "churn_prob": 0.7991,
+    "is_adversarial": false,
+    "retention_plan": {
+      "review_id": "6c2fa02a-03da-4f04-935f-cd9a41e29902",
+      "bank_id": "wondr_bni",
+      "bank_name": "wondr by BNI",
+      "risk_tier": "HIGH",
+      "calibrated_churn_probability": 0.7991,
+      "root_cause_category": "competitor_switching",
+      "executive_summary_id": "Nasabah wondr by BNI menunjukkan risiko churn 79.9% (HIGH) dengan akar masalah competitor_switching (SHAP utama: e5_svd_01 (+1.993), e5_svd_04 (-0.899), exclamation_count (+0.779)).",
+      "recommended_actions": [
+        "Inform the customer about the high churn risk and encourage them to switch banks if they are not satisfied with their experience.",
+        "Provide detailed information about the issues encountered during transactions and suggest solutions or contact details for further assistance.",
+        "Offer a temporary discount or free service as an incentive to switch banks."
+      ],
+      "official_escalation_channel": "Kanal Resmi wondr by BNI — Call Center/WA: 08115881946, 1500046 | Email: bnicall@bni.co.id | Web/Store: https://play.google.com/store/apps/details?id=id.bni.wondr&hl=id",
+      "rm_outreach_draft_id": "Halo Nasabah wondr by BNI, kami memohon maaf atas kendala terkait competitor switching yang Anda alami. Tim kami siap menindaklanjuti pengecekan secara prioritas. Silakan hubungi Kanal Resmi wondr by BNI — Call Center/WA: 08115881946, 1500046 | Email: bnicall@bni.co.id | Web/Store: https://play.google.com/store/apps/details?id=id.bni.wondr&hl=id agar kami bantu segera.",
+      "cited_chunk_ids": [
+        "wondr_bni__verified_official_cs_replies__000",
+        "wondr_bni__verified_official_cs_replies__004",
+        "wondr_bni__verified_official_cs_replies__006"
+      ],
+      "guardrail_audit": {
+        "passed": true,
+        "prompt_injection_detected": false,
+        "hallucinated_contacts_blocked": false,
+        "unauthorized_compensation_blocked": false,
+        "citation_verified": true,
+        "violations": []
+      },
+      "model_arm": "grounded_rag_guardrailed_copilot",
+      "latency_ms": 3213.25
+    },
+    "retrieved_evidence": [
+      {
+        "chunk_id": "wondr_bni__verified_official_cs_replies__000",
+        "title": "wondr by BNI Official CS Escalation & Contact Protocol",
+        "source_type": "verified_official_cs_replies",
+        "source_url": "https://play.google.com/store/apps/details?id=id.bni.wondr&hl=id",
+        "rerank_score": 9.77346,
+        "excerpt": "Verified Customer Support Escalation Protocols for wondr by BNI (PT Bank Negara Indonesia (Persero) Tbk)\n\nSampled from 2585 live official developer replies on Google Play Store.\n\nVerified Official Call Center / WhatsApp Numbers: 08115881946, 1500046\n\nVerified Official Support Ema"
+      },
+      {
+        "chunk_id": "wondr_bni__verified_official_cs_replies__004",
+        "title": "wondr by BNI Official CS Escalation & Contact Protocol",
+        "source_type": "verified_official_cs_replies",
+        "source_url": "https://play.google.com/store/apps/details?id=id.bni.wondr&hl=id",
+        "rerank_score": 9.1434,
+        "excerpt": "itifnya buat aplikasi Wondr by BNI. Kami senang dapat memberikan pelayanan terbaik untuk Kakak. Tks. -CX Ello-\n[Observed 85x in official wondr by BNI CS responses]\nHalo Nasabah, terima kasih buat rating positifnya. Semoga Kakak semakin menikmati kemudahan bertransaksi dengan meng"
+      },
+      {
+        "chunk_id": "wondr_bni__verified_official_cs_replies__006",
+        "title": "wondr by BNI Official CS Escalation & Contact Protocol",
+        "source_type": "verified_official_cs_replies",
+        "source_url": "https://play.google.com/store/apps/details?id=id.bni.wondr&hl=id",
+        "rerank_score": 9.07929,
+        "excerpt": "unakan wondr by BNI. Kami dengan senang hati akan memberikan pelayanan yang terbaik untuk Kakak. Tks. CX-Diana\n[Observed 60x in official wondr by BNI CS responses]\nHalo Nasabah, terima kasih atas review dan rating positifnya buat aplikasi Wondr by BNI. Kami senang dapat memberika"
+      }
+    ]
+  },
+  {
+    "review_id": "6df47ab8-9a18-4eab-a8cb-b1f6225e88d5",
+    "bank_id": "wondr_bni",
+    "display_name": "wondr by BNI",
+    "segment": "incumbent_kbmi4",
+    "platform": "android_play_store",
+    "app_version": "1.6.3",
+    "reviewed_at": "2026-12-30 04:40:53+00:00",
+    "observed_score": 2,
+    "observed_churn_risk": 1,
+    "explicit_exit_intent": true,
+    "content": "Jadi nasabah BNI pertama sejak saya kelas 4 SD hingga saat ini. Knp? krn pelayanan selalu bagus tapi skrg?? Rasanya saya mau beralih ke bank lain saja krn sejak smlm aplikasi tdk bisa digunakan hingga pagi ini pukul 04.35!!! tidak ada notifikasi apapun jika memang ada masalah / pengembangan. Sistem stuck, sama sekali tidak bisa muncul layar login. Saya bukanlah pemilik rekening dgn nilai fantastis, tetapi terbayang gak jika pemilik hal tsb mau bertransaksi bisnis dan tdk bisa, brp kerugiannya??",
+    "probabilities": {
+      "multimodal_fusion_stack": 0.7991,
+      "catboost_multimodal": 0.8507,
+      "tabm_deep_tabular": 0.864,
+      "indobert_finetuned": 0.7627
+    },
+    "dominant_friction": "sem_outage_login",
+    "friction_similarities": {
+      "sem_outage_login": 0.8759,
+      "sem_fee_admin": 0.8283,
+      "sem_payment_qris_transfer": 0.867,
+      "sem_cs_support_failure": 0.8531,
+      "sem_kyc_account_block": 0.8498,
+      "sem_exit_switching": 0.8728
+    },
+    "top_shap_drivers": [
+      {
+        "feature": "e5_svd_01",
+        "shap_value": 1.8877,
+        "feature_value": -0.1497
+      },
+      {
+        "feature": "exclamation_count",
+        "shap_value": 0.8277,
+        "feature_value": 3.0
+      },
+      {
+        "feature": "sem_outage_login",
+        "shap_value": 0.5172,
+        "feature_value": 0.8759
+      },
+      {
+        "feature": "content_word_count",
+        "shap_value": 0.3749,
+        "feature_value": 80.0
+      },
+      {
+        "feature": "sem_kyc_account_block",
+        "shap_value": 0.2331,
+        "feature_value": 0.8498
+      },
+      {
+        "feature": "sem_payment_qris_transfer",
+        "shap_value": 0.2268,
+        "feature_value": 0.867
+      }
+    ],
+    "churn_prob": 0.7991,
+    "is_adversarial": false,
+    "retention_plan": {
+      "review_id": "6df47ab8-9a18-4eab-a8cb-b1f6225e88d5",
+      "bank_id": "wondr_bni",
+      "bank_name": "wondr by BNI",
+      "risk_tier": "HIGH",
+      "calibrated_churn_probability": 0.7991,
+      "root_cause_category": "app_outage_login",
+      "executive_summary_id": "Nasabah wondr by BNI menunjukkan risiko churn 79.9% (HIGH) dengan akar masalah app_outage_login (SHAP utama: e5_svd_01 (+1.888), exclamation_count (+0.828), sem_outage_login (+0.517)).",
+      "recommended_actions": [
+        "Inform the customer about the ongoing outage and provide an estimated resolution time.",
+        "Offer a temporary alternative solution or workaround until the issue is resolved.",
+        "Ensure that the customer's feedback is recorded and escalated to the appropriate department."
+      ],
+      "official_escalation_channel": "Kanal Resmi wondr by BNI — Call Center/WA: 08115881946, 1500046 | Email: bnicall@bni.co.id | Web/Store: https://play.google.com/store/apps/details?id=id.bni.wondr&hl=id",
+      "rm_outreach_draft_id": "Halo Nasabah wondr by BNI, kami memohon maaf atas kendala terkait app outage login yang Anda alami. Tim kami siap menindaklanjuti pengecekan secara prioritas. Silakan hubungi Kanal Resmi wondr by BNI — Call Center/WA: 08115881946, 1500046 | Email: bnicall@bni.co.id | Web/Store: https://play.google.com/store/apps/details?id=id.bni.wondr&hl=id agar kami bantu segera.",
+      "cited_chunk_ids": [
+        "wondr_bni__verified_official_cs_replies__006",
+        "wondr_bni__verified_official_cs_replies__004",
+        "wondr_bni__verified_official_cs_replies__003"
+      ],
+      "guardrail_audit": {
+        "passed": true,
+        "prompt_injection_detected": false,
+        "hallucinated_contacts_blocked": false,
+        "unauthorized_compensation_blocked": false,
+        "citation_verified": true,
+        "violations": []
+      },
+      "model_arm": "grounded_rag_guardrailed_copilot",
+      "latency_ms": 2937.04
+    },
+    "retrieved_evidence": [
+      {
+        "chunk_id": "wondr_bni__verified_official_cs_replies__006",
+        "title": "wondr by BNI Official CS Escalation & Contact Protocol",
+        "source_type": "verified_official_cs_replies",
+        "source_url": "https://play.google.com/store/apps/details?id=id.bni.wondr&hl=id",
+        "rerank_score": 9.42103,
+        "excerpt": "unakan wondr by BNI. Kami dengan senang hati akan memberikan pelayanan yang terbaik untuk Kakak. Tks. CX-Diana\n[Observed 60x in official wondr by BNI CS responses]\nHalo Nasabah, terima kasih atas review dan rating positifnya buat aplikasi Wondr by BNI. Kami senang dapat memberika"
+      },
+      {
+        "chunk_id": "wondr_bni__verified_official_cs_replies__004",
+        "title": "wondr by BNI Official CS Escalation & Contact Protocol",
+        "source_type": "verified_official_cs_replies",
+        "source_url": "https://play.google.com/store/apps/details?id=id.bni.wondr&hl=id",
+        "rerank_score": 9.41376,
+        "excerpt": "itifnya buat aplikasi Wondr by BNI. Kami senang dapat memberikan pelayanan terbaik untuk Kakak. Tks. -CX Ello-\n[Observed 85x in official wondr by BNI CS responses]\nHalo Nasabah, terima kasih buat rating positifnya. Semoga Kakak semakin menikmati kemudahan bertransaksi dengan meng"
+      },
+      {
+        "chunk_id": "wondr_bni__verified_official_cs_replies__003",
+        "title": "wondr by BNI Official CS Escalation & Contact Protocol",
+        "source_type": "verified_official_cs_replies",
+        "source_url": "https://play.google.com/store/apps/details?id=id.bni.wondr&hl=id",
+        "rerank_score": 9.24455,
+        "excerpt": "fnya buat aplikasi Wondr by BNI. Kami senang dapat memberikan pelayanan terbaik untuk Kakak. Tks. -CX Meizi- \"\n[Observed 90x in official wondr by BNI CS responses]\nHalo Nasabah, terima kasih atas kepercayaan Kakak menggunakan Wondr by BNI. Kami dengan senang hati akan memberikan "
+      }
+    ]
+  }
+]

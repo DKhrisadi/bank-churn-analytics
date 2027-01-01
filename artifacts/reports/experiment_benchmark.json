@@ -1,0 +1,2104 @@
+{
+  "generated_at_utc": "2027-01-01T08:04:16.293987+00:00",
+  "experiment_name": "churnguard-id-banking-v2",
+  "seed": 42,
+  "dataset_summary": {
+    "total_rows": 20339,
+    "n_banks": 8,
+    "overall_detractor_rate": 0.3709,
+    "train_detractor_rate": 0.3778,
+    "val_detractor_rate": 0.3601,
+    "test_detractor_rate": 0.3497,
+    "split": {
+      "strategy": "per_bank_strict_chronological",
+      "train_frac": 0.7,
+      "val_frac": 0.15,
+      "test_frac": 0.15,
+      "n_train": 14233,
+      "n_val": 3052,
+      "n_test": 3054,
+      "per_bank_boundaries": {
+        "bank_jago": {
+          "total": 2518,
+          "train": 1762,
+          "val": 378,
+          "test": 378,
+          "train_end_utc": "2026-12-15 23:14:13+00:00",
+          "val_start_utc": "2026-12-15 23:29:49+00:00",
+          "test_start_utc": "2026-12-23 06:46:58+00:00",
+          "test_end_utc": "2026-12-31 13:51:00+00:00"
+        },
+        "blu_bca": {
+          "total": 2550,
+          "train": 1785,
+          "val": 382,
+          "test": 383,
+          "train_end_utc": "2026-11-07 23:55:52+00:00",
+          "val_start_utc": "2026-11-08 09:28:30+00:00",
+          "test_start_utc": "2026-12-03 16:03:27+00:00",
+          "test_end_utc": "2026-12-31 13:33:03+00:00"
+        },
+        "brimo": {
+          "total": 2536,
+          "train": 1775,
+          "val": 380,
+          "test": 381,
+          "train_end_utc": "2026-12-23 13:00:01+00:00",
+          "val_start_utc": "2026-12-23 13:43:02+00:00",
+          "test_start_utc": "2026-12-27 16:20:32+00:00",
+          "test_end_utc": "2026-12-31 13:53:13+00:00"
+        },
+        "jenius": {
+          "total": 2620,
+          "train": 1833,
+          "val": 394,
+          "test": 393,
+          "train_end_utc": "2026-07-19 20:11:52+00:00",
+          "val_start_utc": "2026-07-20 10:13:32+00:00",
+          "test_start_utc": "2026-10-09 22:53:16+00:00",
+          "test_end_utc": "2026-12-31 08:14:19+00:00"
+        },
+        "livin_mandiri": {
+          "total": 2557,
+          "train": 1789,
+          "val": 384,
+          "test": 384,
+          "train_end_utc": "2026-12-18 18:17:50+00:00",
+          "val_start_utc": "2026-12-18 18:33:16+00:00",
+          "test_start_utc": "2026-12-24 08:37:39+00:00",
+          "test_end_utc": "2026-12-31 13:52:16+00:00"
+        },
+        "mybca": {
+          "total": 2532,
+          "train": 1772,
+          "val": 380,
+          "test": 380,
+          "train_end_utc": "2026-12-02 18:25:03+00:00",
+          "val_start_utc": "2026-12-02 19:27:03+00:00",
+          "test_start_utc": "2026-12-19 13:19:55+00:00",
+          "test_end_utc": "2026-12-31 13:56:03+00:00"
+        },
+        "seabank": {
+          "total": 2502,
+          "train": 1751,
+          "val": 375,
+          "test": 376,
+          "train_end_utc": "2026-12-30 11:54:49+00:00",
+          "val_start_utc": "2026-12-30 11:55:07+00:00",
+          "test_start_utc": "2026-12-30 21:59:53+00:00",
+          "test_end_utc": "2026-12-31 13:56:06+00:00"
+        },
+        "wondr_bni": {
+          "total": 2524,
+          "train": 1766,
+          "val": 379,
+          "test": 379,
+          "train_end_utc": "2026-12-26 08:52:42+00:00",
+          "val_start_utc": "2026-12-26 09:15:15+00:00",
+          "test_start_utc": "2026-12-29 14:46:40+00:00",
+          "test_end_utc": "2026-12-31 13:58:02+00:00"
+        }
+      }
+    },
+    "economics_assumptions": {
+      "avg_annual_clv_idr": 1850000.0,
+      "intervention_cost_idr": 45000.0,
+      "expected_save_rate": 0.22
+    }
+  },
+  "bank_overview": [
+    {
+      "bank_id": "jenius",
+      "display_name": "Jenius",
+      "segment": "digital_bank",
+      "total_reviews": 2620,
+      "android_reviews": 2570.0,
+      "ios_reviews": 50.0,
+      "avg_score": 2.3,
+      "detractor_rate": 0.6588,
+      "critical_1star_rate": 0.574,
+      "explicit_exit_count": 81.0,
+      "cs_reply_rate": 0.9439,
+      "median_reply_hours": 0.05
+    },
+    {
+      "bank_id": "livin_mandiri",
+      "display_name": "Livin' by Mandiri",
+      "segment": "incumbent_kbmi4",
+      "total_reviews": 2557,
+      "android_reviews": 2557.0,
+      "ios_reviews": 0.0,
+      "avg_score": 2.38,
+      "detractor_rate": 0.6394,
+      "critical_1star_rate": 0.562,
+      "explicit_exit_count": 53.0,
+      "cs_reply_rate": 0.9695,
+      "median_reply_hours": 0.07
+    },
+    {
+      "bank_id": "mybca",
+      "display_name": "myBCA",
+      "segment": "incumbent_kbmi4",
+      "total_reviews": 2532,
+      "android_reviews": 2532.0,
+      "ios_reviews": 0.0,
+      "avg_score": 3.04,
+      "detractor_rate": 0.455,
+      "critical_1star_rate": 0.391,
+      "explicit_exit_count": 32.0,
+      "cs_reply_rate": 1.0,
+      "median_reply_hours": 1.11
+    },
+    {
+      "bank_id": "brimo",
+      "display_name": "BRImo",
+      "segment": "incumbent_kbmi4",
+      "total_reviews": 2536,
+      "android_reviews": 2536.0,
+      "ios_reviews": 0.0,
+      "avg_score": 3.14,
+      "detractor_rate": 0.4322,
+      "critical_1star_rate": 0.3608,
+      "explicit_exit_count": 31.0,
+      "cs_reply_rate": 0.9913,
+      "median_reply_hours": 8.69
+    },
+    {
+      "bank_id": "blu_bca",
+      "display_name": "blu by BCA Digital",
+      "segment": "digital_bank",
+      "total_reviews": 2550,
+      "android_reviews": 2550.0,
+      "ios_reviews": 0.0,
+      "avg_score": 3.91,
+      "detractor_rate": 0.2475,
+      "critical_1star_rate": 0.2075,
+      "explicit_exit_count": 26.0,
+      "cs_reply_rate": 1.0,
+      "median_reply_hours": 0.61
+    },
+    {
+      "bank_id": "bank_jago",
+      "display_name": "Bank Jago",
+      "segment": "digital_bank",
+      "total_reviews": 2518,
+      "android_reviews": 2518.0,
+      "ios_reviews": 0.0,
+      "avg_score": 3.94,
+      "detractor_rate": 0.2427,
+      "critical_1star_rate": 0.2204,
+      "explicit_exit_count": 11.0,
+      "cs_reply_rate": 0.3336,
+      "median_reply_hours": 0.36
+    },
+    {
+      "bank_id": "wondr_bni",
+      "display_name": "wondr by BNI",
+      "segment": "incumbent_kbmi4",
+      "total_reviews": 2524,
+      "android_reviews": 2524.0,
+      "ios_reviews": 0.0,
+      "avg_score": 4.02,
+      "detractor_rate": 0.2155,
+      "critical_1star_rate": 0.1799,
+      "explicit_exit_count": 29.0,
+      "cs_reply_rate": 0.9941,
+      "median_reply_hours": 27.7
+    },
+    {
+      "bank_id": "seabank",
+      "display_name": "SeaBank",
+      "segment": "digital_bank",
+      "total_reviews": 2502,
+      "android_reviews": 2502.0,
+      "ios_reviews": 0.0,
+      "avg_score": 4.65,
+      "detractor_rate": 0.0596,
+      "critical_1star_rate": 0.0472,
+      "explicit_exit_count": 4.0,
+      "cs_reply_rate": 0.1131,
+      "median_reply_hours": 0.89
+    }
+  ],
+  "models": {
+    "tfidf_logreg_baseline": {
+      "name": "tfidf_logreg_baseline",
+      "family": "Linear Text Baseline",
+      "train_seconds": 0.4,
+      "infer_ms_per_sample_p95": 0.054,
+      "best_params": {
+        "ngram_range": [
+          1,
+          2
+        ],
+        "max_features": 15000,
+        "C": 1.5
+      },
+      "test_metrics": {
+        "pr_auc": 0.85304,
+        "roc_auc": 0.93928,
+        "pr_auc_raw": 0.86328,
+        "roc_auc_raw": 0.93975,
+        "f1_macro_at_05": 0.8717,
+        "f1_pos_at_05": 0.83814,
+        "precision_at_05": 0.79612,
+        "recall_at_05": 0.88483,
+        "log_loss_raw": 0.29728,
+        "log_loss_calibrated": 0.29112,
+        "brier_raw": 0.09024,
+        "brier_calibrated": 0.08799,
+        "ece_raw": 0.04051,
+        "ece_calibrated": 0.01668,
+        "optimal_profit_threshold": 0.07,
+        "economics_at_opt_threshold": {
+          "targeted_customers": 1577,
+          "true_positives_reached": 1049,
+          "false_positives_wasted": 528,
+          "gross_saved_clv_idr": 426943000.0,
+          "campaign_cost_idr": 70965000.0,
+          "net_profit_idr": 355978000.0,
+          "profit_per_customer_idr": 116561.23,
+          "roi_pct": 501.62
+        },
+        "economics_at_05": {
+          "targeted_customers": 1187,
+          "true_positives_reached": 945,
+          "false_positives_wasted": 242,
+          "gross_saved_clv_idr": 384615000.0,
+          "campaign_cost_idr": 53415000.0,
+          "net_profit_idr": 331200000.0,
+          "profit_per_customer_idr": 108447.94,
+          "roi_pct": 620.05
+        },
+        "calibration_bins": [
+          {
+            "bin": 0,
+            "bin_lo": 0.0,
+            "bin_hi": 0.1,
+            "count": 1477,
+            "mean_pred": 0.0153,
+            "observed_rate": 0.0129
+          },
+          {
+            "bin": 1,
+            "bin_lo": 0.1,
+            "bin_hi": 0.2,
+            "count": 191,
+            "mean_pred": 0.1327,
+            "observed_rate": 0.1257
+          },
+          {
+            "bin": 2,
+            "bin_lo": 0.2,
+            "bin_hi": 0.3,
+            "count": 70,
+            "mean_pred": 0.2686,
+            "observed_rate": 0.3
+          },
+          {
+            "bin": 3,
+            "bin_lo": 0.3,
+            "bin_hi": 0.4,
+            "count": 64,
+            "mean_pred": 0.3755,
+            "observed_rate": 0.5469
+          },
+          {
+            "bin": 4,
+            "bin_lo": 0.4,
+            "bin_hi": 0.5,
+            "count": 65,
+            "mean_pred": 0.4644,
+            "observed_rate": 0.3692
+          },
+          {
+            "bin": 5,
+            "bin_lo": 0.5,
+            "bin_hi": 0.6,
+            "count": 27,
+            "mean_pred": 0.541,
+            "observed_rate": 0.5556
+          },
+          {
+            "bin": 6,
+            "bin_lo": 0.6,
+            "bin_hi": 0.7,
+            "count": 133,
+            "mean_pred": 0.6391,
+            "observed_rate": 0.6015
+          },
+          {
+            "bin": 7,
+            "bin_lo": 0.7,
+            "bin_hi": 0.8,
+            "count": 412,
+            "mean_pred": 0.7434,
+            "observed_rate": 0.7549
+          },
+          {
+            "bin": 8,
+            "bin_lo": 0.8,
+            "bin_hi": 0.9,
+            "count": 402,
+            "mean_pred": 0.8673,
+            "observed_rate": 0.8507
+          },
+          {
+            "bin": 9,
+            "bin_lo": 0.9,
+            "bin_hi": 1.0,
+            "count": 213,
+            "mean_pred": 0.9714,
+            "observed_rate": 0.9249
+          }
+        ]
+      }
+    },
+    "catboost_tabular_only": {
+      "name": "catboost_tabular_only",
+      "family": "Operational Tabular Ablation",
+      "train_seconds": 12.94,
+      "infer_ms_per_sample_p95": 0.134,
+      "best_params": {
+        "learning_rate": 0.09226,
+        "depth": 4,
+        "l2_leaf_reg": 1.63622,
+        "random_strength": 0.86681
+      },
+      "test_metrics": {
+        "pr_auc": 0.71616,
+        "roc_auc": 0.85791,
+        "pr_auc_raw": 0.73157,
+        "roc_auc_raw": 0.85955,
+        "f1_macro_at_05": 0.77097,
+        "f1_pos_at_05": 0.71008,
+        "precision_at_05": 0.67802,
+        "recall_at_05": 0.74532,
+        "log_loss_raw": 0.44063,
+        "log_loss_calibrated": 0.45429,
+        "brier_raw": 0.1437,
+        "brier_calibrated": 0.14535,
+        "ece_raw": 0.01896,
+        "ece_calibrated": 0.02258,
+        "optimal_profit_threshold": 0.09,
+        "economics_at_opt_threshold": {
+          "targeted_customers": 2068,
+          "true_positives_reached": 1033,
+          "false_positives_wasted": 1035,
+          "gross_saved_clv_idr": 420431000.0,
+          "campaign_cost_idr": 93060000.0,
+          "net_profit_idr": 327371000.0,
+          "profit_per_customer_idr": 107194.17,
+          "roi_pct": 351.78
+        },
+        "economics_at_05": {
+          "targeted_customers": 1174,
+          "true_positives_reached": 796,
+          "false_positives_wasted": 378,
+          "gross_saved_clv_idr": 323972000.0,
+          "campaign_cost_idr": 52830000.0,
+          "net_profit_idr": 271142000.0,
+          "profit_per_customer_idr": 88782.58,
+          "roi_pct": 513.23
+        },
+        "calibration_bins": [
+          {
+            "bin": 0,
+            "bin_lo": 0.0,
+            "bin_hi": 0.1,
+            "count": 986,
+            "mean_pred": 0.0351,
+            "observed_rate": 0.0355
+          },
+          {
+            "bin": 1,
+            "bin_lo": 0.1,
+            "bin_hi": 0.2,
+            "count": 252,
+            "mean_pred": 0.1494,
+            "observed_rate": 0.1111
+          },
+          {
+            "bin": 2,
+            "bin_lo": 0.2,
+            "bin_hi": 0.3,
+            "count": 188,
+            "mean_pred": 0.2018,
+            "observed_rate": 0.2287
+          },
+          {
+            "bin": 3,
+            "bin_lo": 0.3,
+            "bin_hi": 0.4,
+            "count": 158,
+            "mean_pred": 0.366,
+            "observed_rate": 0.2911
+          },
+          {
+            "bin": 4,
+            "bin_lo": 0.4,
+            "bin_hi": 0.5,
+            "count": 296,
+            "mean_pred": 0.4058,
+            "observed_rate": 0.4054
+          },
+          {
+            "bin": 5,
+            "bin_lo": 0.5,
+            "bin_hi": 0.6,
+            "count": 251,
+            "mean_pred": 0.5479,
+            "observed_rate": 0.5299
+          },
+          {
+            "bin": 6,
+            "bin_lo": 0.6,
+            "bin_hi": 0.7,
+            "count": 461,
+            "mean_pred": 0.6475,
+            "observed_rate": 0.6594
+          },
+          {
+            "bin": 7,
+            "bin_lo": 0.7,
+            "bin_hi": 0.8,
+            "count": 126,
+            "mean_pred": 0.7117,
+            "observed_rate": 0.7143
+          },
+          {
+            "bin": 8,
+            "bin_lo": 0.8,
+            "bin_hi": 0.9,
+            "count": 184,
+            "mean_pred": 0.8455,
+            "observed_rate": 0.7554
+          },
+          {
+            "bin": 9,
+            "bin_lo": 0.9,
+            "bin_hi": 1.0,
+            "count": 152,
+            "mean_pred": 0.9542,
+            "observed_rate": 0.8553
+          }
+        ]
+      }
+    },
+    "catboost_multimodal": {
+      "name": "catboost_multimodal",
+      "family": "Multimodal GBDT",
+      "train_seconds": 67.77,
+      "infer_ms_per_sample_p95": 0.173,
+      "best_params": {
+        "learning_rate": 0.04499,
+        "depth": 7,
+        "l2_leaf_reg": 7.25925,
+        "random_strength": 1.69732
+      },
+      "test_metrics": {
+        "pr_auc": 0.84456,
+        "roc_auc": 0.93605,
+        "pr_auc_raw": 0.85494,
+        "roc_auc_raw": 0.93628,
+        "f1_macro_at_05": 0.87218,
+        "f1_pos_at_05": 0.84092,
+        "precision_at_05": 0.78289,
+        "recall_at_05": 0.90824,
+        "log_loss_raw": 0.2908,
+        "log_loss_calibrated": 0.2924,
+        "brier_raw": 0.09045,
+        "brier_calibrated": 0.09009,
+        "ece_raw": 0.02357,
+        "ece_calibrated": 0.02187,
+        "optimal_profit_threshold": 0.06,
+        "economics_at_opt_threshold": {
+          "targeted_customers": 1507,
+          "true_positives_reached": 1048,
+          "false_positives_wasted": 459,
+          "gross_saved_clv_idr": 426536000.0,
+          "campaign_cost_idr": 67815000.0,
+          "net_profit_idr": 358721000.0,
+          "profit_per_customer_idr": 117459.4,
+          "roi_pct": 528.97
+        },
+        "economics_at_05": {
+          "targeted_customers": 1239,
+          "true_positives_reached": 970,
+          "false_positives_wasted": 269,
+          "gross_saved_clv_idr": 394790000.0,
+          "campaign_cost_idr": 55755000.0,
+          "net_profit_idr": 339035000.0,
+          "profit_per_customer_idr": 111013.43,
+          "roi_pct": 608.08
+        },
+        "calibration_bins": [
+          {
+            "bin": 0,
+            "bin_lo": 0.0,
+            "bin_hi": 0.1,
+            "count": 1548,
+            "mean_pred": 0.013,
+            "observed_rate": 0.0129
+          },
+          {
+            "bin": 1,
+            "bin_lo": 0.1,
+            "bin_hi": 0.2,
+            "count": 78,
+            "mean_pred": 0.1167,
+            "observed_rate": 0.1538
+          },
+          {
+            "bin": 2,
+            "bin_lo": 0.2,
+            "bin_hi": 0.3,
+            "count": 88,
+            "mean_pred": 0.2445,
+            "observed_rate": 0.2727
+          },
+          {
+            "bin": 3,
+            "bin_lo": 0.3,
+            "bin_hi": 0.4,
+            "count": 37,
+            "mean_pred": 0.3077,
+            "observed_rate": 0.4324
+          },
+          {
+            "bin": 4,
+            "bin_lo": 0.4,
+            "bin_hi": 0.5,
+            "count": 64,
+            "mean_pred": 0.4574,
+            "observed_rate": 0.4062
+          },
+          {
+            "bin": 5,
+            "bin_lo": 0.5,
+            "bin_hi": 0.6,
+            "count": 152,
+            "mean_pred": 0.5926,
+            "observed_rate": 0.6316
+          },
+          {
+            "bin": 6,
+            "bin_lo": 0.6,
+            "bin_hi": 0.7,
+            "count": 201,
+            "mean_pred": 0.6458,
+            "observed_rate": 0.7065
+          },
+          {
+            "bin": 7,
+            "bin_lo": 0.7,
+            "bin_hi": 0.8,
+            "count": 178,
+            "mean_pred": 0.7775,
+            "observed_rate": 0.7191
+          },
+          {
+            "bin": 8,
+            "bin_lo": 0.8,
+            "bin_hi": 0.9,
+            "count": 358,
+            "mean_pred": 0.84,
+            "observed_rate": 0.8156
+          },
+          {
+            "bin": 9,
+            "bin_lo": 0.9,
+            "bin_hi": 1.0,
+            "count": 350,
+            "mean_pred": 0.9377,
+            "observed_rate": 0.8914
+          }
+        ]
+      }
+    },
+    "tabm_deep_tabular": {
+      "name": "tabm_deep_tabular",
+      "family": "Deep Tabular Ensemble (ICLR 2025)",
+      "train_seconds": 21.83,
+      "infer_ms_per_sample_p95": 0.192,
+      "best_params": {
+        "arch_type": "tabm",
+        "k_ensemble": 16,
+        "num_embeddings": "PiecewiseLinearEmbeddings(n_bins=24, d=12, v=B)",
+        "d_block": 256,
+        "n_blocks": 2,
+        "dropout": 0.2,
+        "device": "mps",
+        "best_val_logloss": 0.27134
+      },
+      "test_metrics": {
+        "pr_auc": 0.86194,
+        "roc_auc": 0.94069,
+        "pr_auc_raw": 0.86897,
+        "roc_auc_raw": 0.94126,
+        "f1_macro_at_05": 0.86447,
+        "f1_pos_at_05": 0.82627,
+        "precision_at_05": 0.80533,
+        "recall_at_05": 0.84831,
+        "log_loss_raw": 0.28259,
+        "log_loss_calibrated": 0.28403,
+        "brier_raw": 0.08659,
+        "brier_calibrated": 0.08719,
+        "ece_raw": 0.01628,
+        "ece_calibrated": 0.01766,
+        "optimal_profit_threshold": 0.06,
+        "economics_at_opt_threshold": {
+          "targeted_customers": 1456,
+          "true_positives_reached": 1041,
+          "false_positives_wasted": 415,
+          "gross_saved_clv_idr": 423687000.0,
+          "campaign_cost_idr": 65520000.0,
+          "net_profit_idr": 358167000.0,
+          "profit_per_customer_idr": 117278.0,
+          "roi_pct": 546.65
+        },
+        "economics_at_05": {
+          "targeted_customers": 1125,
+          "true_positives_reached": 906,
+          "false_positives_wasted": 219,
+          "gross_saved_clv_idr": 368742000.0,
+          "campaign_cost_idr": 50625000.0,
+          "net_profit_idr": 318117000.0,
+          "profit_per_customer_idr": 104164.05,
+          "roi_pct": 628.38
+        },
+        "calibration_bins": [
+          {
+            "bin": 0,
+            "bin_lo": 0.0,
+            "bin_hi": 0.1,
+            "count": 1598,
+            "mean_pred": 0.0123,
+            "observed_rate": 0.0169
+          },
+          {
+            "bin": 1,
+            "bin_lo": 0.1,
+            "bin_hi": 0.2,
+            "count": 86,
+            "mean_pred": 0.1724,
+            "observed_rate": 0.1744
+          },
+          {
+            "bin": 3,
+            "bin_lo": 0.3,
+            "bin_hi": 0.4,
+            "count": 42,
+            "mean_pred": 0.3529,
+            "observed_rate": 0.3095
+          },
+          {
+            "bin": 4,
+            "bin_lo": 0.4,
+            "bin_hi": 0.5,
+            "count": 203,
+            "mean_pred": 0.4689,
+            "observed_rate": 0.5271
+          },
+          {
+            "bin": 5,
+            "bin_lo": 0.5,
+            "bin_hi": 0.6,
+            "count": 67,
+            "mean_pred": 0.5847,
+            "observed_rate": 0.6269
+          },
+          {
+            "bin": 6,
+            "bin_lo": 0.6,
+            "bin_hi": 0.7,
+            "count": 132,
+            "mean_pred": 0.643,
+            "observed_rate": 0.7045
+          },
+          {
+            "bin": 7,
+            "bin_lo": 0.7,
+            "bin_hi": 0.8,
+            "count": 305,
+            "mean_pred": 0.7669,
+            "observed_rate": 0.7344
+          },
+          {
+            "bin": 8,
+            "bin_lo": 0.8,
+            "bin_hi": 0.9,
+            "count": 403,
+            "mean_pred": 0.8686,
+            "observed_rate": 0.8561
+          },
+          {
+            "bin": 9,
+            "bin_lo": 0.9,
+            "bin_hi": 1.0,
+            "count": 218,
+            "mean_pred": 0.9579,
+            "observed_rate": 0.9266
+          }
+        ]
+      }
+    },
+    "indobert_finetuned": {
+      "name": "indobert_finetuned",
+      "family": "Fine-Tuned Indonesian Transformer",
+      "train_seconds": 236.68,
+      "infer_ms_per_sample_p95": 2.879,
+      "best_params": {
+        "pretrained": "LazarusNLP/all-indo-e5-small-v4",
+        "epochs": 2,
+        "max_length": 128,
+        "lr": 2.5e-05,
+        "batch_size": 64,
+        "device": "mps",
+        "best_val_pr_auc": 0.90341
+      },
+      "test_metrics": {
+        "pr_auc": 0.889,
+        "roc_auc": 0.95043,
+        "pr_auc_raw": 0.89313,
+        "roc_auc_raw": 0.95137,
+        "f1_macro_at_05": 0.88571,
+        "f1_pos_at_05": 0.85764,
+        "precision_at_05": 0.79935,
+        "recall_at_05": 0.92509,
+        "log_loss_raw": 0.27345,
+        "log_loss_calibrated": 0.26558,
+        "brier_raw": 0.07977,
+        "brier_calibrated": 0.07867,
+        "ece_raw": 0.032,
+        "ece_calibrated": 0.02181,
+        "optimal_profit_threshold": 0.09,
+        "economics_at_opt_threshold": {
+          "targeted_customers": 1379,
+          "true_positives_reached": 1036,
+          "false_positives_wasted": 343,
+          "gross_saved_clv_idr": 421652000.0,
+          "campaign_cost_idr": 62055000.0,
+          "net_profit_idr": 359597000.0,
+          "profit_per_customer_idr": 117746.23,
+          "roi_pct": 579.48
+        },
+        "economics_at_05": {
+          "targeted_customers": 1236,
+          "true_positives_reached": 988,
+          "false_positives_wasted": 248,
+          "gross_saved_clv_idr": 402116000.0,
+          "campaign_cost_idr": 55620000.0,
+          "net_profit_idr": 346496000.0,
+          "profit_per_customer_idr": 113456.45,
+          "roi_pct": 622.97
+        },
+        "calibration_bins": [
+          {
+            "bin": 0,
+            "bin_lo": 0.0,
+            "bin_hi": 0.1,
+            "count": 1675,
+            "mean_pred": 0.0145,
+            "observed_rate": 0.0191
+          },
+          {
+            "bin": 1,
+            "bin_lo": 0.1,
+            "bin_hi": 0.2,
+            "count": 10,
+            "mean_pred": 0.1626,
+            "observed_rate": 0.0
+          },
+          {
+            "bin": 2,
+            "bin_lo": 0.2,
+            "bin_hi": 0.3,
+            "count": 95,
+            "mean_pred": 0.2343,
+            "observed_rate": 0.3263
+          },
+          {
+            "bin": 3,
+            "bin_lo": 0.3,
+            "bin_hi": 0.4,
+            "count": 32,
+            "mean_pred": 0.3411,
+            "observed_rate": 0.4062
+          },
+          {
+            "bin": 4,
+            "bin_lo": 0.4,
+            "bin_hi": 0.5,
+            "count": 6,
+            "mean_pred": 0.4286,
+            "observed_rate": 0.6667
+          },
+          {
+            "bin": 5,
+            "bin_lo": 0.5,
+            "bin_hi": 0.6,
+            "count": 111,
+            "mean_pred": 0.5662,
+            "observed_rate": 0.4865
+          },
+          {
+            "bin": 6,
+            "bin_lo": 0.6,
+            "bin_hi": 0.7,
+            "count": 226,
+            "mean_pred": 0.6443,
+            "observed_rate": 0.7168
+          },
+          {
+            "bin": 7,
+            "bin_lo": 0.7,
+            "bin_hi": 0.8,
+            "count": 99,
+            "mean_pred": 0.7466,
+            "observed_rate": 0.7071
+          },
+          {
+            "bin": 8,
+            "bin_lo": 0.8,
+            "bin_hi": 0.9,
+            "count": 307,
+            "mean_pred": 0.8293,
+            "observed_rate": 0.7818
+          },
+          {
+            "bin": 9,
+            "bin_lo": 0.9,
+            "bin_hi": 1.0,
+            "count": 493,
+            "mean_pred": 0.9396,
+            "observed_rate": 0.9371
+          }
+        ]
+      }
+    },
+    "multimodal_fusion_stack": {
+      "name": "multimodal_fusion_stack",
+      "family": "Multimodal Calibrated Meta-Fusion",
+      "train_seconds": 0.028,
+      "infer_ms_per_sample_p95": 0.05,
+      "best_params": {
+        "C": 1.0,
+        "logit_weights": {
+          "catboost_multimodal": 0.0751,
+          "tabm_deep_tabular": 0.3235,
+          "indobert_finetuned": 0.7246
+        }
+      },
+      "test_metrics": {
+        "pr_auc": 0.88312,
+        "roc_auc": 0.95081,
+        "pr_auc_raw": 0.89069,
+        "roc_auc_raw": 0.9506,
+        "f1_macro_at_05": 0.8892,
+        "f1_pos_at_05": 0.86006,
+        "precision_at_05": 0.81826,
+        "recall_at_05": 0.90637,
+        "log_loss_raw": 0.25989,
+        "log_loss_calibrated": 0.265,
+        "brier_raw": 0.07821,
+        "brier_calibrated": 0.07812,
+        "ece_raw": 0.01958,
+        "ece_calibrated": 0.02148,
+        "optimal_profit_threshold": 0.1,
+        "economics_at_opt_threshold": {
+          "targeted_customers": 1373,
+          "true_positives_reached": 1037,
+          "false_positives_wasted": 336,
+          "gross_saved_clv_idr": 422059000.0,
+          "campaign_cost_idr": 61785000.0,
+          "net_profit_idr": 360274000.0,
+          "profit_per_customer_idr": 117967.91,
+          "roi_pct": 583.11
+        },
+        "economics_at_05": {
+          "targeted_customers": 1183,
+          "true_positives_reached": 968,
+          "false_positives_wasted": 215,
+          "gross_saved_clv_idr": 393976000.0,
+          "campaign_cost_idr": 53235000.0,
+          "net_profit_idr": 340741000.0,
+          "profit_per_customer_idr": 111572.04,
+          "roi_pct": 640.07
+        },
+        "calibration_bins": [
+          {
+            "bin": 0,
+            "bin_lo": 0.0,
+            "bin_hi": 0.1,
+            "count": 1681,
+            "mean_pred": 0.0129,
+            "observed_rate": 0.0184
+          },
+          {
+            "bin": 1,
+            "bin_lo": 0.1,
+            "bin_hi": 0.2,
+            "count": 43,
+            "mean_pred": 0.1609,
+            "observed_rate": 0.186
+          },
+          {
+            "bin": 2,
+            "bin_lo": 0.2,
+            "bin_hi": 0.3,
+            "count": 36,
+            "mean_pred": 0.2119,
+            "observed_rate": 0.3889
+          },
+          {
+            "bin": 3,
+            "bin_lo": 0.3,
+            "bin_hi": 0.4,
+            "count": 20,
+            "mean_pred": 0.3315,
+            "observed_rate": 0.25
+          },
+          {
+            "bin": 4,
+            "bin_lo": 0.4,
+            "bin_hi": 0.5,
+            "count": 91,
+            "mean_pred": 0.4637,
+            "observed_rate": 0.4615
+          },
+          {
+            "bin": 5,
+            "bin_lo": 0.5,
+            "bin_hi": 0.6,
+            "count": 96,
+            "mean_pred": 0.5391,
+            "observed_rate": 0.6146
+          },
+          {
+            "bin": 6,
+            "bin_lo": 0.6,
+            "bin_hi": 0.7,
+            "count": 109,
+            "mean_pred": 0.626,
+            "observed_rate": 0.7248
+          },
+          {
+            "bin": 7,
+            "bin_lo": 0.7,
+            "bin_hi": 0.8,
+            "count": 312,
+            "mean_pred": 0.7893,
+            "observed_rate": 0.7468
+          },
+          {
+            "bin": 8,
+            "bin_lo": 0.8,
+            "bin_hi": 0.9,
+            "count": 300,
+            "mean_pred": 0.8763,
+            "observed_rate": 0.8367
+          },
+          {
+            "bin": 9,
+            "bin_lo": 0.9,
+            "bin_hi": 1.0,
+            "count": 366,
+            "mean_pred": 0.9558,
+            "observed_rate": 0.9454
+          }
+        ]
+      }
+    }
+  },
+  "naive_baselines": {
+    "always_target": {
+      "targeted_customers": 3054,
+      "true_positives_reached": 1068,
+      "false_positives_wasted": 1986,
+      "gross_saved_clv_idr": 434676000.0,
+      "campaign_cost_idr": 137430000.0,
+      "net_profit_idr": 297246000.0,
+      "profit_per_customer_idr": 97330.06,
+      "roi_pct": 216.29
+    },
+    "never_target": {
+      "targeted_customers": 0,
+      "true_positives_reached": 0,
+      "false_positives_wasted": 0,
+      "gross_saved_clv_idr": 0.0,
+      "campaign_cost_idr": 0.0,
+      "net_profit_idr": 0.0,
+      "profit_per_customer_idr": 0.0,
+      "roi_pct": 0.0
+    }
+  },
+  "statistical_significance": [
+    {
+      "model_a": "multimodal_fusion_stack",
+      "model_b": "tfidf_logreg_baseline",
+      "delong_auroc": {
+        "auc_a": 0.95081,
+        "auc_b": 0.93928,
+        "delta_auc": 0.01153,
+        "z_stat": 4.0376,
+        "p_value": 5.4e-05
+      },
+      "bootstrap_pr_auc": {
+        "n_bootstrap": 1000,
+        "pr_auc_a_ci95": [
+          0.8629,
+          0.90362
+        ],
+        "delta_pr_auc_mean": 0.03009,
+        "delta_pr_auc_ci95": [
+          0.0128,
+          0.04778
+        ],
+        "delta_pr_auc_p_value": 0.0,
+        "delta_brier_mean": -0.00981,
+        "delta_brier_ci95": [
+          -0.01466,
+          -0.00522
+        ]
+      }
+    },
+    {
+      "model_a": "catboost_multimodal",
+      "model_b": "tfidf_logreg_baseline",
+      "delong_auroc": {
+        "auc_a": 0.93605,
+        "auc_b": 0.93928,
+        "delta_auc": -0.00324,
+        "z_stat": -1.0053,
+        "p_value": 0.31473
+      },
+      "bootstrap_pr_auc": {
+        "n_bootstrap": 1000,
+        "pr_auc_a_ci95": [
+          0.82101,
+          0.86889
+        ],
+        "delta_pr_auc_mean": -0.00823,
+        "delta_pr_auc_ci95": [
+          -0.02937,
+          0.01042
+        ],
+        "delta_pr_auc_p_value": 0.394,
+        "delta_brier_mean": 0.00205,
+        "delta_brier_ci95": [
+          -0.00293,
+          0.00737
+        ]
+      }
+    },
+    {
+      "model_a": "tabm_deep_tabular",
+      "model_b": "tfidf_logreg_baseline",
+      "delong_auroc": {
+        "auc_a": 0.94069,
+        "auc_b": 0.93928,
+        "delta_auc": 0.00141,
+        "z_stat": 0.4405,
+        "p_value": 0.659565
+      },
+      "bootstrap_pr_auc": {
+        "n_bootstrap": 1000,
+        "pr_auc_a_ci95": [
+          0.84022,
+          0.88461
+        ],
+        "delta_pr_auc_mean": 0.00872,
+        "delta_pr_auc_ci95": [
+          -0.00971,
+          0.02767
+        ],
+        "delta_pr_auc_p_value": 0.356,
+        "delta_brier_mean": -0.00079,
+        "delta_brier_ci95": [
+          -0.00595,
+          0.0043
+        ]
+      }
+    },
+    {
+      "model_a": "indobert_finetuned",
+      "model_b": "tfidf_logreg_baseline",
+      "delong_auroc": {
+        "auc_a": 0.95043,
+        "auc_b": 0.93928,
+        "delta_auc": 0.01115,
+        "z_stat": 4.1424,
+        "p_value": 3.4e-05
+      },
+      "bootstrap_pr_auc": {
+        "n_bootstrap": 1000,
+        "pr_auc_a_ci95": [
+          0.86768,
+          0.90931
+        ],
+        "delta_pr_auc_mean": 0.03593,
+        "delta_pr_auc_ci95": [
+          0.02067,
+          0.05155
+        ],
+        "delta_pr_auc_p_value": 0.0,
+        "delta_brier_mean": -0.00929,
+        "delta_brier_ci95": [
+          -0.01374,
+          -0.00476
+        ]
+      }
+    },
+    {
+      "model_a": "catboost_multimodal",
+      "model_b": "catboost_tabular_only",
+      "delong_auroc": {
+        "auc_a": 0.93605,
+        "auc_b": 0.85791,
+        "delta_auc": 0.07814,
+        "z_stat": 14.3903,
+        "p_value": 0.0
+      },
+      "bootstrap_pr_auc": {
+        "n_bootstrap": 1000,
+        "pr_auc_a_ci95": [
+          0.82101,
+          0.86889
+        ],
+        "delta_pr_auc_mean": 0.12797,
+        "delta_pr_auc_ci95": [
+          0.10515,
+          0.15126
+        ],
+        "delta_pr_auc_p_value": 0.0,
+        "delta_brier_mean": -0.05518,
+        "delta_brier_ci95": [
+          -0.06226,
+          -0.04884
+        ]
+      }
+    },
+    {
+      "model_a": "multimodal_fusion_stack",
+      "model_b": "catboost_multimodal",
+      "delong_auroc": {
+        "auc_a": 0.95081,
+        "auc_b": 0.93605,
+        "delta_auc": 0.01477,
+        "z_stat": 7.0668,
+        "p_value": 0.0
+      },
+      "bootstrap_pr_auc": {
+        "n_bootstrap": 1000,
+        "pr_auc_a_ci95": [
+          0.8629,
+          0.90362
+        ],
+        "delta_pr_auc_mean": 0.03833,
+        "delta_pr_auc_ci95": [
+          0.02429,
+          0.05225
+        ],
+        "delta_pr_auc_p_value": 0.0,
+        "delta_brier_mean": -0.01186,
+        "delta_brier_ci95": [
+          -0.01578,
+          -0.00833
+        ]
+      }
+    },
+    {
+      "model_a": "multimodal_fusion_stack",
+      "model_b": "indobert_finetuned",
+      "delong_auroc": {
+        "auc_a": 0.95081,
+        "auc_b": 0.95043,
+        "delta_auc": 0.00039,
+        "z_stat": 0.2037,
+        "p_value": 0.838607
+      },
+      "bootstrap_pr_auc": {
+        "n_bootstrap": 1000,
+        "pr_auc_a_ci95": [
+          0.8629,
+          0.90362
+        ],
+        "delta_pr_auc_mean": -0.00583,
+        "delta_pr_auc_ci95": [
+          -0.02113,
+          0.01005
+        ],
+        "delta_pr_auc_p_value": 0.43,
+        "delta_brier_mean": -0.00052,
+        "delta_brier_ci95": [
+          -0.00284,
+          0.00176
+        ]
+      }
+    },
+    {
+      "model_a": "catboost_multimodal",
+      "model_b": "tabm_deep_tabular",
+      "delong_auroc": {
+        "auc_a": 0.93605,
+        "auc_b": 0.94069,
+        "delta_auc": -0.00465,
+        "z_stat": -2.9918,
+        "p_value": 0.002774
+      },
+      "bootstrap_pr_auc": {
+        "n_bootstrap": 1000,
+        "pr_auc_a_ci95": [
+          0.82101,
+          0.86889
+        ],
+        "delta_pr_auc_mean": -0.01696,
+        "delta_pr_auc_ci95": [
+          -0.02745,
+          -0.00568
+        ],
+        "delta_pr_auc_p_value": 0.0,
+        "delta_brier_mean": 0.00284,
+        "delta_brier_ci95": [
+          0.00052,
+          0.00514
+        ]
+      }
+    },
+    {
+      "model_a": "indobert_finetuned",
+      "model_b": "catboost_multimodal",
+      "delong_auroc": {
+        "auc_a": 0.95043,
+        "auc_b": 0.93605,
+        "delta_auc": 0.01438,
+        "z_stat": 5.0334,
+        "p_value": 0.0
+      },
+      "bootstrap_pr_auc": {
+        "n_bootstrap": 1000,
+        "pr_auc_a_ci95": [
+          0.86768,
+          0.90931
+        ],
+        "delta_pr_auc_mean": 0.04416,
+        "delta_pr_auc_ci95": [
+          0.02593,
+          0.06319
+        ],
+        "delta_pr_auc_p_value": 0.0,
+        "delta_brier_mean": -0.01134,
+        "delta_brier_ci95": [
+          -0.01581,
+          -0.00715
+        ]
+      }
+    }
+  ],
+  "per_bank_test_performance": [
+    {
+      "bank_id": "bank_jago",
+      "n_test": 378,
+      "detractor_rate": 0.1772,
+      "tfidf_logreg_baseline_pr_auc": 0.8461,
+      "catboost_multimodal_pr_auc": 0.8769,
+      "tabm_deep_tabular_pr_auc": 0.8697,
+      "indobert_finetuned_pr_auc": 0.8738,
+      "multimodal_fusion_stack_pr_auc": 0.8859
+    },
+    {
+      "bank_id": "blu_bca",
+      "n_test": 383,
+      "detractor_rate": 0.2924,
+      "tfidf_logreg_baseline_pr_auc": 0.8386,
+      "catboost_multimodal_pr_auc": 0.8414,
+      "tabm_deep_tabular_pr_auc": 0.8686,
+      "indobert_finetuned_pr_auc": 0.8934,
+      "multimodal_fusion_stack_pr_auc": 0.8925
+    },
+    {
+      "bank_id": "brimo",
+      "n_test": 381,
+      "detractor_rate": 0.378,
+      "tfidf_logreg_baseline_pr_auc": 0.8093,
+      "catboost_multimodal_pr_auc": 0.797,
+      "tabm_deep_tabular_pr_auc": 0.822,
+      "indobert_finetuned_pr_auc": 0.8588,
+      "multimodal_fusion_stack_pr_auc": 0.8446
+    },
+    {
+      "bank_id": "jenius",
+      "n_test": 393,
+      "detractor_rate": 0.631,
+      "tfidf_logreg_baseline_pr_auc": 0.8895,
+      "catboost_multimodal_pr_auc": 0.8731,
+      "tabm_deep_tabular_pr_auc": 0.9,
+      "indobert_finetuned_pr_auc": 0.9342,
+      "multimodal_fusion_stack_pr_auc": 0.9049
+    },
+    {
+      "bank_id": "livin_mandiri",
+      "n_test": 384,
+      "detractor_rate": 0.6172,
+      "tfidf_logreg_baseline_pr_auc": 0.8932,
+      "catboost_multimodal_pr_auc": 0.8579,
+      "tabm_deep_tabular_pr_auc": 0.8745,
+      "indobert_finetuned_pr_auc": 0.921,
+      "multimodal_fusion_stack_pr_auc": 0.9086
+    },
+    {
+      "bank_id": "mybca",
+      "n_test": 380,
+      "detractor_rate": 0.5105,
+      "tfidf_logreg_baseline_pr_auc": 0.8589,
+      "catboost_multimodal_pr_auc": 0.84,
+      "tabm_deep_tabular_pr_auc": 0.8455,
+      "indobert_finetuned_pr_auc": 0.8889,
+      "multimodal_fusion_stack_pr_auc": 0.8838
+    },
+    {
+      "bank_id": "seabank",
+      "n_test": 376,
+      "detractor_rate": 0.0532,
+      "tfidf_logreg_baseline_pr_auc": 0.3526,
+      "catboost_multimodal_pr_auc": 0.3244,
+      "tabm_deep_tabular_pr_auc": 0.3817,
+      "indobert_finetuned_pr_auc": 0.407,
+      "multimodal_fusion_stack_pr_auc": 0.3885
+    },
+    {
+      "bank_id": "wondr_bni",
+      "n_test": 379,
+      "detractor_rate": 0.1214,
+      "tfidf_logreg_baseline_pr_auc": 0.8173,
+      "catboost_multimodal_pr_auc": 0.8109,
+      "tabm_deep_tabular_pr_auc": 0.8378,
+      "indobert_finetuned_pr_auc": 0.7839,
+      "multimodal_fusion_stack_pr_auc": 0.8466
+    }
+  ],
+  "lobo_cross_bank_generalization": [
+    {
+      "holdout_bank": "jenius",
+      "n_test": 2620,
+      "detractor_rate": 0.6588,
+      "models": {
+        "tfidf_logreg_baseline": {
+          "pr_auc": 0.88796,
+          "roc_auc": 0.85515,
+          "brier_calibrated": 0.13612,
+          "ece_calibrated": 0.0659
+        },
+        "catboost_multimodal": {
+          "pr_auc": 0.89162,
+          "roc_auc": 0.85319,
+          "brier_calibrated": 0.13046,
+          "ece_calibrated": 0.02796
+        },
+        "tabm_deep_tabular": {
+          "pr_auc": 0.89202,
+          "roc_auc": 0.85862,
+          "brier_calibrated": 0.12707,
+          "ece_calibrated": 0.03248
+        }
+      }
+    },
+    {
+      "holdout_bank": "livin_mandiri",
+      "n_test": 2557,
+      "detractor_rate": 0.6394,
+      "models": {
+        "tfidf_logreg_baseline": {
+          "pr_auc": 0.90745,
+          "roc_auc": 0.89242,
+          "brier_calibrated": 0.11581,
+          "ece_calibrated": 0.07802
+        },
+        "catboost_multimodal": {
+          "pr_auc": 0.90016,
+          "roc_auc": 0.88038,
+          "brier_calibrated": 0.11811,
+          "ece_calibrated": 0.07296
+        },
+        "tabm_deep_tabular": {
+          "pr_auc": 0.90221,
+          "roc_auc": 0.8831,
+          "brier_calibrated": 0.11723,
+          "ece_calibrated": 0.07572
+        }
+      }
+    }
+  ],
+  "shap_global_importance": [
+    {
+      "feature": "e5_svd_01",
+      "mean_abs_shap": 1.19499
+    },
+    {
+      "feature": "e5_svd_04",
+      "mean_abs_shap": 0.69019
+    },
+    {
+      "feature": "e5_svd_05",
+      "mean_abs_shap": 0.35257
+    },
+    {
+      "feature": "sem_outage_login",
+      "mean_abs_shap": 0.23918
+    },
+    {
+      "feature": "bank_id",
+      "mean_abs_shap": 0.23028
+    },
+    {
+      "feature": "e5_svd_06",
+      "mean_abs_shap": 0.21118
+    },
+    {
+      "feature": "e5_svd_14",
+      "mean_abs_shap": 0.199
+    },
+    {
+      "feature": "e5_svd_03",
+      "mean_abs_shap": 0.19732
+    },
+    {
+      "feature": "sem_kyc_account_block",
+      "mean_abs_shap": 0.19187
+    },
+    {
+      "feature": "e5_svd_11",
+      "mean_abs_shap": 0.17722
+    },
+    {
+      "feature": "e5_svd_09",
+      "mean_abs_shap": 0.17109
+    },
+    {
+      "feature": "e5_svd_08",
+      "mean_abs_shap": 0.16079
+    },
+    {
+      "feature": "sem_exit_switching",
+      "mean_abs_shap": 0.13076
+    },
+    {
+      "feature": "e5_svd_17",
+      "mean_abs_shap": 0.11998
+    },
+    {
+      "feature": "sem_payment_qris_transfer",
+      "mean_abs_shap": 0.10664
+    },
+    {
+      "feature": "version_prior_detractor_rate",
+      "mean_abs_shap": 0.10185
+    },
+    {
+      "feature": "bank_rolling_30d_detractor_rate",
+      "mean_abs_shap": 0.0876
+    },
+    {
+      "feature": "e5_svd_15",
+      "mean_abs_shap": 0.08562
+    },
+    {
+      "feature": "e5_svd_00",
+      "mean_abs_shap": 0.08421
+    },
+    {
+      "feature": "e5_svd_25",
+      "mean_abs_shap": 0.08177
+    }
+  ],
+  "temporal_drift_report": {
+    "prediction_score_drift": {
+      "psi": 0.0443,
+      "ks_stat": 0.0467,
+      "ks_p_value": 3.4e-05,
+      "severity": "stable",
+      "train_mean_risk": 0.3738,
+      "test_mean_risk": 0.3532
+    },
+    "feature_drift": [
+      {
+        "feature": "bank_volume_surge_ratio",
+        "psi": 1.7764,
+        "ks_stat": 0.4435,
+        "ks_p_value": 0.0,
+        "severity": "high",
+        "train_mean": 2.5949,
+        "test_mean": 1.5269
+      },
+      {
+        "feature": "bank_rolling_7d_detractor_rate",
+        "psi": 0.663,
+        "ks_stat": 0.1994,
+        "ks_p_value": 0.0,
+        "severity": "high",
+        "train_mean": 0.3842,
+        "test_mean": 0.3596
+      },
+      {
+        "feature": "version_regression_delta",
+        "psi": 0.468,
+        "ks_stat": 0.1475,
+        "ks_p_value": 0.0,
+        "severity": "high",
+        "train_mean": 0.0049,
+        "test_mean": 0.0014
+      },
+      {
+        "feature": "bank_rolling_30d_detractor_rate",
+        "psi": 0.4677,
+        "ks_stat": 0.1351,
+        "ks_p_value": 0.0,
+        "severity": "high",
+        "train_mean": 0.3868,
+        "test_mean": 0.3795
+      },
+      {
+        "feature": "sem_payment_qris_transfer",
+        "psi": 0.0074,
+        "ks_stat": 0.0313,
+        "ks_p_value": 0.014192,
+        "severity": "stable",
+        "train_mean": 0.826,
+        "test_mean": 0.8243
+      },
+      {
+        "feature": "sem_cs_support_failure",
+        "psi": 0.0067,
+        "ks_stat": 0.0229,
+        "ks_p_value": 0.140475,
+        "severity": "stable",
+        "train_mean": 0.8149,
+        "test_mean": 0.8136
+      },
+      {
+        "feature": "content_char_len",
+        "psi": 0.0059,
+        "ks_stat": 0.0259,
+        "ks_p_value": 0.067668,
+        "severity": "stable",
+        "train_mean": 74.2355,
+        "test_mean": 73.5989
+      },
+      {
+        "feature": "sem_kyc_account_block",
+        "psi": 0.0053,
+        "ks_stat": 0.0306,
+        "ks_p_value": 0.017661,
+        "severity": "stable",
+        "train_mean": 0.8191,
+        "test_mean": 0.8172
+      },
+      {
+        "feature": "sem_fee_admin",
+        "psi": 0.0042,
+        "ks_stat": 0.0176,
+        "ks_p_value": 0.415385,
+        "severity": "stable",
+        "train_mean": 0.8167,
+        "test_mean": 0.8165
+      },
+      {
+        "feature": "sem_exit_switching",
+        "psi": 0.0041,
+        "ks_stat": 0.0253,
+        "ks_p_value": 0.079256,
+        "severity": "stable",
+        "train_mean": 0.8303,
+        "test_mean": 0.8288
+      },
+      {
+        "feature": "sem_outage_login",
+        "psi": 0.003,
+        "ks_stat": 0.0288,
+        "ks_p_value": 0.030266,
+        "severity": "stable",
+        "train_mean": 0.8354,
+        "test_mean": 0.8341
+      }
+    ]
+  },
+  "switching_flows": [
+    {
+      "source_bank_id": "blu_bca",
+      "target_bank_id": "mybca",
+      "switching_mention_count": 62,
+      "explicit_exit_mentions": 6.0,
+      "avg_source_score": 1.16
+    },
+    {
+      "source_bank_id": "livin_mandiri",
+      "target_bank_id": "mybca",
+      "switching_mention_count": 25,
+      "explicit_exit_mentions": 4.0,
+      "avg_source_score": 1.12
+    },
+    {
+      "source_bank_id": "jenius",
+      "target_bank_id": "mybca",
+      "switching_mention_count": 17,
+      "explicit_exit_mentions": 0.0,
+      "avg_source_score": 1.06
+    },
+    {
+      "source_bank_id": "blu_bca",
+      "target_bank_id": "seabank",
+      "switching_mention_count": 12,
+      "explicit_exit_mentions": 0.0,
+      "avg_source_score": 1.08
+    },
+    {
+      "source_bank_id": "brimo",
+      "target_bank_id": "mybca",
+      "switching_mention_count": 11,
+      "explicit_exit_mentions": 3.0,
+      "avg_source_score": 1.09
+    },
+    {
+      "source_bank_id": "livin_mandiri",
+      "target_bank_id": "brimo",
+      "switching_mention_count": 8,
+      "explicit_exit_mentions": 2.0,
+      "avg_source_score": 1.25
+    },
+    {
+      "source_bank_id": "livin_mandiri",
+      "target_bank_id": "wondr_bni",
+      "switching_mention_count": 7,
+      "explicit_exit_mentions": 1.0,
+      "avg_source_score": 1.0
+    },
+    {
+      "source_bank_id": "jenius",
+      "target_bank_id": "brimo",
+      "switching_mention_count": 7,
+      "explicit_exit_mentions": 0.0,
+      "avg_source_score": 1.43
+    },
+    {
+      "source_bank_id": "mybca",
+      "target_bank_id": "brimo",
+      "switching_mention_count": 6,
+      "explicit_exit_mentions": 0.0,
+      "avg_source_score": 1.0
+    },
+    {
+      "source_bank_id": "brimo",
+      "target_bank_id": "livin_mandiri",
+      "switching_mention_count": 6,
+      "explicit_exit_mentions": 0.0,
+      "avg_source_score": 1.0
+    },
+    {
+      "source_bank_id": "wondr_bni",
+      "target_bank_id": "mybca",
+      "switching_mention_count": 6,
+      "explicit_exit_mentions": 0.0,
+      "avg_source_score": 1.17
+    },
+    {
+      "source_bank_id": "mybca",
+      "target_bank_id": "livin_mandiri",
+      "switching_mention_count": 5,
+      "explicit_exit_mentions": 0.0,
+      "avg_source_score": 1.2
+    },
+    {
+      "source_bank_id": "mybca",
+      "target_bank_id": "seabank",
+      "switching_mention_count": 5,
+      "explicit_exit_mentions": 0.0,
+      "avg_source_score": 1.0
+    },
+    {
+      "source_bank_id": "jenius",
+      "target_bank_id": "livin_mandiri",
+      "switching_mention_count": 5,
+      "explicit_exit_mentions": 0.0,
+      "avg_source_score": 1.4
+    },
+    {
+      "source_bank_id": "bank_jago",
+      "target_bank_id": "seabank",
+      "switching_mention_count": 5,
+      "explicit_exit_mentions": 0.0,
+      "avg_source_score": 1.2
+    },
+    {
+      "source_bank_id": "jenius",
+      "target_bank_id": "seabank",
+      "switching_mention_count": 4,
+      "explicit_exit_mentions": 0.0,
+      "avg_source_score": 1.25
+    },
+    {
+      "source_bank_id": "bank_jago",
+      "target_bank_id": "mybca",
+      "switching_mention_count": 4,
+      "explicit_exit_mentions": 0.0,
+      "avg_source_score": 1.0
+    },
+    {
+      "source_bank_id": "jenius",
+      "target_bank_id": "bank_jago",
+      "switching_mention_count": 3,
+      "explicit_exit_mentions": 0.0,
+      "avg_source_score": 1.0
+    },
+    {
+      "source_bank_id": "livin_mandiri",
+      "target_bank_id": "seabank",
+      "switching_mention_count": 3,
+      "explicit_exit_mentions": 0.0,
+      "avg_source_score": 1.0
+    },
+    {
+      "source_bank_id": "brimo",
+      "target_bank_id": "seabank",
+      "switching_mention_count": 3,
+      "explicit_exit_mentions": 1.0,
+      "avg_source_score": 1.67
+    },
+    {
+      "source_bank_id": "blu_bca",
+      "target_bank_id": "bank_jago",
+      "switching_mention_count": 2,
+      "explicit_exit_mentions": 0.0,
+      "avg_source_score": 1.0
+    },
+    {
+      "source_bank_id": "mybca",
+      "target_bank_id": "wondr_bni",
+      "switching_mention_count": 2,
+      "explicit_exit_mentions": 0.0,
+      "avg_source_score": 1.0
+    },
+    {
+      "source_bank_id": "wondr_bni",
+      "target_bank_id": "livin_mandiri",
+      "switching_mention_count": 2,
+      "explicit_exit_mentions": 0.0,
+      "avg_source_score": 1.0
+    },
+    {
+      "source_bank_id": "jenius",
+      "target_bank_id": "wondr_bni",
+      "switching_mention_count": 2,
+      "explicit_exit_mentions": 0.0,
+      "avg_source_score": 1.0
+    },
+    {
+      "source_bank_id": "bank_jago",
+      "target_bank_id": "blu_bca",
+      "switching_mention_count": 2,
+      "explicit_exit_mentions": 0.0,
+      "avg_source_score": 1.0
+    },
+    {
+      "source_bank_id": "wondr_bni",
+      "target_bank_id": "seabank",
+      "switching_mention_count": 1,
+      "explicit_exit_mentions": 0.0,
+      "avg_source_score": 1.0
+    },
+    {
+      "source_bank_id": "mybca",
+      "target_bank_id": "blu_bca",
+      "switching_mention_count": 1,
+      "explicit_exit_mentions": 0.0,
+      "avg_source_score": 1.0
+    },
+    {
+      "source_bank_id": "seabank",
+      "target_bank_id": "mybca",
+      "switching_mention_count": 1,
+      "explicit_exit_mentions": 0.0,
+      "avg_source_score": 1.0
+    },
+    {
+      "source_bank_id": "wondr_bni",
+      "target_bank_id": "brimo",
+      "switching_mention_count": 1,
+      "explicit_exit_mentions": 0.0,
+      "avg_source_score": 1.0
+    },
+    {
+      "source_bank_id": "brimo",
+      "target_bank_id": "wondr_bni",
+      "switching_mention_count": 1,
+      "explicit_exit_mentions": 0.0,
+      "avg_source_score": 1.0
+    }
+  ],
+  "release_regression": [
+    {
+      "bank_id": "jenius",
+      "display_name": "Jenius",
+      "segment": "digital_bank",
+      "platform": "android_play_store",
+      "app_version_minor": "4.40",
+      "review_count": 26,
+      "detractor_rate": 0.8077,
+      "critical_1star_rate": 0.6538,
+      "avg_rating": 1.81
+    },
+    {
+      "bank_id": "jenius",
+      "display_name": "Jenius",
+      "segment": "digital_bank",
+      "platform": "android_play_store",
+      "app_version_minor": "4.76",
+      "review_count": 32,
+      "detractor_rate": 0.7813,
+      "critical_1star_rate": 0.6875,
+      "avg_rating": 1.91
+    },
+    {
+      "bank_id": "jenius",
+      "display_name": "Jenius",
+      "segment": "digital_bank",
+      "platform": "android_play_store",
+      "app_version_minor": "4.86",
+      "review_count": 25,
+      "detractor_rate": 0.72,
+      "critical_1star_rate": 0.6,
+      "avg_rating": 2.04
+    },
+    {
+      "bank_id": "jenius",
+      "display_name": "Jenius",
+      "segment": "digital_bank",
+      "platform": "android_play_store",
+      "app_version_minor": "4.59",
+      "review_count": 28,
+      "detractor_rate": 0.7143,
+      "critical_1star_rate": 0.6429,
+      "avg_rating": 2.04
+    },
+    {
+      "bank_id": "jenius",
+      "display_name": "Jenius",
+      "segment": "digital_bank",
+      "platform": "android_play_store",
+      "app_version_minor": "4.74",
+      "review_count": 55,
+      "detractor_rate": 0.7091,
+      "critical_1star_rate": 0.5636,
+      "avg_rating": 2.05
+    },
+    {
+      "bank_id": "jenius",
+      "display_name": "Jenius",
+      "segment": "digital_bank",
+      "platform": "android_play_store",
+      "app_version_minor": "4.56",
+      "review_count": 27,
+      "detractor_rate": 0.7037,
+      "critical_1star_rate": 0.5926,
+      "avg_rating": 2.11
+    },
+    {
+      "bank_id": "jenius",
+      "display_name": "Jenius",
+      "segment": "digital_bank",
+      "platform": "android_play_store",
+      "app_version_minor": "4.51",
+      "review_count": 60,
+      "detractor_rate": 0.7,
+      "critical_1star_rate": 0.6,
+      "avg_rating": 2.22
+    },
+    {
+      "bank_id": "jenius",
+      "display_name": "Jenius",
+      "segment": "digital_bank",
+      "platform": "android_play_store",
+      "app_version_minor": "4.63",
+      "review_count": 46,
+      "detractor_rate": 0.6957,
+      "critical_1star_rate": 0.5,
+      "avg_rating": 2.24
+    },
+    {
+      "bank_id": "jenius",
+      "display_name": "Jenius",
+      "segment": "digital_bank",
+      "platform": "android_play_store",
+      "app_version_minor": "4.84",
+      "review_count": 72,
+      "detractor_rate": 0.6944,
+      "critical_1star_rate": 0.4722,
+      "avg_rating": 2.24
+    },
+    {
+      "bank_id": "jenius",
+      "display_name": "Jenius",
+      "segment": "digital_bank",
+      "platform": "android_play_store",
+      "app_version_minor": "4.91",
+      "review_count": 26,
+      "detractor_rate": 0.6923,
+      "critical_1star_rate": 0.6538,
+      "avg_rating": 2.23
+    },
+    {
+      "bank_id": "jenius",
+      "display_name": "Jenius",
+      "segment": "digital_bank",
+      "platform": "android_play_store",
+      "app_version_minor": "4.62",
+      "review_count": 26,
+      "detractor_rate": 0.6923,
+      "critical_1star_rate": 0.6538,
+      "avg_rating": 2.15
+    },
+    {
+      "bank_id": "jenius",
+      "display_name": "Jenius",
+      "segment": "digital_bank",
+      "platform": "android_play_store",
+      "app_version_minor": "4.64",
+      "review_count": 38,
+      "detractor_rate": 0.6842,
+      "critical_1star_rate": 0.6842,
+      "avg_rating": 2.13
+    },
+    {
+      "bank_id": "jenius",
+      "display_name": "Jenius",
+      "segment": "digital_bank",
+      "platform": "android_play_store",
+      "app_version_minor": "4.47",
+      "review_count": 66,
+      "detractor_rate": 0.6818,
+      "critical_1star_rate": 0.5909,
+      "avg_rating": 2.32
+    },
+    {
+      "bank_id": "jenius",
+      "display_name": "Jenius",
+      "segment": "digital_bank",
+      "platform": "android_play_store",
+      "app_version_minor": "4.38",
+      "review_count": 56,
+      "detractor_rate": 0.6786,
+      "critical_1star_rate": 0.5893,
+      "avg_rating": 2.23
+    },
+    {
+      "bank_id": "jenius",
+      "display_name": "Jenius",
+      "segment": "digital_bank",
+      "platform": "android_play_store",
+      "app_version_minor": "4.66",
+      "review_count": 99,
+      "detractor_rate": 0.6768,
+      "critical_1star_rate": 0.596,
+      "avg_rating": 2.22
+    },
+    {
+      "bank_id": "jenius",
+      "display_name": "Jenius",
+      "segment": "digital_bank",
+      "platform": "android_play_store",
+      "app_version_minor": "4.87",
+      "review_count": 86,
+      "detractor_rate": 0.6744,
+      "critical_1star_rate": 0.5465,
+      "avg_rating": 2.36
+    },
+    {
+      "bank_id": "jenius",
+      "display_name": "Jenius",
+      "segment": "digital_bank",
+      "platform": "android_play_store",
+      "app_version_minor": "4.49",
+      "review_count": 45,
+      "detractor_rate": 0.6444,
+      "critical_1star_rate": 0.5333,
+      "avg_rating": 2.33
+    },
+    {
+      "bank_id": "livin_mandiri",
+      "display_name": "Livin' by Mandiri",
+      "segment": "incumbent_kbmi4",
+      "platform": "android_play_store",
+      "app_version_minor": "3.10",
+      "review_count": 1669,
+      "detractor_rate": 0.6393,
+      "critical_1star_rate": 0.5596,
+      "avg_rating": 2.37
+    },
+    {
+      "bank_id": "jenius",
+      "display_name": "Jenius",
+      "segment": "digital_bank",
+      "platform": "android_play_store",
+      "app_version_minor": "4.70",
+      "review_count": 35,
+      "detractor_rate": 0.6286,
+      "critical_1star_rate": 0.4571,
+      "avg_rating": 2.37
+    },
+    {
+      "bank_id": "jenius",
+      "display_name": "Jenius",
+      "segment": "digital_bank",
+      "platform": "android_play_store",
+      "app_version_minor": "4.39",
+      "review_count": 37,
+      "detractor_rate": 0.6216,
+      "critical_1star_rate": 0.4595,
+      "avg_rating": 2.43
+    },
+    {
+      "bank_id": "jenius",
+      "display_name": "Jenius",
+      "segment": "digital_bank",
+      "platform": "android_play_store",
+      "app_version_minor": "4.42",
+      "review_count": 37,
+      "detractor_rate": 0.6216,
+      "critical_1star_rate": 0.5676,
+      "avg_rating": 2.41
+    },
+    {
+      "bank_id": "jenius",
+      "display_name": "Jenius",
+      "segment": "digital_bank",
+      "platform": "android_play_store",
+      "app_version_minor": "4.82",
+      "review_count": 28,
+      "detractor_rate": 0.5714,
+      "critical_1star_rate": 0.4643,
+      "avg_rating": 2.71
+    },
+    {
+      "bank_id": "jenius",
+      "display_name": "Jenius",
+      "segment": "digital_bank",
+      "platform": "android_play_store",
+      "app_version_minor": "4.53",
+      "review_count": 29,
+      "detractor_rate": 0.5517,
+      "critical_1star_rate": 0.4483,
+      "avg_rating": 2.83
+    },
+    {
+      "bank_id": "jenius",
+      "display_name": "Jenius",
+      "segment": "digital_bank",
+      "platform": "android_play_store",
+      "app_version_minor": "4.44",
+      "review_count": 77,
+      "detractor_rate": 0.5455,
+      "critical_1star_rate": 0.4675,
+      "avg_rating": 2.73
+    }
+  ]
+}

@@ -1,0 +1,193 @@
+{
+  "schema_version": "2.0.0",
+  "experiment_name": "churnguard-id-banking-v2",
+  "started_at_utc": "2027-01-01T07:01:55.299002+00:00",
+  "finished_at_utc": "2027-01-01T07:03:49.926239+00:00",
+  "data_authenticity": "100% live-scraped public Indonesian banking data (zero synthetic rows)",
+  "sources": {
+    "google_play_store": {
+      "file": "data/bronze/play_store_reviews.parquet",
+      "rows": 20800,
+      "banks": 8,
+      "sha256": "3a55de7bd3abe8b2b4eccb709036ae02948999b39c2b418f78a7696adfa67ef0"
+    },
+    "apple_app_store_rss": {
+      "file": "data/bronze/app_store_reviews.parquet",
+      "rows": 50,
+      "banks": 8,
+      "sha256": "09ec016b5b36f1f9752db6eda85dc0cd7b2d7dd5bb4ffbc2bbd27ae58c28d52a"
+    },
+    "store_app_metadata": {
+      "file": "data/bronze/bank_app_metadata.parquet",
+      "rows": 16,
+      "sha256": "f98c6273941b4b5202e3e8dfd469422e0557a338c75cbd959cff8b1cd15af256"
+    },
+    "policy_and_cs_knowledge_base": {
+      "file": "data/bronze/bank_policy_docs.parquet",
+      "rows": 30,
+      "web_pages_scraped": 6,
+      "store_and_cs_docs": 24,
+      "sha256": "e40fa84fd27c04cda886392ceafe24711153ad8d7a537f3d3f3bd1c2f8568747"
+    }
+  },
+  "web_scraping_robots_audit": [
+    {
+      "bank_id": "mybca",
+      "url": "https://www.bca.co.id/id/Individu/layanan/e-banking/myBCA",
+      "robots_allowed": true,
+      "robots_note": "robots_parsed",
+      "http_status": 200,
+      "extracted_chars": 11,
+      "sha256": "1e6651bf73b4e20c866b75c9c3b3e81dcf42ad0a83ff68feec2ae20dc9bd455f",
+      "scraped_at_utc": "2027-01-01T07:03:39.367595+00:00"
+    },
+    {
+      "bank_id": "mybca",
+      "url": "https://www.bca.co.id/id/Individu/layanan/Customer-Service/HaloBCA",
+      "robots_allowed": true,
+      "robots_note": "robots_parsed",
+      "http_status": 200,
+      "extracted_chars": 30871,
+      "sha256": "f596dc6f9694deaaf2247329d9d79bbf4d0aa3bdf12caa78761c103c6dda0905",
+      "scraped_at_utc": "2027-01-01T07:03:40.164256+00:00"
+    },
+    {
+      "bank_id": "livin_mandiri",
+      "url": "https://www.bankmandiri.co.id/livin",
+      "robots_allowed": true,
+      "robots_note": "robots_parsed",
+      "http_status": 200,
+      "extracted_chars": 1941,
+      "sha256": "97b335bd060fc51f5cee969b11959b2b6b254c9794dc2f999d6c25950a4bcf94",
+      "scraped_at_utc": "2027-01-01T07:03:40.955781+00:00"
+    },
+    {
+      "bank_id": "livin_mandiri",
+      "url": "https://www.bankmandiri.co.id/livin/",
+      "robots_allowed": true,
+      "robots_note": "robots_parsed",
+      "http_status": 200,
+      "extracted_chars": 1941,
+      "sha256": "c3b38133fd2f3cfe1038eaf1f0329fdccc5872d13697ddb675990d92d3798ea0",
+      "scraped_at_utc": "2027-01-01T07:03:42.216155+00:00"
+    },
+    {
+      "bank_id": "brimo",
+      "url": "https://bri.co.id/brimo",
+      "robots_allowed": false,
+      "robots_note": "robots_blocked_http_403",
+      "http_status": null,
+      "extracted_chars": 0,
+      "sha256": null,
+      "scraped_at_utc": "2027-01-01T07:03:43.690863+00:00"
+    },
+    {
+      "bank_id": "wondr_bni",
+      "url": "https://wondr.bni.co.id",
+      "robots_allowed": false,
+      "robots_note": "robots_blocked_http_403",
+      "http_status": null,
+      "extracted_chars": 0,
+      "sha256": null,
+      "scraped_at_utc": "2027-01-01T07:03:44.972512+00:00"
+    },
+    {
+      "bank_id": "bank_jago",
+      "url": "https://www.jago.com/id",
+      "robots_allowed": true,
+      "robots_note": "robots_parsed",
+      "http_status": 403,
+      "extracted_chars": 0,
+      "sha256": "3fe0d3979519c81a8594719583f46dc8dc0670c747f0d08291121da737e9a05e",
+      "scraped_at_utc": "2027-01-01T07:03:45.075805+00:00"
+    },
+    {
+      "bank_id": "blu_bca",
+      "url": "https://blubybcadigital.id/info/faq",
+      "robots_allowed": true,
+      "robots_note": "no_robots_http_404",
+      "http_status": 200,
+      "extracted_chars": 105414,
+      "sha256": "ed379c1650ea6fc84714bf5ef936877e7b9e3281799200de336497d92990d62a",
+      "scraped_at_utc": "2027-01-01T07:03:45.758795+00:00"
+    },
+    {
+      "bank_id": "seabank",
+      "url": "https://www.seabank.co.id",
+      "robots_allowed": true,
+      "robots_note": "robots_parsed",
+      "http_status": 200,
+      "extracted_chars": 6648,
+      "sha256": "c6c01ee6d1f2e9ed325af93829c167dd66c3cecc0cc38a275084285c0ea06ed3",
+      "scraped_at_utc": "2027-01-01T07:03:47.396111+00:00"
+    },
+    {
+      "bank_id": "jenius",
+      "url": "https://www.jenius.com/faq",
+      "robots_allowed": true,
+      "robots_note": "robots_parsed",
+      "http_status": 200,
+      "extracted_chars": 26780,
+      "sha256": "c24be58b01cb2a662e3fe1fbcf5924344b3f69bada531c4108ad4d5dcb3deb2c",
+      "scraped_at_utc": "2027-01-01T07:03:48.174205+00:00"
+    }
+  ],
+  "banks_covered": [
+    {
+      "bank_id": "mybca",
+      "display_name": "myBCA",
+      "segment": "incumbent_kbmi4",
+      "play_store_id": "com.bca.mybca.omni.android",
+      "app_store_id": "1440241902"
+    },
+    {
+      "bank_id": "livin_mandiri",
+      "display_name": "Livin' by Mandiri",
+      "segment": "incumbent_kbmi4",
+      "play_store_id": "id.bmri.livin",
+      "app_store_id": "1555414743"
+    },
+    {
+      "bank_id": "brimo",
+      "display_name": "BRImo",
+      "segment": "incumbent_kbmi4",
+      "play_store_id": "id.co.bri.brimo",
+      "app_store_id": "1439730817"
+    },
+    {
+      "bank_id": "wondr_bni",
+      "display_name": "wondr by BNI",
+      "segment": "incumbent_kbmi4",
+      "play_store_id": "id.bni.wondr",
+      "app_store_id": "6499518320"
+    },
+    {
+      "bank_id": "bank_jago",
+      "display_name": "Bank Jago",
+      "segment": "digital_bank",
+      "play_store_id": "com.jago.digitalBanking",
+      "app_store_id": "1539402234"
+    },
+    {
+      "bank_id": "blu_bca",
+      "display_name": "blu by BCA Digital",
+      "segment": "digital_bank",
+      "play_store_id": "com.bcadigital.blu",
+      "app_store_id": "1550237185"
+    },
+    {
+      "bank_id": "seabank",
+      "display_name": "SeaBank",
+      "segment": "digital_bank",
+      "play_store_id": "id.co.bankbkemobile.digitalbank",
+      "app_store_id": "1525477806"
+    },
+    {
+      "bank_id": "jenius",
+      "display_name": "Jenius",
+      "segment": "digital_bank",
+      "play_store_id": "com.btpn.dc",
+      "app_store_id": "1079340119"
+    }
+  ]
+}
