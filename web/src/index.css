@@ -1,28 +1,36 @@
 @import "tailwindcss";
 
 :root {
-  --bg-deep: #0f0f10;
-  --bg-page: #141415;
-  --bg-card: #19191b;
-  --bg-raised: #232325;
-  --border-hairline: rgba(237, 237, 237, 0.08);
-  --border-strong: rgba(237, 237, 237, 0.14);
-  --text-primary: #ededed;
-  --text-secondary: #a1a1a6;
-  --text-muted: #85858b;
-  --accent: #36b389;
-  --positive: #4cc38a;
-  --negative: #e5484d;
+  --text-primary: #14151a;
+  --text-secondary: #5e6270;
+  --text-muted: #8c909e;
+  --accent: #7f6be6;
+  --accent-deep: #6b55d6;
+  --accent-soft: #dcd7f8;
+  --positive: #52a61e;
+  --negative: #e04628;
   --ease-lab: cubic-bezier(0.22, 1, 0.36, 1);
 }
 
 html,
 body {
-  font-family: "IBM Plex Sans", -apple-system, BlinkMacSystemFont, sans-serif;
-  background-color: var(--bg-page);
+  font-family: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
   color: var(--text-primary);
   font-size: 14px;
   line-height: 1.5;
+  min-height: 100vh;
+  background-color: #efedf4;
+  background-image:
+    radial-gradient(62% 52% at 6% 8%, rgba(246, 236, 224, 0.95) 0%, rgba(246, 236, 224, 0) 70%),
+    radial-gradient(58% 54% at 8% 96%, rgba(235, 179, 175, 0.72) 0%, rgba(235, 179, 175, 0) 68%),
+    radial-gradient(56% 52% at 92% 92%, rgba(190, 208, 228, 0.78) 0%, rgba(190, 208, 228, 0) 70%),
+    radial-gradient(48% 44% at 86% 12%, rgba(236, 226, 224, 0.75) 0%, rgba(236, 226, 224, 0) 68%),
+    linear-gradient(135deg, #f3f0f4 0%, #ebe9f5 52%, #e4eaf3 100%);
+  background-attachment: fixed;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
 }
 
 .font-mono-num {
@@ -30,14 +38,64 @@ body {
   font-variant-numeric: tabular-nums;
 }
 
+.glass-shell {
+  background: rgba(249, 249, 253, 0.74);
+  backdrop-filter: blur(28px);
+  -webkit-backdrop-filter: blur(28px);
+  border: 1px solid rgba(255, 255, 255, 0.85);
+  box-shadow:
+    0 24px 70px rgba(24, 28, 52, 0.08),
+    inset 0 1px 0 rgba(255, 255, 255, 0.9);
+}
+
+.glass-card {
+  background: rgba(255, 255, 255, 0.66);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(255, 255, 255, 0.86);
+  box-shadow:
+    0 6px 24px rgba(24, 28, 52, 0.035),
+    inset 0 1px 0 rgba(255, 255, 255, 0.9);
+}
+
+.glass-strip {
+  background: rgba(255, 255, 255, 0.56);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  border: 1px solid rgba(255, 255, 255, 0.82);
+  box-shadow: 0 4px 18px rgba(24, 28, 52, 0.03);
+}
+
+.hatched-bar-fill {
+  background-color: #937ee8;
+  background-image: repeating-linear-gradient(
+    -45deg,
+    rgba(255, 255, 255, 0.16) 0px,
+    rgba(255, 255, 255, 0.16) 4px,
+    transparent 4px,
+    transparent 9px
+  );
+}
+
+.hatched-bar-soft {
+  background-color: #e4e0fa;
+  background-image: repeating-linear-gradient(
+    -45deg,
+    rgba(255, 255, 255, 0.45) 0px,
+    rgba(255, 255, 255, 0.45) 4px,
+    transparent 4px,
+    transparent 9px
+  );
+}
+
 .lab-enter {
-  animation: labFadeRise 320ms var(--ease-lab) both;
+  animation: labFadeRise 300ms var(--ease-lab) both;
 }
 
 @keyframes labFadeRise {
   from {
     opacity: 0;
-    transform: translateY(8px);
+    transform: translateY(6px);
   }
   to {
     opacity: 1;
