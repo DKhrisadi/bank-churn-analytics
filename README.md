@@ -183,3 +183,10 @@ tests/                          # Anti-leakage, PII, contract, statistical, guar
 - Only publicly accessible app-store customer reviews and `robots.txt`-permitted public bank pages are collected.
 - All reviewer display names are pseudonymized immediately via salted SHA-256 hashing before Silver persistence (`0` raw PII columns in Silver/Gold or Git).
 - Retention economics (`CLV`, outreach cost, save rate) are explicit parameterized assumptions documented in `configs/banks.yaml`, not confidential internal bank ledgers.
+
+---
+
+## Contributors
+
+- **[@DKhrisadi](https://github.com/DKhrisadi)**
+- **[@Xaihi](https://github.com/Xaihi)**
